@@ -1,0 +1,86 @@
+/* ════════════════════════════════════════════════════════════
+   HABITAT · Sunny Meadow
+   Page personality: TOKEN OVERRIDES ONLY.
+   Loads after ../css/habitat-profile.css.
+
+   Voice:  Young Serif (display) · meadow-grass green + coneflower magenta on warm butter-yellow
+           light, with a deep olive ink.
+   ════════════════════════════════════════════════════════════ */
+
+:root {
+
+  /* butter-yellow sunlit parchment */
+  --bg:              #fbf6dd;
+  --bg-warm:         #f2ebc2;
+  --bg-card:         #fffbe9;
+  --bg-tint:         #f4efc9;
+
+  /* borders */
+  --border:          rgba(70, 70, 28, 0.13);
+  --border-accent:   rgba(95, 138, 46, 0.28);
+
+  /* primary accent: fresh meadow green */
+  --green:           #5b8a2c;
+  --green-soft:      #a2c26a;
+  --green-pale:      #e0ebb8;
+
+  /* secondary accent: purple-coneflower magenta */
+  --sun:             #b8467f;
+  --sun-soft:        #e0a0c0;
+
+  /* neutral stone */
+  --stone:           #9c9a78;
+  --stone-light:     #d0cda8;
+
+  /* text: warm olive-grays */
+  --text:            #33361c;
+  --text-dim:        #55582f;
+  --text-faint:      #8b8d60;
+
+  /* darks: deep olive */
+  --ink:             #2b3416;
+  --heading:         var(--ink);
+  --h2:              #4a7424;
+
+  /* dark-band text */
+  --band-text:       #f3f1d8;
+  --band-faint:      rgba(243, 241, 216, 0.46);
+  --band-accent:     #d3e29a;
+
+  /* page-nav hover / link hue */
+  --accent:          #5b8a2c;
+
+  /* keystone emphasis: sun-gold, legible on the olive panel */
+  --keystone-strong: #f6d86a;
+
+  /* surrounds */
+  --page-backdrop:   #ece6b8;
+  --hero-top:        #fffbe6;
+
+  /* channel tokens: keep in sync with the solids above */
+  --accent-rgb:      91 138 44;
+  --sun-soft-rgb:    224 160 192;
+  --band-text-rgb:   243 241 216;
+  --band-accent-rgb: 211 226 154;
+  --hero-sun-rgb:    255 214 90;
+  --shadow-rgb:      43 52 22;
+  --glass-rgb:       255 251 233;
+
+  /* display serif: the meadow's own voice */
+  --display:         'Young Serif', Georgia, 'Times New Roman', serif;
+}
+
+/* ── page-specific hero sizing ── */
+.hero-illustration {
+  max-height: 210px;
+  max-width: 340px;
+}
+@media (max-width: 600px) {
+  .hero-illustration {
+    max-height: 175px;
+    max-width: 290px;
+  }
+}
+
+/* Young Serif ships a single weight: stop the browser faking bold */
+.hero h1, .section h2, .insect-category-name, .story-title, .species-common { font-weight: 400; }
