@@ -58,5 +58,35 @@
   "relatedPlantSlugs": ["bur-oak", "white-oak", "serviceberry", "witch-hazel", "little-bluestem", "prairie-dropseed", "switchgrass", "purple-lovegrass", "butterfly-weed", "wild-bergamot", "black-eyed-susan", "purple-coneflower", "liatris", "rattlesnake-master", "mountain-mint", "coreopsis", "false-sunflower", "aster", "goldenrod", "nodding-onion", "ohio-spiderwort", "golden-alexanders", "penstemon"],
   "relatedWildlifeSlugs": ["carpenter-bee"],
   "relatedHabitatSlugs": ["woodland-edge", "dry-prairie", "sunny-meadow"]
+},
+  {
+  "name": "Rain Garden",
+  "slug": "rain-garden",
+  "type": "Stormwater Planting",
+  "subtitle": "A garden that drinks the storm",
+  "summary": "A shallow planted basin that catches roof and driveway runoff and soaks it in within a day or two, planted with natives that take both flood and drought.",
+  "url": "rain-garden.html",
+  "tagClass": "tag-habitat",
+  "accentFrom": "#3a7d70",
+  "accentTo": "#84a07e",
+  "svgIcon": "raingarden",
+  "light": "Full sun to part shade",
+  "moisture": "Wet after rain, dry between storms",
+  "soil": "Deep, absorbent loam",
+  "structure": "Wet bottom, moist slope, dry rim",
+  "lightTags": ["Full Sun", "Part Sun"],
+  "moistureTags": ["Medium", "Moist", "Wet"],
+  "layers": [
+    { "layer": "Inflow", "note": "Where water enters from a downspout, swale, or paved edge; often lined with stone or dense sedges to slow the flow." },
+    { "layer": "Bottom", "note": "The wettest zone, where the pool forms and soaks in; cardinal flower, swamp milkweed, and sedges." },
+    { "layer": "Side slope", "note": "Moist, wet only in larger storms; Joe-Pye weed, ironweed, and Culver's root." },
+    { "layer": "Rim", "note": "Mostly dry edge for shrubs and grasses such as spicebush, elderberry, and switchgrass." },
+    { "layer": "Beyond", "note": "Ordinary garden or lawn, where overflow spreads away from the house in very large storms." }
+  ],
+  "foundAlong": ["Downspouts & roof edges", "Driveway & patio margins", "Low spots in lawns", "Swales & ditch edges", "Parking lot islands"],
+  "designPrinciples": ["Keep 10 feet from the house", "Dig 4 to 8 inches deep", "Should drain in 1 to 2 days", "Call 811 before digging", "Plant wet-tolerant species in the bottom", "Mulch with shredded hardwood"],
+  "relatedPlantSlugs": ["swamp-milkweed", "cardinal-flower", "great-blue-lobelia", "blue-vervain", "fox-sedge", "buttonbush", "joe-pye-weed", "ironweed", "culvers-root", "golden-alexanders", "mountain-mint", "switchgrass", "spicebush", "elderberry"],
+  "relatedWildlifeSlugs": ["monarch", "spicebush-swallowtail", "eastern-tiger-swallowtail", "bumble-bee", "sweat-bee", "hover-fly", "milkweed-bug", "ruby-throated-hummingbird"],
+  "relatedHabitatSlugs": ["woodland-edge", "sunny-meadow", "pond-edge"]
 }
 ]

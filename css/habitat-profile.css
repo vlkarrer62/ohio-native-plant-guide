@@ -826,3 +826,15 @@ footer strong {
     grid-template-columns: 1fr;
   }
 }
+
+/* ── Linked wildlife tags (a species tag that points to its profile) ── */
+.insect-tag a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-accent);
+  transition: color 0.18s, border-color 0.18s;
+}
+.insect-tag a:hover {
+  color: var(--green);
+  border-bottom-color: var(--green);
+}

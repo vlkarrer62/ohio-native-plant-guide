@@ -162,7 +162,8 @@
     ],
     "relatedWildlifeSlugs": [
       "carpenter-bee",
-      "sweat-bee"
+      "sweat-bee",
+      "ruby-throated-hummingbird"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -551,7 +552,8 @@
     ],
     "relatedWildlifeSlugs": [
       "carpenter-bee",
-      "bumble-bee"
+      "bumble-bee",
+      "spicebush-swallowtail"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -613,7 +615,8 @@
     "relatedWildlifeSlugs": [
       "eastern-tiger-swallowtail",
       "silver-spotted-skipper",
-      "bumble-bee"
+      "bumble-bee",
+      "spicebush-swallowtail"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -675,7 +678,8 @@
     "relatedWildlifeSlugs": [
       "monarch",
       "eastern-tiger-swallowtail",
-      "bumble-bee"
+      "bumble-bee",
+      "spicebush-swallowtail"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -907,6 +911,124 @@
     "relatedHabitatSlugs": [
       "sunny-meadow",
       "sunny-border",
+      "rain-garden"
+    ]
+  },
+  {
+    "commonName": "Ruby-throated Hummingbird",
+    "scientificName": "Archilochus colubris",
+    "slug": "ruby-throated-hummingbird",
+    "type": "Migratory Hummingbird",
+    "category": "birds",
+    "subcategory": "hummingbirds",
+    "wildlifeType": [
+      "Hummingbird"
+    ],
+    "ecologicalRole": [
+      "Pollinator",
+      "Nectar Feeder",
+      "Insect Eater",
+      "Long-Distance Migrant"
+    ],
+    "supportedBy": [
+      "Tubular Flowers",
+      "Native Trees",
+      "Insects & Spiders",
+      "No Spraying"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "size": "3 to 3¾ in long",
+    "activeSeason": "Late April through September",
+    "shelter": "Nests in deciduous trees; winters in Mexico and Central America",
+    "range": "Statewide",
+    "description": "The only hummingbird that nests in Ohio. It arrives with the columbines in spring, hovers at tubular flowers all summer, and leaves in September to cross the Gulf of Mexico in a single flight.",
+    "url": "ruby-throated-hummingbird.html",
+    "tagClass": "tag-bird",
+    "accentFrom": "#7fcfa6",
+    "accentTo": "#1b7f55",
+    "svgIcon": "hummingbird",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 10 C14 6.5 17 4.5 20.5 4.2 C19.5 7 17 9.2 14 11 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M9 12.5 C9 10 11.5 8.8 14 9.4 C16.4 10 17.6 11.8 17 13.4 C16.2 15.2 12.6 15.6 10.6 14.6 C9.4 14 9 13.2 9 12.5 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><circle cx=\"8.4\" cy=\"11.6\" r=\"1.9\" fill=\"currentColor\"/><path d=\"M7 12 L2.2 13.6\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><path d=\"M17 13.4 L21 15.6 M16.6 13.8 L19.6 17\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "wild-columbine",
+      "red-buckeye",
+      "wild-bergamot",
+      "butterfly-weed",
+      "swamp-milkweed",
+      "buttonbush",
+      "cardinal-flower",
+      "great-blue-lobelia"
+    ],
+    "relatedWildlifeSlugs": [
+      "bumble-bee",
+      "monarch",
+      "eastern-tiger-swallowtail"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-edge",
+      "sunny-border",
+      "rain-garden",
+      "sunny-meadow"
+    ]
+  },
+  {
+    "commonName": "Spicebush Swallowtail",
+    "scientificName": "Papilio troilus",
+    "slug": "spicebush-swallowtail",
+    "type": "Native Butterfly",
+    "category": "pollinators",
+    "subcategory": "butterflies",
+    "wildlifeType": [
+      "Butterfly"
+    ],
+    "ecologicalRole": [
+      "Pollinator",
+      "Nectar Feeder",
+      "Spicebush Specialist (larva)",
+      "Mimic"
+    ],
+    "supportedBy": [
+      "Spicebush",
+      "Sassafras",
+      "Nectar Flowers",
+      "Leaf Litter"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "size": "3 to 4 in wingspan",
+    "activeSeason": "Late April through September",
+    "shelter": "Overwinters as a chrysalis on twigs and in leaf litter",
+    "range": "Statewide",
+    "description": "A dark, blue-green butterfly of woodland edges, whose caterpillar hides in a rolled spicebush leaf and wears a pair of false snake eyes.",
+    "url": "spicebush-swallowtail.html",
+    "tagClass": "tag-butterfly",
+    "accentFrom": "#4fd3c2",
+    "accentTo": "#1b6f78",
+    "svgIcon": "spicebush-swallowtail",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 5.4 C12 9 12 15 12 18.6\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><path d=\"M12 8.4 C9.4 4.2 4.4 3.4 3.2 6.4 C2.4 8.8 4.8 11 8.2 11.7 C10.2 12.1 11.3 10.8 12 8.4 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><path d=\"M12 8.4 C14.6 4.2 19.6 3.4 20.8 6.4 C21.6 8.8 19.2 11 15.8 11.7 C13.8 12.1 12.7 10.8 12 8.4 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><path d=\"M12 12 C10 12.6 6.4 13.2 5.8 16 C5.4 18.4 7.4 19.6 9.4 18.4 C10.6 21 10.4 22 9.6 22.6 C8.6 21.6 8.2 20.4 8.2 19.2 C11 18.4 11.7 14.8 12 12 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M12 12 C14 12.6 17.6 13.2 18.2 16 C18.6 18.4 16.6 19.6 14.6 18.4 C13.4 21 13.6 22 14.4 22.6 C15.4 21.6 15.8 20.4 15.8 19.2 C13 18.4 12.3 14.8 12 12 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M12 5.4 C11 3.9 10 3.3 9 3.3 M12 5.4 C13 3.9 14 3.3 15 3.3\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "spicebush",
+      "buttonbush",
+      "joe-pye-weed",
+      "wild-bergamot",
+      "swamp-milkweed",
+      "cardinal-flower",
+      "ironweed"
+    ],
+    "relatedWildlifeSlugs": [
+      "eastern-tiger-swallowtail",
+      "monarch",
+      "silver-spotted-skipper"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-edge",
+      "woodland-understory",
       "rain-garden"
     ]
   }
