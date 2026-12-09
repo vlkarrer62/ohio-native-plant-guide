@@ -163,7 +163,8 @@
     "relatedWildlifeSlugs": [
       "carpenter-bee",
       "sweat-bee",
-      "ruby-throated-hummingbird"
+      "ruby-throated-hummingbird",
+      "american-goldfinch"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -616,7 +617,8 @@
       "eastern-tiger-swallowtail",
       "silver-spotted-skipper",
       "bumble-bee",
-      "spicebush-swallowtail"
+      "spicebush-swallowtail",
+      "american-goldfinch"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -740,7 +742,8 @@
     "relatedWildlifeSlugs": [
       "cicada",
       "grasshopper",
-      "firefly"
+      "firefly",
+      "eastern-bluebird"
     ],
     "relatedHabitatSlugs": [
       "oak-savanna",
@@ -854,7 +857,8 @@
     "relatedWildlifeSlugs": [
       "katydid",
       "cicada",
-      "lady-beetle"
+      "lady-beetle",
+      "eastern-bluebird"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -965,7 +969,8 @@
     "relatedWildlifeSlugs": [
       "bumble-bee",
       "monarch",
-      "eastern-tiger-swallowtail"
+      "eastern-tiger-swallowtail",
+      "cedar-waxwing"
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
@@ -1030,6 +1035,179 @@
       "woodland-edge",
       "woodland-understory",
       "rain-garden"
+    ]
+  },
+  {
+    "commonName": "American Goldfinch",
+    "scientificName": "Spinus tristis",
+    "slug": "american-goldfinch",
+    "type": "Seed-Eating Finch",
+    "category": "birds",
+    "subcategory": "finches",
+    "wildlifeType": [
+      "Finch"
+    ],
+    "ecologicalRole": [
+      "Seed Eater",
+      "Seed Disperser",
+      "Songbird"
+    ],
+    "supportedBy": [
+      "Standing Seed Heads",
+      "Native Wildflowers",
+      "Plant Down",
+      "Fresh Water"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "size": "4½ to 5 in long",
+    "activeSeason": "Year-round; nests July to August",
+    "shelter": "Nests in shrubs and small trees; roosts in dense cover",
+    "range": "Statewide",
+    "description": "The bright yellow finch of summer meadows. It waits until July to nest, when thistle and coneflower seed ripens, and it eats almost nothing but seed in every garden that leaves its flower heads standing.",
+    "url": "american-goldfinch.html",
+    "tagClass": "tag-bird",
+    "accentFrom": "#f0d25a",
+    "accentTo": "#9a7300",
+    "svgIcon": "goldfinch",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 14 L21 18.5 L20 20 L12 16.4 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M5 11.5 C5 8.6 8 7.2 11 8 C14.4 8.9 16 12 14.6 15 C13.2 17.6 8.6 18 6.4 15.8 C5.4 14.8 5 13.2 5 11.5 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><circle cx=\"6.6\" cy=\"9.2\" r=\"2.4\" fill=\"currentColor\"/><path d=\"M4.4 9.4 L2.4 10.2 L4.6 11 Z\" fill=\"currentColor\"/><path d=\"M9.4 14 C8.4 14 8 13 8.4 12.2\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-linecap=\"round\" fill=\"none\" opacity=\"0.5\"/><path d=\"M9.4 17.6 L9 20.6 M12 17.4 L12 20.6\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "purple-coneflower",
+      "black-eyed-susan",
+      "coreopsis",
+      "false-sunflower",
+      "cup-plant",
+      "swamp-milkweed",
+      "butterfly-weed",
+      "goldenrod",
+      "aster",
+      "liatris",
+      "ironweed"
+    ],
+    "relatedWildlifeSlugs": [
+      "monarch",
+      "bumble-bee"
+    ],
+    "relatedHabitatSlugs": [
+      "sunny-meadow",
+      "sunny-border",
+      "dry-prairie",
+      "rain-garden"
+    ]
+  },
+  {
+    "commonName": "Cedar Waxwing",
+    "scientificName": "Bombycilla cedrorum",
+    "slug": "cedar-waxwing",
+    "type": "Fruit-Eating Songbird",
+    "category": "birds",
+    "subcategory": "waxwings",
+    "wildlifeType": [
+      "Waxwing"
+    ],
+    "ecologicalRole": [
+      "Fruit Eater",
+      "Seed Disperser",
+      "Insect Eater"
+    ],
+    "supportedBy": [
+      "Native Fruit Trees",
+      "Native Shrubs",
+      "Fruit Into Winter",
+      "Fresh Water"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "size": "5½ to 7 in long",
+    "activeSeason": "Year-round; nests June to August",
+    "shelter": "Nests on horizontal branches of trees; travels in flocks",
+    "range": "Statewide",
+    "description": "A sleek, crested bird in a black bandit mask that travels in flocks and lives on fruit. It strips a serviceberry in a morning, nests late in summer when the fruit ripens, and goes where the berries are.",
+    "url": "cedar-waxwing.html",
+    "tagClass": "tag-bird",
+    "accentFrom": "#d9b88a",
+    "accentTo": "#85552f",
+    "svgIcon": "waxwing",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 14 L21 18.5 L20 20 L12 16.4 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M5 11.5 C5 8.6 8 7.2 11 8 C14.4 8.9 16 12 14.6 15 C13.2 17.6 8.6 18 6.4 15.8 C5.4 14.8 5 13.2 5 11.5 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><circle cx=\"6.6\" cy=\"9.2\" r=\"2.4\" fill=\"currentColor\"/><path d=\"M4.4 9.4 L2.4 10.2 L4.6 11 Z\" fill=\"currentColor\"/><path d=\"M8.6 7.6 C9.4 5.4 11.4 4.8 13 5.8\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M9.4 14 C8.4 14 8 13 8.4 12.2\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-linecap=\"round\" fill=\"none\" opacity=\"0.5\"/><path d=\"M9.4 17.6 L9 20.6 M12 17.4 L12 20.6\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "serviceberry",
+      "black-cherry",
+      "elderberry",
+      "virginia-creeper",
+      "spicebush"
+    ],
+    "relatedWildlifeSlugs": [
+      "ruby-throated-hummingbird"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-edge",
+      "woodland-understory"
+    ]
+  },
+  {
+    "commonName": "Eastern Bluebird",
+    "scientificName": "Sialia sialis",
+    "slug": "eastern-bluebird",
+    "type": "Cavity-Nesting Thrush",
+    "category": "birds",
+    "subcategory": "thrushes",
+    "wildlifeType": [
+      "Thrush"
+    ],
+    "ecologicalRole": [
+      "Insect Eater",
+      "Fruit Eater",
+      "Cavity Nester"
+    ],
+    "supportedBy": [
+      "Nest Boxes",
+      "Open Ground",
+      "Native Fruit",
+      "No Spraying"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "size": "6½ to 8 in long",
+    "activeSeason": "Year-round; nests March to August",
+    "shelter": "Nests in tree cavities and nest boxes",
+    "range": "Statewide",
+    "description": "A small blue thrush of open country that hunts insects from a perch and nests in cavities. It nearly disappeared from Ohio in the last century, and people with nest boxes helped bring it back.",
+    "url": "eastern-bluebird.html",
+    "tagClass": "tag-bird",
+    "accentFrom": "#6fb0ff",
+    "accentTo": "#2f63c2",
+    "svgIcon": "bluebird",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 14 L21 18.5 L20 20 L12 16.4 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M5 11.5 C5 8.6 8 7.2 11 8 C14.4 8.9 16 12 14.6 15 C13.2 17.6 8.6 18 6.4 15.8 C5.4 14.8 5 13.2 5 11.5 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><circle cx=\"6.6\" cy=\"9.2\" r=\"2.4\" fill=\"currentColor\"/><path d=\"M4.4 9.4 L2.4 10.2 L4.6 11 Z\" fill=\"currentColor\"/><path d=\"M9.4 14 C8.4 14 8 13 8.4 12.2\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-linecap=\"round\" fill=\"none\" opacity=\"0.5\"/><path d=\"M9.4 17.6 L9 20.6 M12 17.4 L12 20.6\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "little-bluestem",
+      "prairie-dropseed",
+      "sideoats-grama",
+      "virginia-creeper",
+      "serviceberry",
+      "elderberry",
+      "white-oak",
+      "bur-oak"
+    ],
+    "relatedWildlifeSlugs": [
+      "grasshopper",
+      "katydid"
+    ],
+    "relatedHabitatSlugs": [
+      "sunny-meadow",
+      "dry-prairie",
+      "oak-savanna"
     ]
   }
 ]

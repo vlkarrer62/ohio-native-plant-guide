@@ -86,7 +86,7 @@
   "foundAlong": ["Downspouts & roof edges", "Driveway & patio margins", "Low spots in lawns", "Swales & ditch edges", "Parking lot islands"],
   "designPrinciples": ["Keep 10 feet from the house", "Dig 4 to 8 inches deep", "Should drain in 1 to 2 days", "Call 811 before digging", "Plant wet-tolerant species in the bottom", "Mulch with shredded hardwood"],
   "relatedPlantSlugs": ["swamp-milkweed", "cardinal-flower", "great-blue-lobelia", "blue-vervain", "fox-sedge", "buttonbush", "joe-pye-weed", "ironweed", "culvers-root", "golden-alexanders", "mountain-mint", "switchgrass", "spicebush", "elderberry"],
-  "relatedWildlifeSlugs": ["monarch", "spicebush-swallowtail", "eastern-tiger-swallowtail", "bumble-bee", "sweat-bee", "hover-fly", "milkweed-bug", "ruby-throated-hummingbird"],
+  "relatedWildlifeSlugs": ["monarch", "spicebush-swallowtail", "eastern-tiger-swallowtail", "bumble-bee", "sweat-bee", "hover-fly", "milkweed-bug", "ruby-throated-hummingbird", "american-goldfinch"],
   "relatedHabitatSlugs": ["woodland-edge", "sunny-meadow", "pond-edge"]
 },
   {
@@ -116,7 +116,7 @@
   "foundAlong": ["Lawn conversions", "Sunny slopes & banks", "Roadside & utility strips", "Old fields & pastures", "Large yard back-lots", "School & park plantings"],
   "designPrinciples": ["At least 6 hours of sun", "Remove the sod first", "Sow seed in late fall or early spring", "Mow high in the first year", "No fertilizer", "Cut back once a year, in late winter"],
   "relatedPlantSlugs": ["little-bluestem", "prairie-dropseed", "sideoats-grama", "purple-lovegrass", "switchgrass", "golden-alexanders", "penstemon", "ohio-spiderwort", "false-indigo", "purple-coneflower", "black-eyed-susan", "wild-bergamot", "butterfly-weed", "coreopsis", "mountain-mint", "rattlesnake-master", "false-sunflower", "nodding-onion", "liatris", "ironweed", "aster", "goldenrod", "joe-pye-weed"],
-  "relatedWildlifeSlugs": ["monarch", "eastern-tiger-swallowtail", "silver-spotted-skipper", "bumble-bee", "sweat-bee", "long-horned-bee", "hover-fly", "lady-beetle", "lacewing", "grasshopper", "katydid", "ruby-throated-hummingbird"],
+  "relatedWildlifeSlugs": ["monarch", "eastern-tiger-swallowtail", "silver-spotted-skipper", "bumble-bee", "sweat-bee", "long-horned-bee", "hover-fly", "lady-beetle", "lacewing", "grasshopper", "katydid", "ruby-throated-hummingbird", "american-goldfinch", "eastern-bluebird"],
   "relatedHabitatSlugs": ["dry-prairie", "sunny-border", "oak-savanna", "rain-garden"]
 },
   {
@@ -146,7 +146,7 @@
   "foundAlong": ["Sandy ridges & knolls", "South-facing slopes", "Gravelly banks & berms", "Hot, dry strips by pavement", "Thin soil over rock", "Lean, unfertilized lawns turned to prairie"],
   "designPrinciples": ["At least 6 to 8 hours of sun", "Use lean, well-drained soil", "Do not add compost or fertilizer", "Water only to establish", "Leave bare patches for bees", "Cut back once a year, in late winter"],
   "relatedPlantSlugs": ["little-bluestem", "prairie-dropseed", "sideoats-grama", "purple-lovegrass", "penstemon", "ohio-spiderwort", "false-indigo", "butterfly-weed", "purple-coneflower", "black-eyed-susan", "wild-bergamot", "coreopsis", "rattlesnake-master", "false-sunflower", "nodding-onion", "liatris", "aster", "goldenrod"],
-  "relatedWildlifeSlugs": ["bumble-bee", "long-horned-bee", "sweat-bee", "monarch", "silver-spotted-skipper", "grasshopper", "katydid"],
+  "relatedWildlifeSlugs": ["bumble-bee", "long-horned-bee", "sweat-bee", "monarch", "silver-spotted-skipper", "grasshopper", "katydid", "american-goldfinch", "eastern-bluebird"],
   "relatedHabitatSlugs": ["sunny-meadow", "oak-savanna", "sunny-border"]
 },
   {
@@ -176,7 +176,7 @@
   "foundAlong": ["Front-yard foundations", "Fence & wall lines", "Walkway & driveway edges", "Mailbox & entry beds", "Strips along patios", "Community & HOA gardens"],
   "designPrinciples": ["At least 6 hours of sun", "Plant in groups of 3 to 5", "Repeat groups along the bed", "Put the tallest at the back", "Edge the bed crisply", "Mulch lightly, leave some bare soil"],
   "relatedPlantSlugs": ["false-indigo", "false-sunflower", "wild-bergamot", "culvers-root", "purple-coneflower", "black-eyed-susan", "liatris", "butterfly-weed", "penstemon", "mountain-mint", "aster", "coreopsis", "ohio-spiderwort", "nodding-onion", "prairie-dropseed", "golden-alexanders"],
-  "relatedWildlifeSlugs": ["monarch", "eastern-tiger-swallowtail", "silver-spotted-skipper", "bumble-bee", "carpenter-bee", "sweat-bee", "hover-fly", "lady-beetle", "lacewing", "aphid", "long-horned-bee", "ruby-throated-hummingbird"],
+  "relatedWildlifeSlugs": ["monarch", "eastern-tiger-swallowtail", "silver-spotted-skipper", "bumble-bee", "carpenter-bee", "sweat-bee", "hover-fly", "lady-beetle", "lacewing", "aphid", "long-horned-bee", "ruby-throated-hummingbird", "american-goldfinch"],
   "relatedHabitatSlugs": ["sunny-meadow", "dry-prairie", "woodland-edge"]
 },
   {
