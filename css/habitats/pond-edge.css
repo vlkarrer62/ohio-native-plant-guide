@@ -1,0 +1,83 @@
+/* ════════════════════════════════════════════════════════════
+   HABITAT · Pond Edge
+   Page personality: TOKEN OVERRIDES ONLY.
+   Loads after ../css/habitat-profile.css.
+
+   Voice:  Source Serif 4 (display) · open-water blue + sunset gold on pale sky,
+           with a deep pond-blue ink.
+   ════════════════════════════════════════════════════════════ */
+
+:root {
+
+  /* pale sky over still water */
+  --bg:              #eef3f9;
+  --bg-warm:         #d9e5f1;
+  --bg-card:         #f7fafd;
+  --bg-tint:         #dfe9f4;
+
+  /* borders */
+  --border:          rgba(20, 52, 90, 0.12);
+  --border-accent:   rgba(44, 106, 166, 0.26);
+
+  /* primary accent: open-water blue */
+  --green:           #2c6aa6;
+  --green-soft:      #76a6d2;
+  --green-pale:      #cfe0f0;
+
+  /* secondary accent: sunset gold on the water */
+  --sun:             #cf8a22;
+  --sun-soft:        #eec685;
+
+  /* neutral stone: wet slate */
+  --stone:           #7f93a8;
+  --stone-light:     #bccadb;
+
+  /* text: cool blue-grays */
+  --text:            #1f3042;
+  --text-dim:        #3f566e;
+  --text-faint:      #7690a8;
+
+  /* darks: deep pond blue */
+  --ink:             #12304a;
+  --heading:         var(--ink);
+  --h2:              #245c93;
+
+  /* dark-band text */
+  --band-text:       #e4eef8;
+  --band-faint:      rgba(228, 238, 248, 0.46);
+  --band-accent:     #a3c8ea;
+
+  /* page-nav hover / link hue */
+  --accent:          #2c6aa6;
+
+  /* keystone emphasis: warm gold, legible on the pond-blue panel */
+  --keystone-strong: #f6d08a;
+
+  /* surrounds */
+  --page-backdrop:   #d3e0ee;
+  --hero-top:        #f8fbfe;
+
+  /* channel tokens: keep in sync with the solids above */
+  --accent-rgb:      44 106 166;
+  --sun-soft-rgb:    238 198 133;
+  --band-text-rgb:   228 238 248;
+  --band-accent-rgb: 163 200 234;
+  --hero-sun-rgb:    255 214 150;
+  --shadow-rgb:      18 48 74;
+  --glass-rgb:       247 250 253;
+
+  /* display serif: the pond edge's own voice */
+  --display:         'Source Serif 4', Georgia, 'Times New Roman', serif;
+}
+
+/* ── page-specific hero sizing ── */
+.hero-illustration {
+  max-height: 210px;
+  max-width: 340px;
+}
+@media (max-width: 600px) {
+  .hero-illustration {
+    max-height: 175px;
+    max-width: 290px;
+  }
+}

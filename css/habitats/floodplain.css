@@ -1,0 +1,83 @@
+/* ════════════════════════════════════════════════════════════
+   HABITAT · Floodplain
+   Page personality: TOKEN OVERRIDES ONLY.
+   Loads after ../css/habitat-profile.css.
+
+   Voice:  Vollkorn (display) · bottomland olive + river blue on warm silt,
+           with a dark river-mud ink.
+   ════════════════════════════════════════════════════════════ */
+
+:root {
+
+  /* warm river silt */
+  --bg:              #f3eddf;
+  --bg-warm:         #e7dcc3;
+  --bg-card:         #faf5e9;
+  --bg-tint:         #ece3cb;
+
+  /* borders */
+  --border:          rgba(64, 52, 30, 0.13);
+  --border-accent:   rgba(93, 111, 53, 0.27);
+
+  /* primary accent: bottomland olive */
+  --green:           #5b6e33;
+  --green-soft:      #9aab6c;
+  --green-pale:      #dde4c4;
+
+  /* secondary accent: river blue */
+  --sun:             #3a7a9c;
+  --sun-soft:        #8fbcd2;
+
+  /* neutral stone: river mud */
+  --stone:           #9a8c70;
+  --stone-light:     #cfc3a6;
+
+  /* text: warm silty browns */
+  --text:            #352d1e;
+  --text-dim:        #58502f;
+  --text-faint:      #8c826a;
+
+  /* darks: river mud */
+  --ink:             #352c1d;
+  --heading:         var(--ink);
+  --h2:              #4d5f2a;
+
+  /* dark-band text */
+  --band-text:       #f1ecdb;
+  --band-faint:      rgba(241, 236, 219, 0.46);
+  --band-accent:     #c3d29a;
+
+  /* page-nav hover / link hue */
+  --accent:          #5b6e33;
+
+  /* keystone emphasis: pale river blue on the mud panel */
+  --keystone-strong: #a8d2e6;
+
+  /* surrounds */
+  --page-backdrop:   #e4dac0;
+  --hero-top:        #fbf7ec;
+
+  /* channel tokens: keep in sync with the solids above */
+  --accent-rgb:      91 110 51;
+  --sun-soft-rgb:    143 188 210;
+  --band-text-rgb:   241 236 219;
+  --band-accent-rgb: 195 210 154;
+  --hero-sun-rgb:    200 215 160;
+  --shadow-rgb:      53 44 29;
+  --glass-rgb:       250 245 233;
+
+  /* display serif: the floodplain's own voice */
+  --display:         'Vollkorn', Georgia, 'Times New Roman', serif;
+}
+
+/* ── page-specific hero sizing ── */
+.hero-illustration {
+  max-height: 210px;
+  max-width: 340px;
+}
+@media (max-width: 600px) {
+  .hero-illustration {
+    max-height: 175px;
+    max-width: 290px;
+  }
+}

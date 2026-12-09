@@ -1,0 +1,83 @@
+/* ════════════════════════════════════════════════════════════
+   HABITAT · Street Tree
+   Page personality: TOKEN OVERRIDES ONLY.
+   Loads after ../css/habitat-profile.css.
+
+   Voice:  IBM Plex Serif (display) · streetlamp amber + leaf green on asphalt charcoal,
+           an urban dusk. The second dark habitat page.
+   ════════════════════════════════════════════════════════════ */
+
+:root {
+
+  /* asphalt and brick at night, a dark theme */
+  --bg:              #15171b;
+  --bg-warm:         #1b1e23;
+  --bg-card:         #1f2329;
+  --bg-tint:         #242830;
+
+  /* borders */
+  --border:          rgba(255, 255, 255, 0.10);
+  --border-accent:   rgba(240, 178, 58, 0.28);
+
+  /* primary accent: streetlamp amber */
+  --green:           #f0b23a;
+  --green-soft:      #b88a2c;
+  --green-pale:      #3a3220;
+
+  /* secondary accent: leaf green */
+  --sun:             #7fbf8a;
+  --sun-soft:        #4f8a5a;
+
+  /* neutral stone: concrete */
+  --stone:           #8a9099;
+  --stone-light:     #454b55;
+
+  /* text: cool grays on dark */
+  --text:            #e6e8ec;
+  --text-dim:        #b6bcc6;
+  --text-faint:      #808896;
+
+  /* darks: near-black asphalt, darker than the page */
+  --ink:             #0b0c0f;
+  --heading:         #f4f5f7;
+  --h2:              #f6c25a;
+
+  /* dark-band text */
+  --band-text:       #eef0f3;
+  --band-faint:      rgba(238, 240, 243, 0.46);
+  --band-accent:     #f6c25a;
+
+  /* page-nav hover / link hue */
+  --accent:          #f0b23a;
+
+  /* keystone emphasis: bright lamp gold */
+  --keystone-strong: #ffd77a;
+
+  /* surrounds */
+  --page-backdrop:   #0a0b0d;
+  --hero-top:        #252a31;
+
+  /* channel tokens: keep in sync with the solids above */
+  --accent-rgb:      240 178 58;
+  --sun-soft-rgb:    79 138 90;
+  --band-text-rgb:   238 240 243;
+  --band-accent-rgb: 246 194 90;
+  --hero-sun-rgb:    255 190 80;
+  --shadow-rgb:      0 0 0;
+  --glass-rgb:       21 23 27;
+
+  /* display serif: the street tree's own voice */
+  --display:         'IBM Plex Serif', Georgia, 'Times New Roman', serif;
+}
+
+/* ── page-specific hero sizing ── */
+.hero-illustration {
+  max-height: 210px;
+  max-width: 340px;
+}
+@media (max-width: 600px) {
+  .hero-illustration {
+    max-height: 175px;
+    max-width: 290px;
+  }
+}
