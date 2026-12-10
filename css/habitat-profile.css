@@ -838,3 +838,17 @@ footer strong {
   color: var(--green);
   border-bottom-color: var(--green);
 }
+
+/* Neighboring-habitat cards link to their pages */
+a.species-trait--link {
+  color: var(--green);
+  background: var(--bg-card);
+  border-color: var(--border-accent);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+a.species-trait--link:hover {
+  border-color: var(--green);
+  background: var(--bg-tint);
+}
