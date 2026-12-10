@@ -376,7 +376,7 @@
     "season": "Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
-    "height": "18–24 in",
+    "height": "1½–3 ft",
     "description": "A long-lived warm-season grass with a graceful fountain form, distinctive buttery fragrance in late summer, and amber fall colour. Slow to establish but among the most enduring native grasses.",
     "url": "prairie-dropseed.html",
     "tagClass": "tag-grass",
@@ -689,7 +689,7 @@
     "sun": "Part shade to full sun",
     "moisture": "Medium to moist",
     "height": "10–20 ft",
-    "description": "The last native plant to flower in Ohio — spidery yellow blooms that open on bare branches in October and November, serving late-active moths and marking the close of the native plant year.",
+    "description": "The last native shrub to flower in Ohio — spidery yellow blooms that open on bare branches in October and November, serving late-active moths and marking the close of the native plant year.",
     "url": "witch-hazel.html",
     "tagClass": "tag-shrub",
     "accentFrom": "#ece6d4",
@@ -2596,7 +2596,6 @@
     ],
     "slug": "spicebush",
     "relatedWildlifeSlugs": [
-      "eastern-tiger-swallowtail",
       "katydid",
       "spicebush-swallowtail",
       "cedar-waxwing"
@@ -2815,7 +2814,6 @@
     "relatedWildlifeSlugs": [
       "sweat-bee",
       "hover-fly",
-      "monarch",
       "cedar-waxwing",
       "eastern-bluebird"
     ],
@@ -2892,7 +2890,6 @@
     ],
     "slug": "sideoats-grama",
     "relatedWildlifeSlugs": [
-      "silver-spotted-skipper",
       "katydid",
       "grasshopper",
       "eastern-bluebird"
