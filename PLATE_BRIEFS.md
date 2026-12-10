@@ -1,6 +1,6 @@
 # Botanical Plate Briefs
 
-These are descriptions for the 33 plant pages that still need a botanical plate. Each one matches the look of the existing plates, such as `images/serviceberry-plate.png`. The facts in each sidebar are copied from `data/plants.json` and the plant's page, so the plate will agree with the page it sits on.
+These are descriptions for the 35 plant pages that still need a botanical plate. Each one matches the look of the existing plates, such as `images/serviceberry-plate.png`. The facts in each sidebar are copied from `data/plants.json` and the plant's page, so the plate will agree with the page it sits on.
 
 ## How to use these
 
@@ -18,6 +18,17 @@ Use a landscape image at about **1536 × 1024 pixels** (3:2), the same size as m
 ---
 
 ## Trees
+
+### American Persimmon — `images/american-persimmon-plate.png`
+- **Title:** *Diospyros virginiana* · American Persimmon
+- **Profile facts:** native tree · 30–60 ft. tall · blooms May–June · fruits September–November · full sun to part shade · dry to moist soils
+- **Main drawing:** an upright tree with an oval crown at the edge of an old field, late in fall, with orange fruit still hanging on bare branches.
+- **Details:**
+  - *round orange fruit, 1–2 in across, capped with a four-lobed brown calyx*, plus one soft, wrinkled fully ripe fruit
+  - *small cream-yellow bell-shaped flower*
+  - *glossy, smooth-edged oval leaf*
+  - *thick, dark bark broken into small square blocks*
+- **Get right:** fruit is small and round, not the large, flattened grocery persimmon. Leaf edges are smooth.
 
 ### Black Cherry — `images/black-cherry-plate.png`
 - **Title:** *Prunus serotina* · Black Cherry
@@ -51,6 +62,17 @@ Use a landscape image at about **1536 × 1024 pixels** (3:2), the same size as m
   - *flat brown seed pods* hanging in clusters into winter
   - *zigzag twig*
 - **Get right:** flowers are rosy magenta-pink, not red, and they appear before the leaves. Leaf edges are smooth, with no teeth.
+
+### Flowering Dogwood — `images/flowering-dogwood-plate.png`
+- **Title:** *Cornus florida* · Flowering Dogwood
+- **Profile facts:** small native tree · 15–30 ft. tall · blooms April–May · fruits September–October · part shade to full sun · medium, well-drained soils
+- **Main drawing:** a small tree with flat, layered, horizontal branches covered in white blossoms, under the edge of taller trees.
+- **Details:**
+  - *one "flower": four broad white bracts, each with a brownish notch at the tip*, around a button of tiny green-yellow true flowers
+  - *cluster of glossy scarlet oval fruit* beside a *wine-red fall leaf*
+  - *oval leaf with veins curving toward the tip*, in opposite pairs
+  - *blocky, checkered "alligator" bark*, with a *gray, button-shaped flower bud* on a winter twig
+- **Get right:** bracts are rounded with a notched tip, not pointed (pointed bracts are the Asian kousa dogwood). The true flowers are the small green-yellow center.
 
 ### Honey Locust — `images/honey-locust-plate.png`
 - **Title:** *Gleditsia triacanthos* · Honey Locust

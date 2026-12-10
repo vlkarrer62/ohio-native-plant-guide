@@ -198,3 +198,10 @@ Pages updated:
 ## Missing botanical plates
 
 - `css/plant-profile.css` now hides the whole Botanical Plate section when its image fails to load, so visitors no longer see the "Plate pending" placeholder and file name. Adding `images/<slug>-plate.png` makes the section appear again with no HTML change.
+
+## New pages: Flowering Dogwood, American Persimmon, Zebra and Black Swallowtails
+
+- **Trees:** `plants/flowering-dogwood.html` and `plants/american-persimmon.html`, each with a stylesheet copied from `css/plants/pawpaw.css` and recolored, a `plants.json` entry, a directory icon (`dogwood`, `persimmon`) in `plants/index.html`, and a "Where It Fits" section. Added to the plant lists on Woodland Edge, Woodland Understory (dogwood) and Oak Savanna (persimmon), and in `habitats.json`. Plate briefs added to `PLATE_BRIEFS.md`.
+- **Butterflies:** `wildlife/zebra-swallowtail.html` and `wildlife/black-swallowtail.html`, with stylesheets copied from `css/wildlife/spicebush-swallowtail.css` and recolored, hand-drawn hero and field-guide plate SVGs, and `wildlife.json` entries (reusing the swallowtail directory icon).
+- **Cross-links:** Pawpaw gained a "Where It Fits" section (Zebra Swallowtail, Hover Fly) and links to the persimmon page; Eastern Redbud links to dogwood; Golden Alexanders and the Spicebush Swallowtail look-alikes link to Black Swallowtail; the Stream Edge and Rain Garden insect tags link to the new butterflies. Pawpaw's persimmon card no longer says the fruit ripens "after frost", matching the persimmon page.
+

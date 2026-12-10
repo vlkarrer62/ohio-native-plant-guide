@@ -44,7 +44,8 @@
       "hover-fly",
       "lady-beetle",
       "lacewing",
-      "eastern-tiger-swallowtail"
+      "eastern-tiger-swallowtail",
+      "black-swallowtail"
     ],
     "relatedPlantSlugs": [
       "penstemon",
@@ -3644,7 +3645,8 @@
       "wild-columbine",
       "foamflower",
       "wild-ginger",
-      "christmas-fern"
+      "christmas-fern",
+      "flowering-dogwood"
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
@@ -3700,7 +3702,8 @@
     ],
     "slug": "pawpaw",
     "relatedWildlifeSlugs": [
-      "hover-fly"
+      "hover-fly",
+      "zebra-swallowtail"
     ],
     "relatedPlantSlugs": [
       "tuliptree",
@@ -3712,7 +3715,8 @@
       "wild-ginger",
       "christmas-fern",
       "woodland-phlox",
-      "foamflower"
+      "foamflower",
+      "american-persimmon"
     ],
     "relatedHabitatSlugs": [
       "woodland-understory",
@@ -3728,6 +3732,143 @@
       "Custard Apple",
       "Indiana Banana",
       "Pawpaw"
+    ],
+    "native": true
+  },
+  {
+    "commonName": "Flowering Dogwood",
+    "scientificName": "Cornus florida",
+    "type": "Small Native Tree",
+    "category": "trees",
+    "bloom": "Blooms April–May",
+    "season": "Spring",
+    "sun": "Part shade to full sun",
+    "moisture": "Medium, well-drained",
+    "height": "15–30 ft",
+    "description": "The understory tree that floats white four-bracted blossoms on layered branches in April, then turns wine-red in fall with glossy scarlet fruit that migrating songbirds strip within weeks.",
+    "url": "flowering-dogwood.html",
+    "tagClass": "tag-tree",
+    "accentFrom": "#f1ece4",
+    "accentTo": "#e8ded6",
+    "svgIcon": "dogwood",
+    "plantType": "Tree",
+    "lightTags": [
+      "Part Sun",
+      "Full Sun",
+      "Shade"
+    ],
+    "moistureTags": [
+      "Medium"
+    ],
+    "bloomSeasonTags": [
+      "Spring"
+    ],
+    "wildlifeRole": [
+      "Seed Source",
+      "Host Plant",
+      "Pollen Plant",
+      "Cover/Shelter"
+    ],
+    "gardenRole": [
+      "Structural Plant",
+      "Edge Plant"
+    ],
+    "slug": "flowering-dogwood",
+    "relatedWildlifeSlugs": [
+      "eastern-bluebird",
+      "cedar-waxwing",
+      "sweat-bee"
+    ],
+    "relatedPlantSlugs": [
+      "white-oak",
+      "tuliptree",
+      "eastern-redbud",
+      "serviceberry",
+      "spicebush",
+      "witch-hazel",
+      "woodland-phlox",
+      "wild-geranium",
+      "foamflower",
+      "pennsylvania-sedge",
+      "christmas-fern"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-understory",
+      "woodland-edge"
+    ],
+    "aliases": [
+      "Cornus florida",
+      "Dogwood",
+      "Flowering Dogwood",
+      "White Dogwood"
+    ],
+    "native": true
+  },
+  {
+    "commonName": "American Persimmon",
+    "scientificName": "Diospyros virginiana",
+    "type": "Native Tree",
+    "category": "trees",
+    "bloom": "Blooms May–June",
+    "season": "Late Spring",
+    "sun": "Full sun to part shade",
+    "moisture": "Dry to moist",
+    "height": "30–60 ft",
+    "description": "A tough native tree of old fields and sunny hillsides in southern Ohio, with glossy leaves, blocky alligator-hide bark, and orange fruit that puckers the mouth until it turns soft and sweet in fall.",
+    "url": "american-persimmon.html",
+    "tagClass": "tag-tree",
+    "accentFrom": "#f3e8da",
+    "accentTo": "#eadbc8",
+    "svgIcon": "persimmon",
+    "plantType": "Tree",
+    "lightTags": [
+      "Full Sun",
+      "Part Sun"
+    ],
+    "moistureTags": [
+      "Dry",
+      "Medium",
+      "Moist"
+    ],
+    "bloomSeasonTags": [
+      "Spring",
+      "Summer"
+    ],
+    "wildlifeRole": [
+      "Host Plant",
+      "Nectar Plant",
+      "Seed Source"
+    ],
+    "gardenRole": [
+      "Structural Plant",
+      "Edge Plant"
+    ],
+    "slug": "american-persimmon",
+    "relatedWildlifeSlugs": [
+      "bumble-bee"
+    ],
+    "relatedPlantSlugs": [
+      "white-oak",
+      "bur-oak",
+      "black-cherry",
+      "eastern-redbud",
+      "serviceberry",
+      "little-bluestem",
+      "butterfly-weed",
+      "goldenrod",
+      "aster",
+      "pawpaw"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-edge",
+      "oak-savanna"
+    ],
+    "aliases": [
+      "Diospyros virginiana",
+      "Persimmon",
+      "Common Persimmon",
+      "Possumwood",
+      "American Persimmon"
     ],
     "native": true
   },
