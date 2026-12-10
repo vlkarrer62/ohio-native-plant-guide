@@ -32,12 +32,18 @@
       <path d="M156 340 C130 330 106 320 92 300" stroke="#6f5a3a" stroke-width="3.5" stroke-linecap="round" fill="none"/>
       <path d="M160 290 C186 282 208 268 220 244" stroke="#6f5a3a" stroke-width="3.5" stroke-linecap="round" fill="none"/>
       <path d="M154 400 C176 396 200 386 214 370" stroke="#6f5a3a" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+      <path d="M151 446 C140 444 128 438 118 430" stroke="#6f5a3a" stroke-width="3" stroke-linecap="round" fill="none"/>
       <!-- leaves: four lobes, notched squared tip -->
       <defs>
         <g id="tulip-leaf">
-          <path d="M0 0 L-6 -14 L-30 -10 L-42 -34 L-28 -44 L-36 -66 L-4 -60 L4 -60 L36 -66 L28 -44 L42 -34 L30 -10 L6 -14 Z" fill="#78a066" stroke="#4b7a3c" stroke-width="1.2" stroke-linejoin="round"/>
-          <path d="M0 -2 L0 -58" stroke="#4b7a3c" stroke-width="0.9" opacity="0.7"/>
-          <path d="M0 -20 L-30 -12 M0 -20 L30 -12 M0 -40 L-34 -62 M0 -40 L34 -62" stroke="#4b7a3c" stroke-width="0.6" opacity="0.5"/>
+          <!-- petiole -->
+          <path d="M0 2 L0 -12" stroke="#4b7a3c" stroke-width="1.6" stroke-linecap="round"/>
+          <g transform="translate(0 -10)">
+            <!-- blade: two lobes each side, squared-off notched tip -->
+            <path d="M0 -2 C-12 -2 -30 -6 -40 -22 Q-34 -31 -24 -35 Q-34 -46 -40 -60 Q-26 -67 -12 -69 Q-6 -63 0 -56 Q6 -63 12 -69 Q26 -67 40 -60 Q34 -46 24 -35 Q34 -31 40 -22 C30 -6 12 -2 0 -2 Z" fill="#78a066" stroke="#4b7a3c" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M0 -2 L0 -55" stroke="#4b7a3c" stroke-width="0.9" opacity="0.7"/>
+            <path d="M0 -10 Q-20 -12 -37 -22 M0 -10 Q20 -12 37 -22 M0 -30 Q-20 -42 -37 -58 M0 -30 Q20 -42 37 -58 M0 -46 Q-6 -58 -11 -66 M0 -46 Q6 -58 11 -66" stroke="#4b7a3c" stroke-width="0.6" opacity="0.5" fill="none"/>
+          </g>
         </g>
       </defs>
       <use href="#tulip-leaf" transform="translate(92 300) rotate(-38) scale(1.15)"/>
