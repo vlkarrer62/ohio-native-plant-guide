@@ -8,8 +8,8 @@
     "season": "Spring",
     "sun": "Full sun to part shade",
     "moisture": "Moist to medium",
-    "height": "3–4 ft",
-    "description": "Ohio's essential early-season pollinator plant — golden umbels that feed specialist bees and host black swallowtail butterflies before midsummer species emerge.",
+    "height": "1–3 ft",
+    "description": "A late-spring pollinator plant — golden umbels that feed specialist bees and host black swallowtail butterflies before midsummer species emerge.",
     "url": "golden-alexanders.html",
     "tagClass": "tag-wildflower",
     "accentFrom": "#edeadc",
@@ -242,7 +242,7 @@
     "sun": "Full sun to part shade",
     "moisture": "Medium; adaptable",
     "height": "2–4 ft",
-    "description": "Ohio's most ecologically active summer perennial — a keystone biodiversity hub that hosts more insect species simultaneously than almost any other native plant.",
+    "description": "One of Ohio's busiest summer perennials — a living biodiversity hub where dozens of kinds of insects may feed at the same time.",
     "url": "mountain-mint.html",
     "tagClass": "tag-perennial",
     "accentFrom": "#e4ece8",
@@ -376,8 +376,8 @@
     "season": "Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
-    "height": "18–24 in",
-    "description": "A long-lived warm-season grass with a graceful fountain form, distinctive buttery fragrance in late summer, and amber fall colour. Slow to establish but among the most enduring native grasses.",
+    "height": "1½–3 ft",
+    "description": "A long-lived warm-season grass with a graceful fountain form, distinctive buttery fragrance in late summer, and amber fall color. Slow to establish but among the most enduring native grasses.",
     "url": "prairie-dropseed.html",
     "tagClass": "tag-grass",
     "accentFrom": "#ede8d8",
@@ -436,7 +436,7 @@
     "sun": "Full sun",
     "moisture": "Dry to medium",
     "height": "2–4 ft",
-    "description": "A native prairie grass with chalky blue-green summer foliage that transforms to deep copper and russet in fall, holding its upright form and warm colour through the longest winters.",
+    "description": "A native prairie grass with chalky blue-green summer foliage that transforms to deep copper and russet in fall, holding its upright form and warm color through the longest winters.",
     "url": "little-bluestem.html",
     "tagClass": "tag-grass",
     "accentFrom": "#ede4d4",
@@ -562,25 +562,25 @@
     "native": true
   },
   {
-    "commonName": "Red Buckeye",
-    "scientificName": "Aesculus pavia",
-    "type": "Small Native Tree",
+    "commonName": "Ohio Buckeye",
+    "scientificName": "Aesculus glabra",
+    "type": "Native Tree",
     "category": "trees",
     "bloom": "Blooms April to May",
-    "season": "Spring",
-    "sun": "Part shade to full sun",
+    "season": "Spring · Fall",
+    "sun": "Full sun to part shade",
     "moisture": "Medium to moist",
-    "height": "8–20 ft",
-    "description": "A small native tree of woodland edges that flowers in April with upright red panicles — timed precisely to the spring arrival of ruby-throated hummingbirds, and the first tree to bloom in the Ohio native garden.",
-    "url": "red-buckeye.html",
+    "height": "20–40 ft",
+    "description": "Ohio's state tree — one of the first trees to leaf out each spring, with upright panicles of pale yellow-green flowers for early bumble bees, and prickly husks that split in September around the glossy brown nut that named the Buckeye State.",
+    "url": "ohio-buckeye.html",
     "tagClass": "tag-tree",
-    "accentFrom": "#f0e4de",
-    "accentTo": "#e8d8d0",
-    "svgIcon": "red-buckeye",
+    "accentFrom": "#eaeed8",
+    "accentTo": "#dfe6c8",
+    "svgIcon": "ohio-buckeye",
     "plantType": "Tree",
     "lightTags": [
-      "Part Sun",
-      "Full Sun"
+      "Full Sun",
+      "Part Sun"
     ],
     "moistureTags": [
       "Medium",
@@ -591,32 +591,43 @@
     ],
     "wildlifeRole": [
       "Nectar Plant",
+      "Pollen Plant",
+      "Seed Source",
       "Cover/Shelter"
     ],
     "gardenRole": [
       "Structural Plant",
       "Edge Plant"
     ],
-    "slug": "red-buckeye",
+    "slug": "ohio-buckeye",
     "relatedWildlifeSlugs": [
-      "eastern-tiger-swallowtail",
-      "cicada",
-      "ruby-throated-hummingbird"
+      "bumble-bee",
+      "cicada"
     ],
     "relatedPlantSlugs": [
-      "white-oak",
-      "witch-hazel",
+      "sugar-maple",
+      "tuliptree",
+      "honey-locust",
       "spicebush",
+      "pawpaw",
+      "witch-hazel",
+      "wild-hydrangea",
+      "elderberry",
       "woodland-phlox",
-      "elderberry"
+      "wild-ginger",
+      "wild-geranium",
+      "christmas-fern"
     ],
     "relatedHabitatSlugs": [
-      "woodland-edge",
+      "floodplain",
       "stream-edge",
-      "floodplain"
+      "woodland-edge"
     ],
     "aliases": [
-      "Aesculus pavia"
+      "Aesculus glabra",
+      "Fetid Buckeye",
+      "American Buckeye",
+      "Ohio Buckeye"
     ],
     "native": true
   },
@@ -630,7 +641,7 @@
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
     "height": "60–100 ft",
-    "description": "A long-lived canopy tree and ecological keystone — supporting over 500 caterpillar species, feeding dozens of wildlife species through its acorns, and anchoring entire woodland communities across centuries.",
+    "description": "A long-lived canopy tree and ecological keystone — one of the oaks that together host over 500 caterpillar species, feeding dozens of wildlife species through its acorns, and anchoring entire woodland communities across centuries.",
     "url": "white-oak.html",
     "tagClass": "tag-tree",
     "accentFrom": "#eae4d8",
@@ -689,7 +700,7 @@
     "sun": "Part shade to full sun",
     "moisture": "Medium to moist",
     "height": "10–20 ft",
-    "description": "The last native plant to flower in Ohio — spidery yellow blooms that open on bare branches in October and November, serving late-active moths and marking the close of the native plant year.",
+    "description": "The last native shrub to flower in Ohio — spidery yellow blooms that open on bare branches in October and November, serving late-active moths and marking the close of the native plant year.",
     "url": "witch-hazel.html",
     "tagClass": "tag-shrub",
     "accentFrom": "#ece6d4",
@@ -724,7 +735,7 @@
       "cicada"
     ],
     "relatedPlantSlugs": [
-      "red-buckeye",
+      "ohio-buckeye",
       "white-oak",
       "spicebush",
       "woodland-phlox",
@@ -750,7 +761,7 @@
     "sun": "Full sun",
     "moisture": "Dry to medium",
     "height": "60–80 ft",
-    "description": "The toughest oak in North America — fire-adapted, deeply rooted, and built for the open savanna edge. Large fringed acorns, distinctive corky bark on young branches, and a lifespan measured in centuries.",
+    "description": "One of the toughest oaks in North America — fire-adapted, deeply rooted, and built for the open savanna edge. Large fringed acorns, distinctive corky bark on young branches, and a lifespan measured in centuries.",
     "url": "bur-oak.html",
     "tagClass": "tag-tree",
     "accentFrom": "#e6e0d0",
@@ -946,7 +957,7 @@
     "sun": "Full sun to part shade",
     "moisture": "Moist to wet",
     "height": "1–3 ft",
-    "description": "A native wetland sedge with dense bristly seed clusters and fine arching foliage — an adaptable, low-maintenance plant that stabilises wet soils, feeds seed-eating birds, and thrives where most plants fail.",
+    "description": "A native wetland sedge with dense bristly seed clusters and fine arching foliage — an adaptable, low-maintenance plant that stabilizes wet soils, feeds seed-eating birds, and thrives where most plants fail.",
     "url": "fox-sedge.html",
     "tagClass": "tag-grass",
     "accentFrom": "#e4e8de",
@@ -1127,7 +1138,7 @@
     "sun": "Full sun to part shade",
     "moisture": "Medium to wet",
     "height": "4–7 ft",
-    "description": "Tall whorled stems crowned with domed clusters of dusty mauve — a late-summer beacon for butterflies as the rest of the meadow begins to fade.",
+    "description": "Tall whorled stems crowned with broad clusters of dusty mauve — a late-summer beacon for butterflies as the rest of the meadow begins to fade.",
     "url": "joe-pye-weed.html",
     "tagClass": "tag-perennial",
     "accentFrom": "#efe2e8",
@@ -1279,7 +1290,7 @@
     "sun": "Full sun",
     "moisture": "Adaptable; drought-tolerant",
     "height": "30–70 ft",
-    "description": "A tough, fast-growing tree of floodplains and forest edges — armed with branching thorns, hung with long sweet pods, and an underestimated contributor to wildlife and soil health.",
+    "description": "A tough, fast-growing tree of floodplains and forest edges — armed with branching thorns, hung with long sweet pods, and an underestimated food source for bees and wildlife.",
     "url": "honey-locust.html",
     "tagClass": "tag-tree",
     "accentFrom": "#ede0c8",
@@ -1336,7 +1347,7 @@
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
     "height": "2–4 ft",
-    "description": "Tall white flower spikes in early summer, bridging the gap between spring ephemerals and the midsummer prairie — a native perennial that rewards bumblebee queens when they need it most.",
+    "description": "Tall white flower spikes in early summer, bridging the gap between spring ephemerals and the midsummer prairie — a native perennial that feeds bumblebees just as their colonies are building.",
     "url": "penstemon.html",
     "tagClass": "tag-perennial",
     "accentFrom": "#ede8f4",
@@ -1400,7 +1411,7 @@
     "sun": "Full sun to part shade",
     "moisture": "Moist to wet",
     "height": "2–4 ft",
-    "description": "One of the most vivid reds in the Ohio native flora — a midsummer flower built almost exclusively for the ruby-throated hummingbird, its colour invisible to the bees it does not need.",
+    "description": "One of the most vivid reds in the Ohio native flora — a midsummer flower built for the ruby-throated hummingbird, in a red that most bees can barely see.",
     "url": "cardinal-flower.html",
     "tagClass": "tag-perennial",
     "accentFrom": "#f0e0dc",
@@ -1601,7 +1612,7 @@
     "sun": "Full sun to part shade",
     "moisture": "Dry to moist (by species)",
     "height": "1–6 ft",
-    "description": "The defining colour of the Ohio autumn — arching golden plumes that support over 100 Lepidoptera species, specialist bees, and migrating monarchs through the closing weeks of the growing season.",
+    "description": "The defining color of the Ohio autumn — arching golden plumes that support over 100 Lepidoptera species, specialist bees, and migrating monarchs through the closing weeks of the growing season.",
     "url": "goldenrod.html",
     "tagClass": "tag-perennial",
     "accentFrom": "#ede0a8",
@@ -1742,7 +1753,7 @@
     "sun": "Full sun to part shade",
     "moisture": "Medium",
     "height": "15–25 ft (to 40 ft)",
-    "description": "A four-season small tree: among the first to bloom in spring, edible June fruit, orange-red fall color, and smooth silver-grey bark.",
+    "description": "A four-season small tree: among the first to bloom in spring, edible June fruit, orange-red fall color, and smooth silver-gray bark.",
     "url": "serviceberry.html",
     "tagClass": "tag-tree",
     "accentFrom": "#b47888",
@@ -1779,7 +1790,7 @@
     ],
     "relatedPlantSlugs": [
       "witch-hazel",
-      "red-buckeye",
+      "ohio-buckeye",
       "white-oak",
       "pennsylvania-sedge",
       "penstemon",
@@ -1886,7 +1897,7 @@
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
     "height": "12–18 in",
-    "description": "A clump-forming native onion with slender grey-green leaves and umbels of pink-lilac bells that nod from a bent stalk in mid- to late summer. Its onion-scented foliage is generally left alone by deer and rabbits.",
+    "description": "A clump-forming native onion with slender gray-green leaves and umbels of pink-lilac bells that nod from a bent stalk in mid- to late summer. Its onion-scented foliage is generally left alone by deer and rabbits.",
     "url": "nodding-onion.html",
     "tagClass": "tag-wildflower",
     "accentFrom": "#8a76a8",
@@ -2596,7 +2607,6 @@
     ],
     "slug": "spicebush",
     "relatedWildlifeSlugs": [
-      "eastern-tiger-swallowtail",
       "katydid",
       "spicebush-swallowtail",
       "cedar-waxwing"
@@ -2604,7 +2614,7 @@
     "relatedPlantSlugs": [
       "witch-hazel",
       "serviceberry",
-      "red-buckeye",
+      "ohio-buckeye",
       "woodland-phlox",
       "wild-ginger",
       "wild-geranium",
@@ -2755,7 +2765,7 @@
       "pennsylvania-sedge",
       "spicebush",
       "serviceberry",
-      "red-buckeye",
+      "ohio-buckeye",
       "foamflower"
     ],
     "relatedHabitatSlugs": [
@@ -2815,14 +2825,13 @@
     "relatedWildlifeSlugs": [
       "sweat-bee",
       "hover-fly",
-      "monarch",
       "cedar-waxwing",
       "eastern-bluebird"
     ],
     "relatedPlantSlugs": [
       "spicebush",
       "witch-hazel",
-      "red-buckeye",
+      "ohio-buckeye",
       "bur-oak",
       "fox-sedge",
       "blue-vervain",
@@ -2892,7 +2901,6 @@
     ],
     "slug": "sideoats-grama",
     "relatedWildlifeSlugs": [
-      "silver-spotted-skipper",
       "katydid",
       "grasshopper",
       "eastern-bluebird"
@@ -3294,7 +3302,7 @@
     "sun": "Full sun",
     "moisture": "Medium to moist",
     "height": "70–100 ft",
-    "description": "The tallest tree of the eastern forest — a straight-trunked giant with tulip-shaped green-and-orange flowers high in the canopy in May, four-lobed leaves with a notched tip, and the leaves that raise the eastern tiger swallowtail.",
+    "description": "The tallest tree of the eastern forest — a straight-trunked giant with tulip-shaped green-and-orange flowers high in the canopy in May, and four-lobed leaves with a notched tip that raise the eastern tiger swallowtail.",
     "url": "tuliptree.html",
     "tagClass": "tag-tree",
     "accentFrom": "#ebe9d2",
@@ -3520,7 +3528,7 @@
     "sun": "Full sun",
     "moisture": "Medium",
     "height": "50–80 ft",
-    "description": "The wild cherry of Ohio's fencerows and woods — drooping white flower racemes in May, black cherries in August for fifty kinds of birds, and leaves that feed more caterpillars than almost any tree but the oaks, including the eastern tiger swallowtail.",
+    "description": "The wild cherry of Ohio's fencerows and woods — drooping white flower racemes in May, black cherries in August for fifty kinds of birds, and leaves that feed more kinds of caterpillars than any tree but the oaks, among them the eastern tiger swallowtail.",
     "url": "black-cherry.html",
     "tagClass": "tag-tree",
     "accentFrom": "#e9ece2",
@@ -3582,6 +3590,224 @@
       "Rum Cherry",
       "Mountain Black Cherry",
       "Black Cherry"
+    ],
+    "native": true
+  },
+  {
+    "commonName": "Eastern Redbud",
+    "scientificName": "Cercis canadensis",
+    "type": "Small Native Tree",
+    "category": "trees",
+    "bloom": "Blooms April",
+    "season": "Spring",
+    "sun": "Full sun to part shade",
+    "moisture": "Medium",
+    "height": "20–30 ft",
+    "description": "Some of the first color in the Ohio woods — magenta pea-flowers crowding bare twigs and even the trunk in April, before a single leaf, followed by heart-shaped leaves and flat purple pods that hang on into winter.",
+    "url": "eastern-redbud.html",
+    "tagClass": "tag-tree",
+    "accentFrom": "#f2e6ea",
+    "accentTo": "#e8d8de",
+    "svgIcon": "redbud",
+    "plantType": "Tree",
+    "lightTags": [
+      "Full Sun",
+      "Part Sun"
+    ],
+    "moistureTags": [
+      "Medium"
+    ],
+    "bloomSeasonTags": [
+      "Spring"
+    ],
+    "wildlifeRole": [
+      "Host Plant",
+      "Nectar Plant",
+      "Pollen Plant",
+      "Seed Source",
+      "Cover/Shelter"
+    ],
+    "gardenRole": [
+      "Structural Plant",
+      "Edge Plant"
+    ],
+    "slug": "eastern-redbud",
+    "relatedWildlifeSlugs": [
+      "bumble-bee",
+      "carpenter-bee",
+      "long-horned-bee",
+      "sweat-bee"
+    ],
+    "relatedPlantSlugs": [
+      "white-oak",
+      "tuliptree",
+      "black-cherry",
+      "serviceberry",
+      "spicebush",
+      "virginia-creeper",
+      "woodland-phlox",
+      "wild-geranium",
+      "wild-columbine",
+      "foamflower",
+      "wild-ginger",
+      "christmas-fern"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-edge",
+      "woodland-understory"
+    ],
+    "aliases": [
+      "Cercis canadensis",
+      "Redbud",
+      "American Redbud",
+      "Judas Tree",
+      "Eastern Redbud"
+    ],
+    "native": true
+  },
+  {
+    "commonName": "Pawpaw",
+    "scientificName": "Asimina triloba",
+    "type": "Small Native Tree",
+    "category": "trees",
+    "bloom": "Blooms April–May",
+    "season": "Spring",
+    "sun": "Part shade to full sun",
+    "moisture": "Medium to moist",
+    "height": "15–30 ft",
+    "description": "Ohio's official native fruit — a small understory tree with long, drooping, almost tropical leaves, nodding maroon flowers in April, and custardy green fruit in September that tastes of banana and mango — and the only host of the zebra swallowtail.",
+    "url": "pawpaw.html",
+    "tagClass": "tag-tree",
+    "accentFrom": "#e7ecda",
+    "accentTo": "#dbe3cc",
+    "svgIcon": "pawpaw",
+    "plantType": "Tree",
+    "lightTags": [
+      "Shade",
+      "Part Sun",
+      "Full Sun"
+    ],
+    "moistureTags": [
+      "Medium",
+      "Moist"
+    ],
+    "bloomSeasonTags": [
+      "Spring"
+    ],
+    "wildlifeRole": [
+      "Host Plant",
+      "Pollen Plant",
+      "Seed Source",
+      "Cover/Shelter"
+    ],
+    "gardenRole": [
+      "Structural Plant",
+      "Edge Plant"
+    ],
+    "slug": "pawpaw",
+    "relatedWildlifeSlugs": [
+      "hover-fly"
+    ],
+    "relatedPlantSlugs": [
+      "tuliptree",
+      "white-oak",
+      "spicebush",
+      "wild-hydrangea",
+      "elderberry",
+      "serviceberry",
+      "wild-ginger",
+      "christmas-fern",
+      "woodland-phlox",
+      "foamflower"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-understory",
+      "floodplain",
+      "woodland-edge"
+    ],
+    "aliases": [
+      "Asimina triloba",
+      "Common Pawpaw",
+      "Hoosier Banana",
+      "Poor Man's Banana",
+      "Custard Apple",
+      "Indiana Banana",
+      "Pawpaw"
+    ],
+    "native": true
+  },
+  {
+    "commonName": "Sugar Maple",
+    "scientificName": "Acer saccharum",
+    "type": "Large Native Tree",
+    "category": "trees",
+    "bloom": "Blooms April",
+    "season": "Spring · Fall",
+    "sun": "Full sun to full shade",
+    "moisture": "Medium to moist",
+    "height": "60–80 ft",
+    "description": "The tree of Ohio's sugarbushes and October hillsides — tassels of yellow-green flowers in April, paired samaras in fall, sap that boils down to maple syrup in March, and leaves that blaze orange and scarlet while feeding a host of caterpillars.",
+    "url": "sugar-maple.html",
+    "tagClass": "tag-tree",
+    "accentFrom": "#eceadb",
+    "accentTo": "#e6d9c6",
+    "svgIcon": "maple",
+    "plantType": "Tree",
+    "lightTags": [
+      "Full Sun",
+      "Part Sun",
+      "Shade"
+    ],
+    "moistureTags": [
+      "Medium",
+      "Moist"
+    ],
+    "bloomSeasonTags": [
+      "Spring"
+    ],
+    "wildlifeRole": [
+      "Host Plant",
+      "Nectar Plant",
+      "Pollen Plant",
+      "Seed Source",
+      "Cover/Shelter"
+    ],
+    "gardenRole": [
+      "Structural Plant"
+    ],
+    "slug": "sugar-maple",
+    "relatedWildlifeSlugs": [
+      "bumble-bee",
+      "sweat-bee",
+      "cicada",
+      "katydid",
+      "aphid"
+    ],
+    "relatedPlantSlugs": [
+      "white-oak",
+      "tuliptree",
+      "black-cherry",
+      "spicebush",
+      "witch-hazel",
+      "serviceberry",
+      "wild-ginger",
+      "christmas-fern",
+      "woodland-phlox",
+      "foamflower",
+      "wild-geranium"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-understory",
+      "woodland-edge"
+    ],
+    "aliases": [
+      "Acer saccharum",
+      "Hard Maple",
+      "Rock Maple",
+      "Sugar Tree",
+      "Sugartree",
+      "Hard Rock Maple",
+      "Sugar Maple"
     ],
     "native": true
   }

@@ -21,11 +21,16 @@ def load_json(path: Path) -> list | dict:
         return json.load(handle)
 
 
+REDIRECT_PATTERN = re.compile(r"<meta\s+http-equiv=[\"']refresh[\"']", re.I)
+
+
 def plant_html_slugs() -> set[str]:
+    """Plant profile slugs, skipping index.html and redirect stubs for old URLs."""
     return {
         path.stem
         for path in PLANTS_DIR.glob("*.html")
         if path.name != "index.html"
+        and not REDIRECT_PATTERN.search(path.read_text(encoding="utf-8"))
     }
 
 

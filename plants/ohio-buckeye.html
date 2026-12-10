@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ohio Buckeye · Aesculus glabra · Ohio Native Plant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/plant-profile.css" />
+  <link rel="stylesheet" href="../css/plants/ohio-buckeye.css" />
+</head>
+<body>
+  <nav class="page-nav" aria-label="Page navigation">
+    <a href="../index.html">← Home</a>
+    <a href="index.html">Plant Directory</a>
+  </nav>
+
+  <!-- ════ HERO ═══════════════════════════════ -->
+  <header class="hero">
+    <div class="hero-light"></div>
+
+    <!-- Aesculus glabra illustration:
+         A stout grey-brown branch with opposite, palmately compound
+         leaves — five pointed leaflets fanning from the tip of each long
+         stalk like the fingers of a hand. At the branch tip an upright,
+         cone-shaped panicle of small pale yellow-green flowers, each with
+         long stamens protruding past the petals. Lower right, two
+         September fruits: a whole husk studded with blunt prickles, and a
+         husk split open around a glossy brown buckeye with its pale
+         "eye". -->
+    <svg class="hero-illustration" viewBox="0 0 300 470" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <!-- one leaflet: base at 0,0; tip points up (-y) -->
+        <g id="buckeye-leaflet">
+          <path d="M0 0 C-6 -8 -9 -24 -8 -38 C-7 -48 -3 -55 0 -60 C3 -55 7 -48 8 -38 C9 -24 6 -8 0 0 Z" stroke-width="0.9" stroke-linejoin="round"/>
+          <path d="M0 -2 L0 -56 M0 -14 L-5 -20 M0 -14 L5 -20 M0 -26 L-6 -32 M0 -26 L6 -32 M0 -38 L-5 -44 M0 -38 L5 -44" fill="none" stroke-width="0.5" opacity="0.6"/>
+        </g>
+        <!-- palmately compound leaf: long petiole from 0,0, five leaflets fanning from its tip -->
+        <g id="buckeye-leaf">
+          <path d="M0 0 L0 -26" fill="none" stroke-width="1.6" stroke-linecap="round"/>
+          <use href="#buckeye-leaflet" transform="translate(0 -26) rotate(-66) scale(0.68)"/>
+          <use href="#buckeye-leaflet" transform="translate(0 -26) rotate(66) scale(0.68)"/>
+          <use href="#buckeye-leaflet" transform="translate(0 -26) rotate(-33) scale(0.88)"/>
+          <use href="#buckeye-leaflet" transform="translate(0 -26) rotate(33) scale(0.88)"/>
+          <use href="#buckeye-leaflet" transform="translate(0 -26)"/>
+        </g>
+      </defs>
+
+      <!-- stout branch with two side shoots -->
+      <path d="M140 462 C142 410 146 360 150 310 C154 260 162 210 172 160 C176 140 180 128 182 118" stroke="#5a4a3c" stroke-width="6" stroke-linecap="round"/>
+      <path d="M150 330 C126 318 108 300 96 280" stroke="#5a4a3c" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+      <path d="M158 250 C184 244 210 236 228 222" stroke="#5a4a3c" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+      <!-- pale lenticels and a horseshoe-shaped leaf scar on the older wood -->
+      <g stroke="#9a8a78" stroke-width="1.1" stroke-linecap="round" opacity="0.6"><path d="M141 444 L141 432 M144 414 L144 402 M147 372 L147 360 M152 292 L153 280"/></g>
+      <path d="M140 398 C140 394 146 394 146 398" stroke="#b8a890" stroke-width="1.2" fill="none" opacity="0.8"/>
+
+      <!-- opposite pairs of five-leaflet leaves -->
+      <use href="#buckeye-leaf" fill="#5e8e42" stroke="#3e6a2c" transform="translate(147 380) rotate(-64) scale(0.86)"/>
+      <use href="#buckeye-leaf" fill="#5e8e42" stroke="#3e6a2c" transform="translate(147 380) rotate(64) scale(0.86)"/>
+      <use href="#buckeye-leaf" fill="#6e9c4a" stroke="#466e30" transform="translate(96 280) rotate(-28) scale(0.7)"/>
+      <use href="#buckeye-leaf" fill="#6a9a46" stroke="#44702e" transform="translate(162 214) rotate(-58) scale(0.78)"/>
+      <use href="#buckeye-leaf" fill="#7aa652" stroke="#4e7834" transform="translate(228 222) rotate(64) scale(0.6)"/>
+      <!-- fresh spring pair framing the flower panicle -->
+      <use href="#buckeye-leaf" fill="#86b05a" stroke="#56803a" transform="translate(179 132) rotate(-62) scale(0.64)"/>
+      <use href="#buckeye-leaf" fill="#86b05a" stroke="#56803a" transform="translate(179 132) rotate(62) scale(0.64)"/>
+
+      <!-- upright panicle of pale yellow-green flowers with long protruding stamens -->
+      <path d="M182 120 L188 18" stroke="#7a8a3e" stroke-width="1.6" stroke-linecap="round"/>
+      <g stroke="#8a9a4a" stroke-width="0.8" stroke-linecap="round" fill="none"><path d="M182.4 112 L157.8 108.0 M182.4 112 L182.4 105.0 M182.4 112 L207.0 108.0 M183.0 102 L160.8 98.0 M183.0 102 L183.0 95.0 M183.0 102 L205.3 98.0 M183.7 92 L163.7 88.0 M183.7 92 L183.7 85.0 M183.7 92 L203.6 88.0 M184.3 82 L166.7 78.0 M184.3 82 L184.3 75.0 M184.3 82 L201.9 78.0 M184.9 72 L169.7 68.0 M184.9 72 L184.9 65.0 M184.9 72 L200.2 68.0 M185.6 62 L172.7 58.0 M185.6 62 L185.6 55.0 M185.6 62 L198.5 58.0 M186.2 52 L178.8 48.0 M186.2 52 L193.6 48.0 M186.8 43 L180.9 39.0 M186.8 43 L192.7 39.0 M187.3 35 L182.7 31.0 M187.3 35 L191.9 31.0 M187.7 28 L187.7 21.0"/></g>
+      <g fill="#dfe08e" stroke="#a6a24a" stroke-width="0.5"><ellipse cx="157.8" cy="106.0" rx="2.6" ry="3.6" transform="rotate(-35 157.8 106.0)"/><ellipse cx="182.4" cy="103.0" rx="2.6" ry="3.6" transform="rotate(0 182.4 103.0)"/><ellipse cx="207.0" cy="106.0" rx="2.6" ry="3.6" transform="rotate(35 207.0 106.0)"/><ellipse cx="160.8" cy="96.0" rx="2.6" ry="3.6" transform="rotate(-35 160.8 96.0)"/><ellipse cx="183.0" cy="93.0" rx="2.6" ry="3.6" transform="rotate(0 183.0 93.0)"/><ellipse cx="205.3" cy="96.0" rx="2.6" ry="3.6" transform="rotate(35 205.3 96.0)"/><ellipse cx="163.7" cy="86.0" rx="2.6" ry="3.6" transform="rotate(-35 163.7 86.0)"/><ellipse cx="183.7" cy="83.0" rx="2.6" ry="3.6" transform="rotate(0 183.7 83.0)"/><ellipse cx="203.6" cy="86.0" rx="2.6" ry="3.6" transform="rotate(35 203.6 86.0)"/><ellipse cx="166.7" cy="76.0" rx="2.6" ry="3.6" transform="rotate(-35 166.7 76.0)"/><ellipse cx="184.3" cy="73.0" rx="2.6" ry="3.6" transform="rotate(0 184.3 73.0)"/><ellipse cx="201.9" cy="76.0" rx="2.6" ry="3.6" transform="rotate(35 201.9 76.0)"/><ellipse cx="169.7" cy="66.0" rx="2.6" ry="3.6" transform="rotate(-35 169.7 66.0)"/><ellipse cx="184.9" cy="63.0" rx="2.6" ry="3.6" transform="rotate(0 184.9 63.0)"/><ellipse cx="200.2" cy="66.0" rx="2.6" ry="3.6" transform="rotate(35 200.2 66.0)"/><ellipse cx="172.7" cy="56.0" rx="2.6" ry="3.6" transform="rotate(-35 172.7 56.0)"/><ellipse cx="185.6" cy="53.0" rx="2.6" ry="3.6" transform="rotate(0 185.6 53.0)"/><ellipse cx="198.5" cy="56.0" rx="2.6" ry="3.6" transform="rotate(35 198.5 56.0)"/><ellipse cx="178.8" cy="46.0" rx="2.6" ry="3.6" transform="rotate(-24 178.8 46.0)"/><ellipse cx="193.6" cy="46.0" rx="2.6" ry="3.6" transform="rotate(24 193.6 46.0)"/><ellipse cx="180.9" cy="37.0" rx="2.6" ry="3.6" transform="rotate(-24 180.9 37.0)"/><ellipse cx="192.7" cy="37.0" rx="2.6" ry="3.6" transform="rotate(24 192.7 37.0)"/><ellipse cx="182.7" cy="29.0" rx="2.6" ry="3.6" transform="rotate(-24 182.7 29.0)"/><ellipse cx="191.9" cy="29.0" rx="2.6" ry="3.6" transform="rotate(24 191.9 29.0)"/><ellipse cx="187.7" cy="19.0" rx="2.6" ry="3.6" transform="rotate(0 187.7 19.0)"/></g>
+      <g stroke="#c8c070" stroke-width="0.5" stroke-linecap="round"><path d="M155.8 103.2 L150.9 99.0 M155.8 103.2 L152.1 97.9 M155.8 103.2 L153.5 97.1 M182.4 99.6 L180.8 93.3 M182.4 99.6 L182.4 93.1 M182.4 99.6 L184.0 93.3 M208.9 103.2 L211.3 97.1 M208.9 103.2 L212.7 97.9 M208.9 103.2 L213.8 99.0 M158.8 93.2 L153.9 89.0 M158.8 93.2 L155.1 87.9 M158.8 93.2 L156.5 87.1 M183.0 89.6 L181.4 83.3 M183.0 89.6 L183.0 83.1 M183.0 89.6 L184.6 83.3 M207.2 93.2 L209.6 87.1 M207.2 93.2 L211.0 87.9 M207.2 93.2 L212.1 89.0 M161.8 83.2 L156.9 79.0 M161.8 83.2 L158.1 77.9 M161.8 83.2 L159.5 77.1 M183.7 79.6 L182.1 73.3 M183.7 79.6 L183.7 73.1 M183.7 79.6 L185.2 73.3 M205.5 83.2 L207.9 77.1 M205.5 83.2 L209.3 77.9 M205.5 83.2 L210.4 79.0 M164.8 73.2 L159.9 69.0 M164.8 73.2 L161.0 67.9 M164.8 73.2 L162.4 67.1 M184.3 69.6 L182.7 63.3 M184.3 69.6 L184.3 63.1 M184.3 69.6 L185.9 63.3 M203.8 73.2 L206.2 67.1 M203.8 73.2 L207.6 67.9 M203.8 73.2 L208.7 69.0 M167.8 63.2 L162.8 59.0 M167.8 63.2 L164.0 57.9 M167.8 63.2 L165.4 57.1 M184.9 59.6 L183.4 53.3 M184.9 59.6 L184.9 53.1 M184.9 59.6 L186.5 53.3 M202.1 63.2 L204.4 57.1 M202.1 63.2 L205.8 57.9 M202.1 63.2 L207.0 59.0 M170.7 53.2 L165.8 49.0 M170.7 53.2 L167.0 47.9 M170.7 53.2 L168.4 47.1 M185.6 49.6 L184.0 43.3 M185.6 49.6 L185.6 43.1 M185.6 49.6 L187.1 43.3 M200.4 53.2 L202.7 47.1 M200.4 53.2 L204.1 47.9 M200.4 53.2 L205.3 49.0 M177.4 42.9 L173.4 37.8 M177.4 42.9 L174.7 37.0 M177.4 42.9 L176.2 36.5 M195.0 42.9 L196.2 36.5 M195.0 42.9 L197.7 37.0 M195.0 42.9 L199.1 37.8 M179.5 33.9 L175.4 28.8 M179.5 33.9 L176.8 28.0 M179.5 33.9 L178.3 27.5 M194.1 33.9 L195.3 27.5 M194.1 33.9 L196.8 28.0 M194.1 33.9 L198.2 28.8 M181.3 25.9 L177.2 20.8 M181.3 25.9 L178.6 20.0 M181.3 25.9 L180.1 19.5 M193.3 25.9 L194.5 19.5 M193.3 25.9 L196.0 20.0 M193.3 25.9 L197.4 20.8 M187.7 15.6 L186.2 9.3 M187.7 15.6 L187.7 9.1 M187.7 15.6 L189.3 9.3"/></g>
+      <g fill="#c89a3a"><circle cx="150.9" cy="99.0" r="0.8"/><circle cx="152.1" cy="97.9" r="0.8"/><circle cx="153.5" cy="97.1" r="0.8"/><circle cx="180.8" cy="93.3" r="0.8"/><circle cx="182.4" cy="93.1" r="0.8"/><circle cx="184.0" cy="93.3" r="0.8"/><circle cx="211.3" cy="97.1" r="0.8"/><circle cx="212.7" cy="97.9" r="0.8"/><circle cx="213.8" cy="99.0" r="0.8"/><circle cx="153.9" cy="89.0" r="0.8"/><circle cx="155.1" cy="87.9" r="0.8"/><circle cx="156.5" cy="87.1" r="0.8"/><circle cx="181.4" cy="83.3" r="0.8"/><circle cx="183.0" cy="83.1" r="0.8"/><circle cx="184.6" cy="83.3" r="0.8"/><circle cx="209.6" cy="87.1" r="0.8"/><circle cx="211.0" cy="87.9" r="0.8"/><circle cx="212.1" cy="89.0" r="0.8"/><circle cx="156.9" cy="79.0" r="0.8"/><circle cx="158.1" cy="77.9" r="0.8"/><circle cx="159.5" cy="77.1" r="0.8"/><circle cx="182.1" cy="73.3" r="0.8"/><circle cx="183.7" cy="73.1" r="0.8"/><circle cx="185.2" cy="73.3" r="0.8"/><circle cx="207.9" cy="77.1" r="0.8"/><circle cx="209.3" cy="77.9" r="0.8"/><circle cx="210.4" cy="79.0" r="0.8"/><circle cx="159.9" cy="69.0" r="0.8"/><circle cx="161.0" cy="67.9" r="0.8"/><circle cx="162.4" cy="67.1" r="0.8"/><circle cx="182.7" cy="63.3" r="0.8"/><circle cx="184.3" cy="63.1" r="0.8"/><circle cx="185.9" cy="63.3" r="0.8"/><circle cx="206.2" cy="67.1" r="0.8"/><circle cx="207.6" cy="67.9" r="0.8"/><circle cx="208.7" cy="69.0" r="0.8"/><circle cx="162.8" cy="59.0" r="0.8"/><circle cx="164.0" cy="57.9" r="0.8"/><circle cx="165.4" cy="57.1" r="0.8"/><circle cx="183.4" cy="53.3" r="0.8"/><circle cx="184.9" cy="53.1" r="0.8"/><circle cx="186.5" cy="53.3" r="0.8"/><circle cx="204.4" cy="57.1" r="0.8"/><circle cx="205.8" cy="57.9" r="0.8"/><circle cx="207.0" cy="59.0" r="0.8"/><circle cx="165.8" cy="49.0" r="0.8"/><circle cx="167.0" cy="47.9" r="0.8"/><circle cx="168.4" cy="47.1" r="0.8"/><circle cx="184.0" cy="43.3" r="0.8"/><circle cx="185.6" cy="43.1" r="0.8"/><circle cx="187.1" cy="43.3" r="0.8"/><circle cx="202.7" cy="47.1" r="0.8"/><circle cx="204.1" cy="47.9" r="0.8"/><circle cx="205.3" cy="49.0" r="0.8"/><circle cx="173.4" cy="37.8" r="0.8"/><circle cx="174.7" cy="37.0" r="0.8"/><circle cx="176.2" cy="36.5" r="0.8"/><circle cx="196.2" cy="36.5" r="0.8"/><circle cx="197.7" cy="37.0" r="0.8"/><circle cx="199.1" cy="37.8" r="0.8"/><circle cx="175.4" cy="28.8" r="0.8"/><circle cx="176.8" cy="28.0" r="0.8"/><circle cx="178.3" cy="27.5" r="0.8"/><circle cx="195.3" cy="27.5" r="0.8"/><circle cx="196.8" cy="28.0" r="0.8"/><circle cx="198.2" cy="28.8" r="0.8"/><circle cx="177.2" cy="20.8" r="0.8"/><circle cx="178.6" cy="20.0" r="0.8"/><circle cx="180.1" cy="19.5" r="0.8"/><circle cx="194.5" cy="19.5" r="0.8"/><circle cx="196.0" cy="20.0" r="0.8"/><circle cx="197.4" cy="20.8" r="0.8"/><circle cx="186.2" cy="9.3" r="0.8"/><circle cx="187.7" cy="9.1" r="0.8"/><circle cx="189.3" cy="9.3" r="0.8"/></g>
+
+      <!-- September fruit: stalks from the right-hand shoot -->
+      <path d="M214 232 C212 254 208 274 205 291" stroke="#6a5a40" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      <path d="M224 225 C232 246 238 264 240 284" stroke="#6a5a40" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+      <!-- whole husk, leathery and studded with blunt prickles -->
+      <g stroke="#7e6c34" stroke-width="1.4" stroke-linecap="round"><path d="M215.9 307.7 L219.1 308.1 M214.0 312.7 L216.6 314.4 M210.1 316.3 L211.7 319.1 M205.0 318.0 L205.3 321.1 M199.7 317.2 L198.6 320.2 M195.3 314.2 L193.0 316.4 M192.6 309.7 L189.5 310.6 M192.1 304.3 L188.9 303.9 M194.0 299.3 L191.4 297.6 M197.9 295.7 L196.3 292.9 M203.0 294.0 L202.7 290.9 M208.3 294.8 L209.4 291.8 M212.7 297.8 L215.0 295.6 M215.4 302.3 L218.5 301.4"/></g>
+      <circle cx="204" cy="306" r="12.5" fill="#b4a25c" stroke="#7e6c34" stroke-width="0.9"/>
+      <g fill="#8e7c3e" opacity="0.55"><circle cx="199" cy="301" r="1"/><circle cx="207" cy="299" r="1"/><circle cx="210" cy="307" r="1"/><circle cx="201" cy="310" r="1"/><circle cx="205" cy="314" r="0.9"/><circle cx="197" cy="306" r="0.9"/></g>
+      <path d="M204 294 C201 300 201 311 204 318" stroke="#8e7c3e" stroke-width="0.6" fill="none" opacity="0.7"/>
+
+      <!-- split husk: three leathery valves peeled back around the glossy nut -->
+      <ellipse cx="240" cy="301" rx="16" ry="15" fill="#a08c4c" stroke="#76662e" stroke-width="0.8"/>
+      <path d="M238 286 C224 283 211 295 213 313 C220 306 228 297 238 286 Z" fill="#c2b06a" stroke="#7e6c34" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M242 286 C256 283 269 295 267 313 C260 306 252 297 242 286 Z" fill="#c2b06a" stroke="#7e6c34" stroke-width="0.9" stroke-linejoin="round"/>
+      <g stroke="#7e6c34" stroke-width="1.2" stroke-linecap="round"><path d="M226 285.5 L225 282.5 M218 290 L215.5 288 M213.5 298 L210.5 297 M212.5 306 L209.5 306.5 M254 285.5 L255 282.5 M262 290 L264.5 288 M266.5 298 L269.5 297 M267.5 306 L270.5 306.5"/></g>
+      <!-- the buckeye: glossy chestnut-brown seed with its pale "eye" -->
+      <circle cx="240" cy="303" r="12.5" fill="#5c3418" stroke="#3e2210" stroke-width="0.8"/>
+      <ellipse cx="243.5" cy="308" rx="6.6" ry="4.6" fill="#d9c49a" stroke="#b09a6c" stroke-width="0.5" transform="rotate(-24 243.5 308)"/>
+      <path d="M232 297 C234 294 238 292.5 241 293" stroke="#b07a4a" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.75"/>
+      <circle cx="235" cy="300" r="1.1" fill="#e8c8a0" opacity="0.7"/>
+    </svg>
+
+    <div class="hero-content">
+      <div class="badge">Ohio Native Plant · Native Tree</div>
+      <h1>Ohio Buckeye<em>Aesculus glabra</em></h1>
+      <p class="hero-tagline">Ohio's state tree — one of the first trees to leaf out each spring, with upright panicles of pale yellow-green flowers for early bumble bees, and prickly husks that split in September around the glossy brown nut that named the Buckeye State.</p>
+      <div class="flagship-badge">✦ Ohio's State Tree</div>
+    </div>
+  </header>
+
+  <div class="facts-band">
+    <div class="fact-item"><span class="fact-label">Type</span><span class="fact-value">Medium native tree</span></div>
+    <div class="fact-item"><span class="fact-label">Height</span><span class="fact-value">20–40 feet</span></div>
+    <div class="fact-item"><span class="fact-label">Bloom</span><span class="fact-value">April to May</span></div>
+    <div class="fact-item"><span class="fact-label">Light</span><span class="fact-value">Sun to part shade</span></div>
+    <div class="fact-item"><span class="fact-label">Moisture</span><span class="fact-value">Medium to moist</span></div>
+    <div class="fact-item"><span class="fact-label">Family</span><span class="fact-value">Sapindaceae</span></div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section">
+    <p class="eyebrow">About This Plant</p>
+    <h2>The Tree That Named a State</h2>
+    <p>Ohio buckeye grows wild across Ohio, most at home in the bottomlands, stream banks, and rich, moist woods of the western and central counties. It is a <strong>medium-sized tree</strong> with a rounded crown — usually twenty to forty feet in a garden, taller in the wild — and one of the <strong>first trees to leaf out</strong> in the Ohio woods, often unfolding its leaves in late March or April while the oaks and hickories are still bare. The leaves are set in opposite pairs and are <strong>palmately compound</strong>: usually five pointed leaflets spreading from the tip of a long stalk like the fingers of a hand.</p>
+    <p>In April and May the branch tips hold upright panicles of <strong>pale yellow-green flowers</strong>, their long stamens reaching out past the petals. By September these have become leathery husks covered in <strong>blunt prickles</strong>, which split to drop one to three glossy brown seeds, each with a pale scar — the "eye of a buck" that gave the tree, and the state, its name. Crush a twig or a leaf and you will learn the tree's other name: <strong>fetid buckeye</strong>.</p>
+
+    <div class="keystone-callout">
+      <p>Ohio buckeye flowers when little else in the canopy has started, giving <strong>early nectar and pollen</strong> to <strong>queen bumble bees</strong> as they found their colonies, and to other spring bees. Its nuts are poisonous to people and livestock, but <strong>squirrels</strong> eat and bury them in fall — and as <strong>Ohio's state tree</strong>, it is one of the most recognizable natives a garden can grow.</p>
+    </div>
+
+    <p class="eyebrow" style="margin-top: 1.2rem; margin-bottom: 0.4rem">Best garden uses</p>
+    <div class="pill-list">
+      <span class="pill">Ohio's state tree</span>
+      <span class="pill">Stream banks &amp; low ground</span>
+      <span class="pill">Early bee forage</span>
+      <span class="pill">Woodland edge</span>
+      <span class="pill">Shade tree</span>
+      <span class="pill">Naturalized areas</span>
+    </div>
+  </section>
+
+  <section class="section botanical-plate-section">
+    <p class="eyebrow">Botanical Plate</p>
+    <h2>Ohio Buckeye</h2>
+    <figure class="botanical-plate botanical-plate--placeholder">
+      <div class="botanical-plate-frame">
+        <img
+          src="../images/ohio-buckeye-plate.png"
+          alt="Botanical field-plate illustration of Ohio Buckeye"
+          onload="this.closest('.botanical-plate').classList.add('has-image')"
+          onerror="this.style.display='none'; this.closest('.botanical-plate').classList.add('is-missing')"
+        />
+        <div class="botanical-plate-placeholder" aria-hidden="true">
+          <span class="botanical-plate-placeholder-label">Plate pending</span>
+          <span class="botanical-plate-placeholder-file">images/ohio-buckeye-plate.png</span>
+        </div>
+      </div>
+      <figcaption>Aesculus glabra · Botanical field plate</figcaption>
+    </figure>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Seasonal Interest</p>
+    <h2>A Year in the Life</h2>
+    <div class="timeline">
+      <div class="tl-row active"><div class="tl-season">Early spring</div><div class="tl-bar"></div><div class="tl-text">One of the first Ohio trees to break bud, often in late March or April — the folded, five-fingered leaves open while most of the woods is still bare.</div></div>
+      <div class="tl-row peak"><div class="tl-season">Spring</div><div class="tl-bar"></div><div class="tl-text">In April and May, upright panicles of pale yellow-green flowers with long, protruding stamens open at the branch tips, worked by queen bumble bees and other early bees.</div></div>
+      <div class="tl-row active"><div class="tl-season">Summer</div><div class="tl-bar"></div><div class="tl-text">A dense, rounded crown of five-leaflet leaves. By late summer they often scorch at the edges, spot with leaf blotch, and begin to drop — normal for this tree.</div></div>
+      <div class="tl-row peak"><div class="tl-season">September</div><div class="tl-bar"></div><div class="tl-text">The prickly, leathery husks ripen and split, dropping one to three glossy brown buckeyes for squirrels to gather; the remaining leaves turn yellow to orange-brown and fall early.</div></div>
+      <div class="tl-row"><div class="tl-season">Winter</div><div class="tl-bar"></div><div class="tl-text">Stout, opposite twigs with large pointed buds and big horseshoe-shaped leaf scars, over gray bark that grows rough and scaly with age.</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Wildlife Support</p>
+    <h2>Who Visits</h2>
+    <p>Ohio buckeye's gifts to wildlife come early. Its flowers open in April and May, when queen bumble bees are starting their colonies and need every flower they can find. Through the summer its crown gives shade and perches, and in fall its seeds — poisonous to people and livestock — are still eaten and stored by squirrels.</p>
+    <div class="insect-hub">
+      <div class="insect-category">
+        <div class="insect-category-header"><span class="insect-category-icon">🐝</span><span class="insect-category-name">Bees</span><span class="insect-count-badge">early nectar</span></div>
+        <div class="insect-list">
+          <span class="insect-tag common">Bumble Bee Queens</span>
+          <span class="insect-tag common">Other Spring Bees</span>
+          <span class="insect-tag">Hummingbirds, now and then</span>
+        </div>
+      </div>
+      <div class="insect-category">
+        <div class="insect-category-header"><span class="insect-category-icon">🐿️</span><span class="insect-category-name">Mammals</span><span class="insect-count-badge">fall nuts</span></div>
+        <div class="insect-list">
+          <span class="insect-tag common">Fox Squirrels</span>
+          <span class="insect-tag common">Gray Squirrels</span>
+        </div>
+      </div>
+      <div class="insect-category">
+        <div class="insect-category-header"><span class="insect-category-icon">🌳</span><span class="insect-category-name">Canopy Life</span><span class="insect-count-badge">shade &amp; shelter</span></div>
+        <div class="insect-list">
+          <span class="insect-tag common">Dog-day Cicadas</span>
+          <span class="insect-tag">Nesting Songbirds</span>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top: 1.2rem;"><strong>Queen bumble bees</strong> are the tree's most important visitors. Each one comes out of winter alone and must feed herself and her first brood before any workers hatch, so a tree in full flower in April is worth a great deal to her. The nuts are another story: they contain <strong>saponins such as aesculin</strong> and are poisonous to people and livestock, yet <strong>squirrels</strong> eat them and carry them off in fall, and a buried nut that is never dug up may sprout into a new tree.</p>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Care &amp; Cultivation</p>
+    <h2>Growing Conditions</h2>
+    <p>Ohio buckeye is a bottomland tree, and it does best where the soil stays deep and moist — along a stream, at the low end of a yard, or at the edge of a moist wood. In dry, exposed spots its leaves <strong>scorch</strong> and pick up <strong>leaf blotch</strong>, a fungal spotting that browns them by late summer, and many trees are half bare by September. That is normal for buckeyes and rarely harms the tree, but it means Ohio buckeye looks best in a naturalized planting or at the back of a yard rather than as the centerpiece of a formal lawn. Because the nuts, young shoots, and bark are poisonous, keep it away from pastures and think about where the nuts will fall.</p>
+    <table class="care-table">
+      <tr><td>Light</td><td>Full sun to part shade; takes the shade of a woodland edge</td></tr>
+      <tr><td>Soil</td><td>Deep, rich, moist loam; tolerates clay and brief flooding</td></tr>
+      <tr><td>Moisture</td><td>Medium to moist; dislikes long droughts</td></tr>
+      <tr><td>Habit</td><td>Rounded crown, usually 20–40 ft tall and about as wide in gardens, larger in the wild; slow to moderate growth</td></tr>
+      <tr><td>Foliage note</td><td>Leaf scorch, leaf blotch, and early leaf drop in late summer are common and normal; mulching the root zone and watering in drought help</td></tr>
+      <tr><td>Toxicity</td><td>Nuts, young shoots, and bark are poisonous if eaten by people or livestock; plant away from pastures and teach children not to eat the nuts</td></tr>
+      <tr><td>Maintenance</td><td>Low; little pruning needed. Husks and nuts drop in September, so site it away from patios and walks</td></tr>
+    </table>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Planting Partners</p>
+    <h2>Grows Well With</h2>
+    <p>Ohio buckeye grows in the moist bottomland and ravine woods of Ohio, among larger hardwoods, over shrubs that like damp ground, and above a spring wildflower floor that blooms beneath its early shade.</p>
+    <div class="companion-group">
+      <p class="companion-group-label">Canopy company</p>
+      <div class="companion-list">
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Sugar Maple</span> <span class="companion-latin">Acer saccharum</span></div></div>
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Tuliptree</span> <span class="companion-latin">Liriodendron tulipifera</span></div></div>
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Honey Locust</span> <span class="companion-latin">Gleditsia triacanthos</span></div></div>
+      </div>
+    </div>
+    <div class="companion-group">
+      <p class="companion-group-label">Understory trees &amp; shrubs</p>
+      <div class="companion-list">
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Spicebush</span> <span class="companion-latin">Lindera benzoin</span></div></div>
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Pawpaw</span> <span class="companion-latin">Asimina triloba</span></div></div>
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Witch Hazel</span> <span class="companion-latin">Hamamelis virginiana</span></div></div>
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Wild Hydrangea</span> <span class="companion-latin">Hydrangea arborescens</span></div></div>
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Elderberry</span> <span class="companion-latin">Sambucus canadensis</span></div></div>
+      </div>
+    </div>
+    <div class="companion-group">
+      <p class="companion-group-label">Woodland floor</p>
+      <div class="companion-list">
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Woodland Phlox</span> <span class="companion-latin">Phlox divaricata</span></div></div>
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Wild Ginger</span> <span class="companion-latin">Asarum canadense</span></div></div>
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Wild Geranium</span> <span class="companion-latin">Geranium maculatum</span></div></div>
+        <div class="companion-row"><div class="companion-dot"></div><div><span class="companion-common">Christmas Fern</span> <span class="companion-latin">Polystichum acrostichoides</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section where-fits">
+    <p class="eyebrow">Where It Fits</p>
+    <h2>Habitats and Wildlife</h2>
+    <p>Ohio Buckeye grows in more than one kind of place and feeds more than one kind of animal. Tap any habitat or wildlife profile below to see how it fits in.</p>
+    <p class="where-label">Habitats where it belongs</p>
+      <div class="where-chips">
+        <a class="where-chip" href="../habitats/floodplain.html">Floodplain</a>
+        <a class="where-chip" href="../habitats/stream-edge.html">Stream Edge</a>
+        <a class="where-chip" href="../habitats/woodland-edge.html">Woodland Edge</a>
+      </div>
+    <p class="where-label">Wildlife profiles that feature it</p>
+      <div class="where-chips">
+        <a class="where-chip" href="../wildlife/bumble-bee.html">Bumble Bee</a>
+        <a class="where-chip" href="../wildlife/cicada.html">Dog-day Cicada</a>
+      </div>
+  </section>
+
+  <section class="section fact-feature">
+    <p class="eyebrow">Did You Know?</p>
+    <h2>The Stories Behind This Plant</h2>
+
+    <div class="story-card story-card--highlight">
+      <div class="story-number">01</div>
+      <div class="story-body">
+        <h3 class="story-title">How Ohio Became the Buckeye State</h3>
+        <p>The name comes from the seed: a glossy, chestnut-brown nut with a pale, round scar that early settlers thought looked like the <strong>eye of a deer</strong>. Ohio buckeye was common in the forests of the young state, and by the early 1800s "Buckeye" had become a nickname for Ohioans themselves. William Henry Harrison's 1840 "log cabin" campaign for president, which used buckeye-wood cabins and buckeye canes as emblems, is often credited with spreading it across the country.</p>
+        <p>The Ohio General Assembly made the Ohio buckeye the <strong>official state tree in 1953</strong>, and The Ohio State University's teams have long been the Buckeyes. Few states are so closely tied to a single native tree.</p>
+      </div>
+    </div>
+
+    <div class="story-card">
+      <div class="story-number">02</div>
+      <div class="story-body">
+        <h3 class="story-title">A Buckeye in Your Pocket</h3>
+        <p>Carrying a buckeye for <strong>good luck</strong> is an old Ohio and Appalachian custom, and folk tradition once held that a buckeye kept in the pocket would ward off rheumatism. The nut is smooth, hard, and satisfying to hold, and it darkens and polishes with handling. Ohio's favorite candy — a ball of peanut-butter fudge dipped in chocolate with a pale circle left uncovered — is called a buckeye because it looks just like one. Eat the candy, but never the real nut.</p>
+      </div>
+    </div>
+
+    <div class="story-card">
+      <div class="story-number">03</div>
+      <div class="story-body">
+        <h3 class="story-title">The Fetid Buckeye</h3>
+        <p>Break a twig, crush a leaf, or bruise the bark and Ohio buckeye gives off an <strong>unpleasant smell</strong> — the reason for its old name, fetid buckeye. The seeds, young shoots, and bark contain bitter <strong>saponins such as aesculin</strong>, which make them poisonous to people and to cattle, horses, and other livestock; animals that browse young sprouts in spring can be badly sickened. Squirrels, though, eat the nuts without apparent harm.</p>
+      </div>
+    </div>
+
+    <div class="story-card">
+      <div class="story-number">04</div>
+      <div class="story-body">
+        <h3 class="story-title">Early to Leaf, Early to Leave</h3>
+        <p>Ohio buckeye keeps an unusual calendar. It is among the <strong>first trees to leaf out</strong> in spring, catching sunlight before the taller canopy closes over it — and among the first to drop its leaves, often starting in August after summer heat and leaf blotch have browned them. A buckeye that looks tired in late summer is <strong>not dying</strong>; it has simply finished its season. Plant it where an early bare spell won't matter, and enjoy it as the first green in the woods each spring.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Genus Aesculus</p>
+    <h2>Meet Ohio's Buckeyes</h2>
+    <p><em>Aesculus</em> — the buckeyes and horse chestnuts — share opposite, palmately compound leaves, upright flower panicles, and large glossy seeds in a leathery husk. Two are native to Ohio; two more are often met in gardens and parks.</p>
+    <div class="species-grid">
+      <div class="species-card featured">
+        <p class="species-tag">This Page · State Tree · Statewide</p>
+        <p class="species-common">Ohio Buckeye</p>
+        <p class="species-latin">Aesculus glabra</p>
+        <p class="species-desc">The species profiled on this page: a medium tree of bottomlands, stream banks, and moist woods, with five-leaflet leaves, pale yellow-green flowers in April and May, and prickly husks around glossy brown nuts. Ohio's state tree.</p>
+        <div class="species-traits"><span class="species-trait">20–40 ft</span><span class="species-trait">Sun–part shade</span><span class="species-trait">April–May bloom</span><span class="species-trait">Prickly husk</span></div>
+      </div>
+      <div class="species-card">
+        <p class="species-tag">Native · Southern Ohio</p>
+        <p class="species-common">Yellow Buckeye</p>
+        <p class="species-latin">Aesculus flava</p>
+        <p class="species-desc">The bigger buckeye of rich, moist woods in the hills of southern Ohio, growing well beyond Ohio buckeye's size, with yellow flowers and a smooth husk without prickles — the easiest way to tell the two apart in fall.</p>
+        <div class="species-traits"><span class="species-trait">50–75 ft</span><span class="species-trait">Sun–part shade</span><span class="species-trait">April–May bloom</span><span class="species-trait">Smooth husk</span></div>
+      </div>
+      <div class="species-card">
+        <p class="species-tag">Not native to Ohio · Southeast US</p>
+        <p class="species-common">Red Buckeye</p>
+        <p class="species-latin">Aesculus pavia</p>
+        <p class="species-desc">A shrubby small tree of the southeastern United States with bright red, tubular flowers in spring — a hummingbird favorite. Hardy and sometimes planted in Ohio gardens, but not native here; this page profiled it before the guide turned to Ohio's own buckeye.</p>
+        <div class="species-traits"><span class="species-trait">10–20 ft</span><span class="species-trait">Part shade</span><span class="species-trait">Red flowers</span><span class="species-trait">Non-native</span></div>
+      </div>
+      <div class="species-card">
+        <p class="species-tag">European · Widely planted</p>
+        <p class="species-common">Horse Chestnut</p>
+        <p class="species-latin">Aesculus hippocastanum</p>
+        <p class="species-desc">A large ornamental from southeastern Europe, planted in parks and along streets for its showy candles of white flowers marked with yellow and pink. Its seeds are the "conkers" of British schoolyards — and, like every buckeye's, poisonous to eat.</p>
+        <div class="species-traits"><span class="species-trait">50–75 ft</span><span class="species-trait">Full sun</span><span class="species-trait">May bloom</span><span class="species-trait">Non-native</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Ohio Native Plant Garden</strong><br/>You scanned a QR code in our native garden.<br/>Each plant here was chosen to support local wildlife,<br/>build healthy soil, and restore Ohio's native plant communities.</p>
+    <p style="margin-top:1rem; font-size:0.58rem; opacity:0.55">Aesculus glabra · Native Tree · Native to Ohio</p>
+  </footer>
+
+  <script src="../js/plant-profile.js?v=4"></script>
+</body>
+</html>
