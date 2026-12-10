@@ -295,7 +295,7 @@
   ],
   "foundAlong": ["Creek & river banks", "Headwater streams & ravines", "Drainage ditches that run year-round", "Spring-fed runs", "Culvert outflows", "Stream corridors through yards"],
   "designPrinciples": ["Leave a planted strip, wider is better", "Stop mowing at the bank", "Do not dump clippings or leaves", "Plant shrubs and trees for shade", "Keep fertilizer and pesticide away", "Check before working in the stream"],
-  "relatedPlantSlugs": ["buttonbush", "cardinal-flower", "fox-sedge", "great-blue-lobelia", "elderberry", "ironweed", "wingstem", "spicebush", "wild-hydrangea", "witch-hazel", "christmas-fern", "foamflower", "white-snakeroot", "wild-ginger", "tuliptree", "red-buckeye", "serviceberry", "virginia-creeper"],
+  "relatedPlantSlugs": ["buttonbush", "cardinal-flower", "fox-sedge", "great-blue-lobelia", "elderberry", "ironweed", "wingstem", "spicebush", "wild-hydrangea", "witch-hazel", "christmas-fern", "foamflower", "white-snakeroot", "wild-ginger", "tuliptree", "ohio-buckeye", "serviceberry", "virginia-creeper"],
   "relatedWildlifeSlugs": ["spicebush-swallowtail", "eastern-tiger-swallowtail", "firefly", "katydid", "cedar-waxwing", "ruby-throated-hummingbird"],
   "relatedHabitatSlugs": ["pond-edge", "woodland-understory", "wet-edge"]
 },
@@ -325,7 +325,7 @@
   ],
   "foundAlong": ["River & large creek banks", "Low terraces beside streams", "Oxbows & old river channels", "Bottomland woods", "Yards that flood in spring", "Fields beside waterways"],
   "designPrinciples": ["Plant flood-tolerant natives", "Let the river have its room", "Do not fill or build on low ground", "Keep the trees and shrubs", "Stagger plants by how wet the ground gets", "Check floodplain rules before any work"],
-  "relatedPlantSlugs": ["buttonbush", "fox-sedge", "swamp-milkweed", "blue-vervain", "wingstem", "boneset", "joe-pye-weed", "ironweed", "cup-plant", "switchgrass", "elderberry", "spicebush", "wild-hydrangea", "red-buckeye", "tuliptree", "honey-locust", "serviceberry"],
+  "relatedPlantSlugs": ["buttonbush", "fox-sedge", "swamp-milkweed", "blue-vervain", "wingstem", "boneset", "joe-pye-weed", "ironweed", "cup-plant", "switchgrass", "elderberry", "spicebush", "wild-hydrangea", "ohio-buckeye", "tuliptree", "honey-locust", "serviceberry"],
   "relatedWildlifeSlugs": ["eastern-tiger-swallowtail", "spicebush-swallowtail", "monarch", "silver-spotted-skipper", "firefly", "katydid", "cicada", "cedar-waxwing", "ruby-throated-hummingbird"],
   "relatedHabitatSlugs": ["stream-edge", "wet-edge", "pond-edge", "woodland-understory"]
 },

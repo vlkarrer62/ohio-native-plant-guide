@@ -184,3 +184,13 @@ Pages updated:
 - Added `plants/sugar-maple.html` — the sugarbush tree, with a "Meet Ohio's Native Maples" showcase (Red, Silver, and Black Maple, Boxelder).
 - Added entries to `data/plants.json` with aliases, and added `eastern-redbud`, `pawpaw`, and `sugar-maple` to the relevant `relatedPlantSlugs` in `data/wildlife.json`.
 - Added `redbud`, `pawpaw`, and `maple` icons to the directory icon library.
+
+
+## Red Buckeye → Ohio Buckeye conversion
+
+- Red Buckeye (*Aesculus pavia*) is native to the southeastern US, not Ohio, so its profile was converted into **Ohio Buckeye (*Aesculus glabra*)**, Ohio's state tree. `plants/red-buckeye.html` and `css/plants/red-buckeye.css` were moved (`git mv`) to `plants/ohio-buckeye.html` and `css/plants/ohio-buckeye.css` and rewritten on the current tree template (Sugar Maple / Tuliptree): new hero SVG, flagship badge, keystone callout, wildlife hub, "Meet Ohio's Buckeyes" showcase (Ohio, Yellow, and Red Buckeye, Horse Chestnut), and a fresh-green / buckeye-chestnut palette.
+- `plants/red-buckeye.html` is now a small redirect stub (meta refresh, canonical link, fallback link) so printed QR codes keep working. `scripts/validate-data.py` skips plant HTML files that contain a meta refresh, so the stub is not reported as a profile missing from `plants.json`.
+- `data/plants.json`: the `red-buckeye` entry was replaced by `ohio-buckeye` (wildlife: bumble bee, cicada; habitats: floodplain, stream edge, woodland edge), and every `red-buckeye` in other plants' `relatedPlantSlugs` now points to `ohio-buckeye`. `data/wildlife.json`: Cicada now lists `ohio-buckeye`; Ruby-throated Hummingbird and Eastern Tiger Swallowtail dropped the buckeye. `data/habitats.json`: Floodplain and Stream Edge now list `ohio-buckeye`.
+- Cross-links updated in context: the hummingbird page now leans on wild columbine for April arrivals; the tiger swallowtail page dropped its "Early nectar" buckeye row; the cicada page lists Ohio Buckeye with the canopy trees; companion lists on Spicebush, Witch Hazel (and its story 04), Woodland Phlox, Serviceberry, Floodplain (moved to the trees group), and Stream Edge now name Ohio Buckeye; White Oak's "Woodland edge shrubs" list dropped it (dry upland oak, bottomland buckeye).
+- Added an `ohio-buckeye` icon to the directory icon library (Red Buckeye had none and used the fallback).
+- The botanical plate placeholder points at `images/ohio-buckeye-plate.png` (not yet drawn). `images/red-buckeye-plate.png` depicts the red species and was left in place, unused.

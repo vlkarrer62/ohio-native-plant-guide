@@ -562,25 +562,25 @@
     "native": true
   },
   {
-    "commonName": "Red Buckeye",
-    "scientificName": "Aesculus pavia",
-    "type": "Small Native Tree",
+    "commonName": "Ohio Buckeye",
+    "scientificName": "Aesculus glabra",
+    "type": "Native Tree",
     "category": "trees",
     "bloom": "Blooms April to May",
-    "season": "Spring",
-    "sun": "Part shade to full sun",
+    "season": "Spring · Fall",
+    "sun": "Full sun to part shade",
     "moisture": "Medium to moist",
-    "height": "8–20 ft",
-    "description": "A small native tree of woodland edges that flowers in April with upright red panicles — timed precisely to the spring arrival of ruby-throated hummingbirds, and the first tree to bloom in the Ohio native garden.",
-    "url": "red-buckeye.html",
+    "height": "20–40 ft",
+    "description": "Ohio's state tree — one of the first trees to leaf out each spring, with upright panicles of pale yellow-green flowers for early bumble bees, and prickly husks that split in September around the glossy brown nut that named the Buckeye State.",
+    "url": "ohio-buckeye.html",
     "tagClass": "tag-tree",
-    "accentFrom": "#f0e4de",
-    "accentTo": "#e8d8d0",
-    "svgIcon": "red-buckeye",
+    "accentFrom": "#eaeed8",
+    "accentTo": "#dfe6c8",
+    "svgIcon": "ohio-buckeye",
     "plantType": "Tree",
     "lightTags": [
-      "Part Sun",
-      "Full Sun"
+      "Full Sun",
+      "Part Sun"
     ],
     "moistureTags": [
       "Medium",
@@ -591,32 +591,43 @@
     ],
     "wildlifeRole": [
       "Nectar Plant",
+      "Pollen Plant",
+      "Seed Source",
       "Cover/Shelter"
     ],
     "gardenRole": [
       "Structural Plant",
       "Edge Plant"
     ],
-    "slug": "red-buckeye",
+    "slug": "ohio-buckeye",
     "relatedWildlifeSlugs": [
-      "eastern-tiger-swallowtail",
-      "cicada",
-      "ruby-throated-hummingbird"
+      "bumble-bee",
+      "cicada"
     ],
     "relatedPlantSlugs": [
-      "white-oak",
-      "witch-hazel",
+      "sugar-maple",
+      "tuliptree",
+      "honey-locust",
       "spicebush",
+      "pawpaw",
+      "witch-hazel",
+      "wild-hydrangea",
+      "elderberry",
       "woodland-phlox",
-      "elderberry"
+      "wild-ginger",
+      "wild-geranium",
+      "christmas-fern"
     ],
     "relatedHabitatSlugs": [
-      "woodland-edge",
+      "floodplain",
       "stream-edge",
-      "floodplain"
+      "woodland-edge"
     ],
     "aliases": [
-      "Aesculus pavia"
+      "Aesculus glabra",
+      "Fetid Buckeye",
+      "American Buckeye",
+      "Ohio Buckeye"
     ],
     "native": true
   },
@@ -724,7 +735,7 @@
       "cicada"
     ],
     "relatedPlantSlugs": [
-      "red-buckeye",
+      "ohio-buckeye",
       "white-oak",
       "spicebush",
       "woodland-phlox",
@@ -1779,7 +1790,7 @@
     ],
     "relatedPlantSlugs": [
       "witch-hazel",
-      "red-buckeye",
+      "ohio-buckeye",
       "white-oak",
       "pennsylvania-sedge",
       "penstemon",
@@ -2603,7 +2614,7 @@
     "relatedPlantSlugs": [
       "witch-hazel",
       "serviceberry",
-      "red-buckeye",
+      "ohio-buckeye",
       "woodland-phlox",
       "wild-ginger",
       "wild-geranium",
@@ -2754,7 +2765,7 @@
       "pennsylvania-sedge",
       "spicebush",
       "serviceberry",
-      "red-buckeye",
+      "ohio-buckeye",
       "foamflower"
     ],
     "relatedHabitatSlugs": [
@@ -2820,7 +2831,7 @@
     "relatedPlantSlugs": [
       "spicebush",
       "witch-hazel",
-      "red-buckeye",
+      "ohio-buckeye",
       "bur-oak",
       "fox-sedge",
       "blue-vervain",

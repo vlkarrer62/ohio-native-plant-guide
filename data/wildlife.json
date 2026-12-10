@@ -547,7 +547,6 @@
     "svgIcon": "butterfly",
     "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 5.2 C12 9 12 15 12 18.8\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><path d=\"M12 8 C9 4 4 3.6 3 6.6 C2.3 8.9 4.6 10.8 8 11.5 C10 11.9 11.2 10.5 12 8 Z\" fill=\"currentColor\" fill-opacity=\"0.6\"/><path d=\"M12 8 C15 4 20 3.6 21 6.6 C21.7 8.9 19.4 10.8 16 11.5 C14 11.9 12.8 10.5 12 8 Z\" fill=\"currentColor\" fill-opacity=\"0.6\"/><path d=\"M12 11.8 C10 12.4 5.6 13 5 15.9 C4.6 18.3 7.5 19.9 10 18.4 C11.4 17.5 11.7 14.7 12 11.8 Z\" fill=\"currentColor\" fill-opacity=\"0.4\"/><path d=\"M12 11.8 C14 12.4 18.4 13 19 15.9 C19.4 18.3 16.5 19.9 14 18.4 C12.6 17.5 12.3 14.7 12 11.8 Z\" fill=\"currentColor\" fill-opacity=\"0.4\"/><path d=\"M12 5.2 C11 3.7 10 3.1 9 3.1\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><path d=\"M12 5.2 C13 3.7 14 3.1 15 3.1\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/></svg>",
     "relatedPlantSlugs": [
-      "red-buckeye",
       "wild-geranium",
       "golden-alexanders",
       "swamp-milkweed",
@@ -801,7 +800,7 @@
       "white-oak",
       "bur-oak",
       "honey-locust",
-      "red-buckeye",
+      "ohio-buckeye",
       "serviceberry",
       "witch-hazel",
       "tuliptree",
@@ -968,7 +967,6 @@
     "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 10 C14 6.5 17 4.5 20.5 4.2 C19.5 7 17 9.2 14 11 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M9 12.5 C9 10 11.5 8.8 14 9.4 C16.4 10 17.6 11.8 17 13.4 C16.2 15.2 12.6 15.6 10.6 14.6 C9.4 14 9 13.2 9 12.5 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><circle cx=\"8.4\" cy=\"11.6\" r=\"1.9\" fill=\"currentColor\"/><path d=\"M7 12 L2.2 13.6\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><path d=\"M17 13.4 L21 15.6 M16.6 13.8 L19.6 17\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
     "relatedPlantSlugs": [
       "wild-columbine",
-      "red-buckeye",
       "wild-bergamot",
       "butterfly-weed",
       "swamp-milkweed",
