@@ -1189,7 +1189,7 @@
       "floodplain"
     ],
     "aliases": [
-      "Joe-Pye Weed",
+      "Joe Pye Weed",
       "Joe Pye"
     ],
     "native": true
@@ -1803,7 +1803,6 @@
       "oak-savanna",
       "woodland-understory",
       "stream-edge",
-      "floodplain",
       "street-tree"
     ],
     "aliases": [
@@ -2398,7 +2397,6 @@
       "blue-vervain"
     ],
     "relatedHabitatSlugs": [
-      "sunny-meadow",
       "wet-edge",
       "pond-edge",
       "floodplain"
@@ -2469,7 +2467,6 @@
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
-      "sunny-meadow",
       "wet-edge",
       "stream-edge",
       "floodplain"
@@ -2540,7 +2537,6 @@
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
-      "dry-prairie",
       "wet-edge",
       "floodplain"
     ],
@@ -2700,7 +2696,6 @@
     ],
     "relatedHabitatSlugs": [
       "rain-garden",
-      "sunny-meadow",
       "wet-edge",
       "pond-edge",
       "floodplain"
@@ -3062,7 +3057,6 @@
     ],
     "relatedHabitatSlugs": [
       "rain-garden",
-      "sunny-meadow",
       "wet-edge",
       "pond-edge",
       "stream-edge"
@@ -3723,7 +3717,8 @@
     "relatedHabitatSlugs": [
       "woodland-understory",
       "floodplain",
-      "woodland-edge"
+      "woodland-edge",
+      "stream-edge"
     ],
     "aliases": [
       "Asimina triloba",

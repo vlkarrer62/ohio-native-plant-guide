@@ -79,7 +79,7 @@
   "layers": [
     { "layer": "Inflow", "note": "Where water enters from a downspout, swale, or paved edge; often lined with stone or dense sedges to slow the flow." },
     { "layer": "Bottom", "note": "The wettest zone, where the pool forms and soaks in; cardinal flower, swamp milkweed, and sedges." },
-    { "layer": "Side slope", "note": "Moist, wet only in larger storms; Joe-Pye weed, ironweed, and Culver's root." },
+    { "layer": "Side slope", "note": "Moist, wet only in larger storms; Joe Pye weed, ironweed, and Culver's root." },
     { "layer": "Rim", "note": "Mostly dry edge for shrubs and grasses such as spicebush, elderberry, and switchgrass." },
     { "layer": "Beyond", "note": "Ordinary garden or lawn, where overflow spreads away from the house in very large storms." }
   ],
@@ -228,7 +228,7 @@
   "moistureTags": ["Moist", "Wet"],
   "layers": [
     { "layer": "Wettest", "note": "Saturated much of the season; sedges, blue vervain, buttonbush, swamp milkweed, and cardinal flower." },
-    { "layer": "Wet", "note": "Saturated through early summer; Joe-Pye weed, boneset, and great blue lobelia." },
+    { "layer": "Wet", "note": "Saturated through early summer; Joe Pye weed, boneset, and great blue lobelia." },
     { "layer": "Moist", "note": "Wet in spring and after rain; ironweed, Culver's root, and goldenrod." },
     { "layer": "Shrub fringe", "note": "Where the ground rises; elderberry forms a woody edge for nesting birds." },
     { "layer": "Upland", "note": "Drier ground where meadow plants take over." }
@@ -318,14 +318,14 @@
   "moistureTags": ["Moist", "Wet"],
   "layers": [
     { "layer": "River bank", "note": "Flooded often; buttonbush, sedges, and willows." },
-    { "layer": "Low floodplain", "note": "Flooded most springs; wingstem, boneset, Joe-Pye weed, and elderberry." },
+    { "layer": "Low floodplain", "note": "Flooded most springs; wingstem, boneset, Joe Pye weed, and elderberry." },
     { "layer": "High floodplain", "note": "Flooded every few years; tuliptree and honey locust over spicebush and wild hydrangea." },
     { "layer": "Terrace", "note": "Flooded only in the biggest events." },
     { "layer": "Upland", "note": "Above the flood line." }
   ],
   "foundAlong": ["River & large creek banks", "Low terraces beside streams", "Oxbows & old river channels", "Bottomland woods", "Yards that flood in spring", "Fields beside waterways"],
   "designPrinciples": ["Plant flood-tolerant natives", "Let the river have its room", "Do not fill or build on low ground", "Keep the trees and shrubs", "Stagger plants by how wet the ground gets", "Check floodplain rules before any work"],
-  "relatedPlantSlugs": ["buttonbush", "fox-sedge", "swamp-milkweed", "blue-vervain", "wingstem", "boneset", "joe-pye-weed", "ironweed", "cup-plant", "switchgrass", "elderberry", "spicebush", "wild-hydrangea", "ohio-buckeye", "tuliptree", "honey-locust", "serviceberry"],
+  "relatedPlantSlugs": ["buttonbush", "fox-sedge", "swamp-milkweed", "blue-vervain", "wingstem", "boneset", "joe-pye-weed", "ironweed", "cup-plant", "switchgrass", "elderberry", "spicebush", "wild-hydrangea", "ohio-buckeye", "tuliptree", "honey-locust"],
   "relatedWildlifeSlugs": ["eastern-tiger-swallowtail", "spicebush-swallowtail", "monarch", "silver-spotted-skipper", "firefly", "katydid", "cicada", "cedar-waxwing", "ruby-throated-hummingbird"],
   "relatedHabitatSlugs": ["stream-edge", "wet-edge", "pond-edge", "woodland-understory"]
 },
