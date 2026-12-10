@@ -1,0 +1,83 @@
+/* ════════════════════════════════════════════════════════════
+   HABITAT · Stream Edge
+   Page personality: TOKEN OVERRIDES ONLY.
+   Loads after ../css/habitat-profile.css.
+
+   Voice:  Fraunces (display) · mossy stone green + witch-hazel gold on cool mist,
+           with a deep shaded-water ink.
+   ════════════════════════════════════════════════════════════ */
+
+:root {
+
+  /* cool stream-side mist */
+  --bg:              #eef1ec;
+  --bg-warm:         #dde4dc;
+  --bg-card:         #f6f8f4;
+  --bg-tint:         #e2e9e1;
+
+  /* borders */
+  --border:          rgba(40, 56, 48, 0.13);
+  --border-accent:   rgba(70, 105, 90, 0.27);
+
+  /* primary accent: mossy stone green */
+  --green:           #46695a;
+  --green-soft:      #8aaa9a;
+  --green-pale:      #d2e0d8;
+
+  /* secondary accent: witch-hazel gold */
+  --sun:             #c28a14;
+  --sun-soft:        #ecc873;
+
+  /* neutral stone: wet river rock */
+  --stone:           #80908a;
+  --stone-light:     #bfcac4;
+
+  /* text: cool green-grays */
+  --text:            #243029;
+  --text-dim:        #42534a;
+  --text-faint:      #7b8c83;
+
+  /* darks: shaded water */
+  --ink:             #1f2f2b;
+  --heading:         var(--ink);
+  --h2:              #3d5e50;
+
+  /* dark-band text */
+  --band-text:       #e6efea;
+  --band-faint:      rgba(230, 239, 234, 0.46);
+  --band-accent:     #a6c8b8;
+
+  /* page-nav hover / link hue */
+  --accent:          #46695a;
+
+  /* keystone emphasis: witch-hazel gold on the dark panel */
+  --keystone-strong: #f3d37a;
+
+  /* surrounds */
+  --page-backdrop:   #d6ded6;
+  --hero-top:        #f7faf6;
+
+  /* channel tokens: keep in sync with the solids above */
+  --accent-rgb:      70 105 90;
+  --sun-soft-rgb:    236 200 115;
+  --band-text-rgb:   230 239 234;
+  --band-accent-rgb: 166 200 184;
+  --hero-sun-rgb:    240 230 160;
+  --shadow-rgb:      31 47 43;
+  --glass-rgb:       246 248 244;
+
+  /* display serif: the stream edge's own voice */
+  --display:         'Fraunces', Georgia, 'Times New Roman', serif;
+}
+
+/* ── page-specific hero sizing ── */
+.hero-illustration {
+  max-height: 210px;
+  max-width: 340px;
+}
+@media (max-width: 600px) {
+  .hero-illustration {
+    max-height: 175px;
+    max-width: 290px;
+  }
+}

@@ -38,16 +38,25 @@
     ],
     "slug": "golden-alexanders",
     "relatedWildlifeSlugs": [
-      "carpenter-bee"
+      "carpenter-bee",
+      "sweat-bee",
+      "bumble-bee",
+      "hover-fly",
+      "lady-beetle",
+      "lacewing",
+      "eastern-tiger-swallowtail"
     ],
     "relatedPlantSlugs": [
       "penstemon",
       "nodding-onion"
     ],
     "relatedHabitatSlugs": [
-      "sunny-meadow",
+      "woodland-edge",
+      "oak-savanna",
       "rain-garden",
-      "woodland-edge"
+      "sunny-meadow",
+      "sunny-border",
+      "wet-edge"
     ],
     "aliases": [
       "Zizia aurea"
@@ -99,6 +108,7 @@
       "liatris"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
       "sunny-meadow",
       "dry-prairie"
     ],
@@ -147,6 +157,7 @@
     ],
     "slug": "switchgrass",
     "relatedWildlifeSlugs": [
+      "katydid",
       "grasshopper"
     ],
     "relatedPlantSlugs": [
@@ -155,9 +166,11 @@
       "prairie-dropseed"
     ],
     "relatedHabitatSlugs": [
-      "sunny-meadow",
+      "oak-savanna",
       "rain-garden",
-      "dry-prairie"
+      "sunny-meadow",
+      "dry-prairie",
+      "floodplain"
     ],
     "aliases": [
       "Panicum virgatum"
@@ -210,6 +223,7 @@
       "sideoats-grama"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
       "sunny-meadow",
       "dry-prairie"
     ],
@@ -257,6 +271,11 @@
     "slug": "mountain-mint",
     "relatedWildlifeSlugs": [
       "carpenter-bee",
+      "sweat-bee",
+      "bumble-bee",
+      "hover-fly",
+      "lady-beetle",
+      "lacewing",
       "silver-spotted-skipper"
     ],
     "relatedPlantSlugs": [
@@ -265,8 +284,11 @@
       "liatris"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
+      "rain-garden",
       "sunny-meadow",
-      "rain-garden"
+      "sunny-border",
+      "wet-edge"
     ],
     "aliases": [
       "Pycnanthemum",
@@ -323,7 +345,13 @@
     ],
     "slug": "aster",
     "relatedWildlifeSlugs": [
-      "monarch"
+      "sweat-bee",
+      "long-horned-bee",
+      "hover-fly",
+      "aphid",
+      "monarch",
+      "grasshopper",
+      "american-goldfinch"
     ],
     "relatedPlantSlugs": [
       "little-bluestem",
@@ -331,8 +359,11 @@
       "liatris"
     ],
     "relatedHabitatSlugs": [
+      "woodland-edge",
+      "oak-savanna",
       "sunny-meadow",
-      "woodland-edge"
+      "dry-prairie",
+      "sunny-border"
     ],
     "native": true
   },
@@ -374,7 +405,8 @@
     ],
     "slug": "prairie-dropseed",
     "relatedWildlifeSlugs": [
-      "grasshopper"
+      "grasshopper",
+      "eastern-bluebird"
     ],
     "relatedPlantSlugs": [
       "little-bluestem",
@@ -383,8 +415,11 @@
       "sideoats-grama"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
       "sunny-meadow",
-      "dry-prairie"
+      "dry-prairie",
+      "sunny-border",
+      "street-tree"
     ],
     "aliases": [
       "Sporobolus heterolepis"
@@ -430,7 +465,9 @@
     ],
     "slug": "little-bluestem",
     "relatedWildlifeSlugs": [
-      "grasshopper"
+      "katydid",
+      "grasshopper",
+      "eastern-bluebird"
     ],
     "relatedPlantSlugs": [
       "prairie-dropseed",
@@ -439,8 +476,10 @@
       "sideoats-grama"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
       "sunny-meadow",
-      "dry-prairie"
+      "dry-prairie",
+      "street-tree"
     ],
     "aliases": [
       "Schizachyrium scoparium"
@@ -487,7 +526,14 @@
     ],
     "slug": "purple-coneflower",
     "relatedWildlifeSlugs": [
-      "carpenter-bee"
+      "carpenter-bee",
+      "sweat-bee",
+      "bumble-bee",
+      "long-horned-bee",
+      "eastern-tiger-swallowtail",
+      "monarch",
+      "silver-spotted-skipper",
+      "american-goldfinch"
     ],
     "relatedPlantSlugs": [
       "mountain-mint",
@@ -496,8 +542,11 @@
       "coreopsis"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
       "sunny-meadow",
-      "sunny-border"
+      "dry-prairie",
+      "sunny-border",
+      "street-tree"
     ],
     "aliases": [
       "Coneflower",
@@ -549,7 +598,11 @@
       "Edge Plant"
     ],
     "slug": "red-buckeye",
-    "relatedWildlifeSlugs": [],
+    "relatedWildlifeSlugs": [
+      "eastern-tiger-swallowtail",
+      "cicada",
+      "ruby-throated-hummingbird"
+    ],
     "relatedPlantSlugs": [
       "white-oak",
       "witch-hazel",
@@ -558,7 +611,9 @@
       "elderberry"
     ],
     "relatedHabitatSlugs": [
-      "woodland-edge"
+      "woodland-edge",
+      "stream-edge",
+      "floodplain"
     ],
     "aliases": [
       "Aesculus pavia"
@@ -604,7 +659,8 @@
     "slug": "white-oak",
     "relatedWildlifeSlugs": [
       "katydid",
-      "cicada"
+      "cicada",
+      "eastern-bluebird"
     ],
     "relatedPlantSlugs": [
       "bur-oak",
@@ -613,9 +669,10 @@
       "wild-hydrangea"
     ],
     "relatedHabitatSlugs": [
-      "oak-savanna",
       "woodland-edge",
-      "woodland-understory"
+      "oak-savanna",
+      "woodland-understory",
+      "street-tree"
     ],
     "aliases": [
       "Quercus alba"
@@ -662,7 +719,10 @@
       "Edge Plant"
     ],
     "slug": "witch-hazel",
-    "relatedWildlifeSlugs": [],
+    "relatedWildlifeSlugs": [
+      "katydid",
+      "cicada"
+    ],
     "relatedPlantSlugs": [
       "red-buckeye",
       "white-oak",
@@ -672,6 +732,7 @@
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
+      "oak-savanna",
       "stream-edge"
     ],
     "aliases": [
@@ -717,7 +778,8 @@
     "slug": "bur-oak",
     "relatedWildlifeSlugs": [
       "katydid",
-      "cicada"
+      "cicada",
+      "eastern-bluebird"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -726,7 +788,8 @@
     ],
     "relatedHabitatSlugs": [
       "oak-savanna",
-      "sunny-meadow"
+      "sunny-meadow",
+      "street-tree"
     ],
     "aliases": [
       "Quercus macrocarpa"
@@ -774,8 +837,13 @@
     ],
     "slug": "swamp-milkweed",
     "relatedWildlifeSlugs": [
+      "eastern-tiger-swallowtail",
       "monarch",
-      "milkweed-bug"
+      "silver-spotted-skipper",
+      "milkweed-bug",
+      "ruby-throated-hummingbird",
+      "spicebush-swallowtail",
+      "american-goldfinch"
     ],
     "relatedPlantSlugs": [
       "cardinal-flower",
@@ -785,7 +853,8 @@
     "relatedHabitatSlugs": [
       "rain-garden",
       "wet-edge",
-      "pond-edge"
+      "pond-edge",
+      "floodplain"
     ],
     "aliases": [
       "Asclepias incarnata",
@@ -843,7 +912,12 @@
     "slug": "wild-bergamot",
     "relatedWildlifeSlugs": [
       "carpenter-bee",
-      "silver-spotted-skipper"
+      "bumble-bee",
+      "eastern-tiger-swallowtail",
+      "monarch",
+      "silver-spotted-skipper",
+      "ruby-throated-hummingbird",
+      "spicebush-swallowtail"
     ],
     "relatedPlantSlugs": [
       "mountain-mint",
@@ -851,8 +925,11 @@
       "liatris"
     ],
     "relatedHabitatSlugs": [
+      "woodland-edge",
+      "oak-savanna",
       "sunny-meadow",
-      "dry-prairie"
+      "dry-prairie",
+      "sunny-border"
     ],
     "aliases": [
       "Monarda fistulosa"
@@ -899,7 +976,9 @@
       "Groundcover"
     ],
     "slug": "fox-sedge",
-    "relatedWildlifeSlugs": [],
+    "relatedWildlifeSlugs": [
+      "grasshopper"
+    ],
     "relatedPlantSlugs": [
       "pennsylvania-sedge",
       "cardinal-flower",
@@ -910,7 +989,9 @@
     "relatedHabitatSlugs": [
       "rain-garden",
       "wet-edge",
-      "pond-edge"
+      "pond-edge",
+      "stream-edge",
+      "floodplain"
     ],
     "aliases": [
       "Carex vulpinoidea"
@@ -956,7 +1037,9 @@
       "Edge Plant"
     ],
     "slug": "pennsylvania-sedge",
-    "relatedWildlifeSlugs": [],
+    "relatedWildlifeSlugs": [
+      "firefly"
+    ],
     "relatedPlantSlugs": [
       "fox-sedge",
       "white-oak",
@@ -965,8 +1048,9 @@
       "christmas-fern"
     ],
     "relatedHabitatSlugs": [
-      "woodland-understory",
-      "oak-savanna"
+      "woodland-edge",
+      "oak-savanna",
+      "woodland-understory"
     ],
     "aliases": [
       "Carex pensylvanica"
@@ -1011,7 +1095,9 @@
     "slug": "butterfly-weed",
     "relatedWildlifeSlugs": [
       "monarch",
-      "milkweed-bug"
+      "milkweed-bug",
+      "ruby-throated-hummingbird",
+      "american-goldfinch"
     ],
     "relatedPlantSlugs": [
       "swamp-milkweed",
@@ -1019,8 +1105,11 @@
       "prairie-dropseed"
     ],
     "relatedHabitatSlugs": [
+      "woodland-edge",
+      "oak-savanna",
       "sunny-meadow",
-      "dry-prairie"
+      "dry-prairie",
+      "sunny-border"
     ],
     "aliases": [
       "Butterfly Milkweed",
@@ -1069,7 +1158,10 @@
     ],
     "slug": "joe-pye-weed",
     "relatedWildlifeSlugs": [
-      "monarch"
+      "eastern-tiger-swallowtail",
+      "monarch",
+      "silver-spotted-skipper",
+      "spicebush-swallowtail"
     ],
     "relatedPlantSlugs": [
       "swamp-milkweed",
@@ -1080,8 +1172,10 @@
     ],
     "relatedHabitatSlugs": [
       "rain-garden",
+      "sunny-meadow",
       "wet-edge",
-      "sunny-meadow"
+      "pond-edge",
+      "floodplain"
     ],
     "aliases": [
       "Joe-Pye Weed",
@@ -1130,8 +1224,11 @@
     "slug": "liatris",
     "relatedWildlifeSlugs": [
       "carpenter-bee",
+      "bumble-bee",
+      "eastern-tiger-swallowtail",
       "monarch",
-      "silver-spotted-skipper"
+      "silver-spotted-skipper",
+      "american-goldfinch"
     ],
     "relatedPlantSlugs": [
       "mountain-mint",
@@ -1140,8 +1237,10 @@
       "purple-coneflower"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
       "sunny-meadow",
-      "dry-prairie"
+      "dry-prairie",
+      "sunny-border"
     ],
     "aliases": [
       "Liatris",
@@ -1210,6 +1309,7 @@
     "slug": "honey-locust",
     "relatedWildlifeSlugs": [
       "silver-spotted-skipper",
+      "katydid",
       "cicada"
     ],
     "relatedPlantSlugs": [
@@ -1217,9 +1317,9 @@
       "bur-oak"
     ],
     "relatedHabitatSlugs": [
-      "street-tree",
       "woodland-edge",
-      "floodplain"
+      "floodplain",
+      "street-tree"
     ],
     "aliases": [
       "Gleditsia triacanthos"
@@ -1265,7 +1365,10 @@
     ],
     "slug": "penstemon",
     "relatedWildlifeSlugs": [
-      "carpenter-bee"
+      "carpenter-bee",
+      "sweat-bee",
+      "bumble-bee",
+      "silver-spotted-skipper"
     ],
     "relatedPlantSlugs": [
       "golden-alexanders",
@@ -1273,9 +1376,12 @@
       "nodding-onion"
     ],
     "relatedHabitatSlugs": [
-      "sunny-meadow",
       "woodland-edge",
-      "sunny-border"
+      "oak-savanna",
+      "sunny-meadow",
+      "dry-prairie",
+      "sunny-border",
+      "street-tree"
     ],
     "aliases": [
       "Penstemon",
@@ -1322,7 +1428,10 @@
       "Edge Plant"
     ],
     "slug": "cardinal-flower",
-    "relatedWildlifeSlugs": [],
+    "relatedWildlifeSlugs": [
+      "ruby-throated-hummingbird",
+      "spicebush-swallowtail"
+    ],
     "relatedPlantSlugs": [
       "swamp-milkweed",
       "joe-pye-weed",
@@ -1381,7 +1490,10 @@
     ],
     "slug": "coreopsis",
     "relatedWildlifeSlugs": [
-      "carpenter-bee"
+      "carpenter-bee",
+      "sweat-bee",
+      "long-horned-bee",
+      "american-goldfinch"
     ],
     "relatedPlantSlugs": [
       "purple-coneflower",
@@ -1390,9 +1502,11 @@
       "wild-bergamot"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
       "sunny-meadow",
       "dry-prairie",
-      "sunny-border"
+      "sunny-border",
+      "street-tree"
     ],
     "aliases": [
       "Coreopsis"
@@ -1441,8 +1555,11 @@
       "Edge Plant"
     ],
     "relatedWildlifeSlugs": [
+      "eastern-tiger-swallowtail",
       "monarch",
-      "silver-spotted-skipper"
+      "silver-spotted-skipper",
+      "spicebush-swallowtail",
+      "american-goldfinch"
     ],
     "relatedPlantSlugs": [
       "joe-pye-weed",
@@ -1456,10 +1573,11 @@
       "blue-vervain"
     ],
     "relatedHabitatSlugs": [
+      "rain-garden",
       "sunny-meadow",
       "wet-edge",
-      "rain-garden",
-      "stream-edge"
+      "stream-edge",
+      "floodplain"
     ],
     "aliases": [
       "Vernonia",
@@ -1515,7 +1633,16 @@
       "Rain Garden Plant"
     ],
     "relatedWildlifeSlugs": [
-      "monarch"
+      "sweat-bee",
+      "bumble-bee",
+      "long-horned-bee",
+      "hover-fly",
+      "lady-beetle",
+      "lacewing",
+      "aphid",
+      "monarch",
+      "grasshopper",
+      "american-goldfinch"
     ],
     "relatedPlantSlugs": [
       "ironweed",
@@ -1528,9 +1655,10 @@
       "liatris"
     ],
     "relatedHabitatSlugs": [
+      "woodland-edge",
+      "oak-savanna",
       "sunny-meadow",
       "dry-prairie",
-      "woodland-edge",
       "wet-edge"
     ],
     "native": true
@@ -1576,7 +1704,13 @@
       "Matrix Plant"
     ],
     "relatedWildlifeSlugs": [
-      "carpenter-bee"
+      "carpenter-bee",
+      "long-horned-bee",
+      "lady-beetle",
+      "lacewing",
+      "aphid",
+      "milkweed-bug",
+      "american-goldfinch"
     ],
     "relatedPlantSlugs": [
       "purple-coneflower",
@@ -1587,6 +1721,7 @@
       "little-bluestem"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
       "sunny-meadow",
       "dry-prairie",
       "sunny-border"
@@ -1636,7 +1771,11 @@
       "Edge Plant"
     ],
     "relatedWildlifeSlugs": [
-      "carpenter-bee"
+      "carpenter-bee",
+      "katydid",
+      "cicada",
+      "cedar-waxwing",
+      "eastern-bluebird"
     ],
     "relatedPlantSlugs": [
       "witch-hazel",
@@ -1650,8 +1789,11 @@
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
+      "oak-savanna",
       "woodland-understory",
-      "oak-savanna"
+      "stream-edge",
+      "floodplain",
+      "street-tree"
     ],
     "aliases": [
       "Amelanchier",
@@ -1700,7 +1842,15 @@
       "Filler"
     ],
     "relatedWildlifeSlugs": [
-      "carpenter-bee"
+      "carpenter-bee",
+      "sweat-bee",
+      "long-horned-bee",
+      "lady-beetle",
+      "lacewing",
+      "aphid",
+      "grasshopper",
+      "milkweed-bug",
+      "american-goldfinch"
     ],
     "relatedPlantSlugs": [
       "purple-coneflower",
@@ -1712,9 +1862,12 @@
       "little-bluestem"
     ],
     "relatedHabitatSlugs": [
+      "woodland-edge",
+      "oak-savanna",
       "sunny-meadow",
       "dry-prairie",
-      "sunny-border"
+      "sunny-border",
+      "street-tree"
     ],
     "aliases": [
       "Black Eyed Susan",
@@ -1768,8 +1921,8 @@
       "Filler"
     ],
     "relatedWildlifeSlugs": [
-      "sweat-bee",
       "carpenter-bee",
+      "sweat-bee",
       "hover-fly"
     ],
     "relatedPlantSlugs": [
@@ -1781,8 +1934,11 @@
       "mountain-mint"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
+      "sunny-meadow",
       "dry-prairie",
-      "sunny-meadow"
+      "sunny-border",
+      "street-tree"
     ]
   },
   {
@@ -1845,8 +2001,9 @@
     ],
     "relatedHabitatSlugs": [
       "rain-garden",
-      "wet-edge",
-      "sunny-meadow"
+      "sunny-meadow",
+      "sunny-border",
+      "wet-edge"
     ]
   },
   {
@@ -1910,6 +2067,7 @@
       "coreopsis"
     ],
     "relatedHabitatSlugs": [
+      "oak-savanna",
       "sunny-meadow",
       "dry-prairie",
       "sunny-border"
@@ -1960,7 +2118,9 @@
       "Groundcover",
       "Matrix Plant"
     ],
-    "relatedWildlifeSlugs": [],
+    "relatedWildlifeSlugs": [
+      "firefly"
+    ],
     "relatedPlantSlugs": [
       "pennsylvania-sedge",
       "cardinal-flower",
@@ -1972,8 +2132,9 @@
       "woodland-phlox"
     ],
     "relatedHabitatSlugs": [
+      "woodland-edge",
       "woodland-understory",
-      "woodland-edge"
+      "stream-edge"
     ]
   },
   {
@@ -2023,7 +2184,8 @@
       "Filler"
     ],
     "relatedWildlifeSlugs": [
-      "bumble-bee"
+      "bumble-bee",
+      "ruby-throated-hummingbird"
     ],
     "relatedPlantSlugs": [
       "wild-ginger",
@@ -2087,7 +2249,9 @@
       "Matrix Plant"
     ],
     "relatedWildlifeSlugs": [
-      "bumble-bee"
+      "bumble-bee",
+      "firefly",
+      "eastern-tiger-swallowtail"
     ],
     "relatedPlantSlugs": [
       "wild-ginger",
@@ -2157,7 +2321,8 @@
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
-      "woodland-understory"
+      "woodland-understory",
+      "stream-edge"
     ],
     "aliases": [
       "Ageratina altissima",
@@ -2208,7 +2373,12 @@
       "Edge Plant"
     ],
     "slug": "boneset",
-    "relatedWildlifeSlugs": [],
+    "relatedWildlifeSlugs": [
+      "hover-fly",
+      "firefly",
+      "aphid",
+      "monarch"
+    ],
     "relatedPlantSlugs": [
       "white-snakeroot",
       "culvers-root",
@@ -2217,7 +2387,10 @@
       "blue-vervain"
     ],
     "relatedHabitatSlugs": [
-      "sunny-meadow"
+      "sunny-meadow",
+      "wet-edge",
+      "pond-edge",
+      "floodplain"
     ],
     "aliases": [
       "Eupatorium perfoliatum",
@@ -2268,7 +2441,14 @@
       "Edge Plant"
     ],
     "slug": "wingstem",
-    "relatedWildlifeSlugs": [],
+    "relatedWildlifeSlugs": [
+      "long-horned-bee",
+      "hover-fly",
+      "lady-beetle",
+      "firefly",
+      "lacewing",
+      "aphid"
+    ],
     "relatedPlantSlugs": [
       "boneset",
       "culvers-root",
@@ -2278,7 +2458,10 @@
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
-      "sunny-meadow"
+      "sunny-meadow",
+      "wet-edge",
+      "stream-edge",
+      "floodplain"
     ],
     "aliases": [
       "Verbesina alternifolia",
@@ -2328,7 +2511,15 @@
       "Edge Plant"
     ],
     "slug": "cup-plant",
-    "relatedWildlifeSlugs": [],
+    "relatedWildlifeSlugs": [
+      "long-horned-bee",
+      "lady-beetle",
+      "firefly",
+      "lacewing",
+      "aphid",
+      "katydid",
+      "american-goldfinch"
+    ],
     "relatedPlantSlugs": [
       "wingstem",
       "boneset",
@@ -2338,7 +2529,9 @@
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
-      "dry-prairie"
+      "dry-prairie",
+      "wet-edge",
+      "floodplain"
     ],
     "aliases": [
       "Silphium perfoliatum",
@@ -2403,7 +2596,10 @@
     ],
     "slug": "spicebush",
     "relatedWildlifeSlugs": [
-      "eastern-tiger-swallowtail"
+      "eastern-tiger-swallowtail",
+      "katydid",
+      "spicebush-swallowtail",
+      "cedar-waxwing"
     ],
     "relatedPlantSlugs": [
       "witch-hazel",
@@ -2417,10 +2613,11 @@
       "bur-oak"
     ],
     "relatedHabitatSlugs": [
-      "woodland-understory",
       "woodland-edge",
+      "rain-garden",
+      "woodland-understory",
       "stream-edge",
-      "rain-garden"
+      "floodplain"
     ],
     "aliases": [
       "Lindera benzoin",
@@ -2475,8 +2672,8 @@
     ],
     "slug": "blue-vervain",
     "relatedWildlifeSlugs": [
-      "bumble-bee",
       "sweat-bee",
+      "bumble-bee",
       "monarch",
       "silver-spotted-skipper"
     ],
@@ -2492,10 +2689,11 @@
       "switchgrass"
     ],
     "relatedHabitatSlugs": [
-      "wet-edge",
       "rain-garden",
+      "sunny-meadow",
+      "wet-edge",
       "pond-edge",
-      "sunny-meadow"
+      "floodplain"
     ],
     "aliases": [
       "Verbena hastata",
@@ -2546,8 +2744,8 @@
     ],
     "slug": "woodland-phlox",
     "relatedWildlifeSlugs": [
-      "eastern-tiger-swallowtail",
-      "bumble-bee"
+      "bumble-bee",
+      "eastern-tiger-swallowtail"
     ],
     "relatedPlantSlugs": [
       "wild-geranium",
@@ -2561,8 +2759,8 @@
       "foamflower"
     ],
     "relatedHabitatSlugs": [
-      "woodland-understory",
-      "woodland-edge"
+      "woodland-edge",
+      "woodland-understory"
     ],
     "aliases": [
       "Phlox divaricata",
@@ -2615,9 +2813,11 @@
     ],
     "slug": "elderberry",
     "relatedWildlifeSlugs": [
-      "hover-fly",
       "sweat-bee",
-      "monarch"
+      "hover-fly",
+      "monarch",
+      "cedar-waxwing",
+      "eastern-bluebird"
     ],
     "relatedPlantSlugs": [
       "spicebush",
@@ -2633,11 +2833,12 @@
       "buttonbush"
     ],
     "relatedHabitatSlugs": [
-      "wet-edge",
+      "woodland-edge",
       "rain-garden",
+      "wet-edge",
       "pond-edge",
       "stream-edge",
-      "woodland-edge"
+      "floodplain"
     ],
     "aliases": [
       "Sambucus canadensis",
@@ -2691,9 +2892,10 @@
     ],
     "slug": "sideoats-grama",
     "relatedWildlifeSlugs": [
-      "grasshopper",
       "silver-spotted-skipper",
-      "katydid"
+      "katydid",
+      "grasshopper",
+      "eastern-bluebird"
     ],
     "relatedPlantSlugs": [
       "little-bluestem",
@@ -2707,9 +2909,10 @@
       "black-eyed-susan"
     ],
     "relatedHabitatSlugs": [
-      "dry-prairie",
+      "oak-savanna",
       "sunny-meadow",
-      "oak-savanna"
+      "dry-prairie",
+      "street-tree"
     ],
     "aliases": [
       "Bouteloua curtipendula",
@@ -2777,8 +2980,9 @@
       "christmas-fern"
     ],
     "relatedHabitatSlugs": [
+      "woodland-edge",
       "woodland-understory",
-      "woodland-edge"
+      "stream-edge"
     ],
     "aliases": [
       "Tiarella cordifolia",
@@ -2833,8 +3037,9 @@
     ],
     "slug": "great-blue-lobelia",
     "relatedWildlifeSlugs": [
+      "carpenter-bee",
       "bumble-bee",
-      "carpenter-bee"
+      "ruby-throated-hummingbird"
     ],
     "relatedPlantSlugs": [
       "cardinal-flower",
@@ -2848,11 +3053,11 @@
       "buttonbush"
     ],
     "relatedHabitatSlugs": [
-      "wet-edge",
       "rain-garden",
+      "sunny-meadow",
+      "wet-edge",
       "pond-edge",
-      "stream-edge",
-      "sunny-meadow"
+      "stream-edge"
     ],
     "aliases": [
       "Lobelia siphilitica",
@@ -2906,11 +3111,13 @@
     ],
     "slug": "buttonbush",
     "relatedWildlifeSlugs": [
-      "eastern-tiger-swallowtail",
-      "silver-spotted-skipper",
-      "monarch",
+      "carpenter-bee",
       "bumble-bee",
-      "carpenter-bee"
+      "eastern-tiger-swallowtail",
+      "monarch",
+      "silver-spotted-skipper",
+      "ruby-throated-hummingbird",
+      "spicebush-swallowtail"
     ],
     "relatedPlantSlugs": [
       "elderberry",
@@ -2924,10 +3131,11 @@
       "switchgrass"
     ],
     "relatedHabitatSlugs": [
-      "pond-edge",
+      "rain-garden",
       "wet-edge",
+      "pond-edge",
       "stream-edge",
-      "rain-garden"
+      "floodplain"
     ],
     "aliases": [
       "Cephalanthus occidentalis",
@@ -2991,8 +3199,9 @@
       "serviceberry"
     ],
     "relatedHabitatSlugs": [
+      "woodland-edge",
       "woodland-understory",
-      "woodland-edge"
+      "stream-edge"
     ],
     "aliases": [
       "Polystichum acrostichoides",
@@ -3043,10 +3252,10 @@
     ],
     "slug": "wild-hydrangea",
     "relatedWildlifeSlugs": [
-      "bumble-bee",
+      "carpenter-bee",
       "sweat-bee",
-      "hover-fly",
-      "carpenter-bee"
+      "bumble-bee",
+      "hover-fly"
     ],
     "relatedPlantSlugs": [
       "spicebush",
@@ -3060,9 +3269,10 @@
       "white-snakeroot"
     ],
     "relatedHabitatSlugs": [
-      "woodland-understory",
       "woodland-edge",
-      "stream-edge"
+      "woodland-understory",
+      "stream-edge",
+      "floodplain"
     ],
     "aliases": [
       "Hydrangea arborescens",
@@ -3115,11 +3325,11 @@
     ],
     "slug": "tuliptree",
     "relatedWildlifeSlugs": [
-      "eastern-tiger-swallowtail",
-      "bumble-bee",
       "carpenter-bee",
-      "cicada",
-      "katydid"
+      "bumble-bee",
+      "eastern-tiger-swallowtail",
+      "katydid",
+      "cicada"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -3135,6 +3345,8 @@
     "relatedHabitatSlugs": [
       "woodland-edge",
       "woodland-understory",
+      "stream-edge",
+      "floodplain",
       "street-tree"
     ],
     "aliases": [
@@ -3188,9 +3400,9 @@
     ],
     "slug": "false-indigo",
     "relatedWildlifeSlugs": [
+      "carpenter-bee",
       "bumble-bee",
-      "silver-spotted-skipper",
-      "carpenter-bee"
+      "silver-spotted-skipper"
     ],
     "relatedPlantSlugs": [
       "little-bluestem",
@@ -3205,10 +3417,10 @@
       "rattlesnake-master"
     ],
     "relatedHabitatSlugs": [
-      "dry-prairie",
+      "oak-savanna",
       "sunny-meadow",
-      "sunny-border",
-      "oak-savanna"
+      "dry-prairie",
+      "sunny-border"
     ],
     "aliases": [
       "Baptisia australis",
@@ -3267,7 +3479,9 @@
     "relatedWildlifeSlugs": [
       "sweat-bee",
       "hover-fly",
-      "katydid"
+      "katydid",
+      "cedar-waxwing",
+      "eastern-bluebird"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -3282,8 +3496,9 @@
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
+      "oak-savanna",
       "woodland-understory",
-      "oak-savanna"
+      "stream-edge"
     ],
     "aliases": [
       "Parthenocissus quinquefolia",
@@ -3336,11 +3551,12 @@
     ],
     "slug": "black-cherry",
     "relatedWildlifeSlugs": [
-      "eastern-tiger-swallowtail",
-      "bumble-bee",
       "sweat-bee",
+      "bumble-bee",
+      "eastern-tiger-swallowtail",
       "katydid",
-      "cicada"
+      "cicada",
+      "cedar-waxwing"
     ],
     "relatedPlantSlugs": [
       "white-oak",

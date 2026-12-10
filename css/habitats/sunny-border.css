@@ -1,0 +1,83 @@
+/* ════════════════════════════════════════════════════════════
+   HABITAT · Sunny Border
+   Page personality: TOKEN OVERRIDES ONLY.
+   Loads after ../css/habitat-profile.css.
+
+   Voice:  Playfair Display (display) · coneflower rose + marigold gold on warm white,
+           with a deep plum-charcoal ink. A cottage-garden palette.
+   ════════════════════════════════════════════════════════════ */
+
+:root {
+
+  /* warm white, like a painted fence */
+  --bg:              #fcf8f3;
+  --bg-warm:         #f3e9de;
+  --bg-card:         #fffcf8;
+  --bg-tint:         #f7ece4;
+
+  /* borders */
+  --border:          rgba(60, 38, 52, 0.12);
+  --border-accent:   rgba(176, 58, 106, 0.26);
+
+  /* primary accent: coneflower rose */
+  --green:           #ad3a69;
+  --green-soft:      #dc94b3;
+  --green-pale:      #f3d6e2;
+
+  /* secondary accent: marigold gold */
+  --sun:             #cf8f12;
+  --sun-soft:        #efcb78;
+
+  /* neutral stone: edging stone */
+  --stone:           #9d9187;
+  --stone-light:     #d3c9bf;
+
+  /* text: warm plum-grays */
+  --text:            #2f2630;
+  --text-dim:        #54464f;
+  --text-faint:      #8d7f87;
+
+  /* darks: plum-charcoal */
+  --ink:             #2e2230;
+  --heading:         var(--ink);
+  --h2:              #982f5a;
+
+  /* dark-band text */
+  --band-text:       #f8eef0;
+  --band-faint:      rgba(248, 238, 240, 0.46);
+  --band-accent:     #e8b4ca;
+
+  /* page-nav hover / link hue */
+  --accent:          #ad3a69;
+
+  /* keystone emphasis: marigold, legible on the plum panel */
+  --keystone-strong: #f6cf6a;
+
+  /* surrounds */
+  --page-backdrop:   #eadcd2;
+  --hero-top:        #fffdf9;
+
+  /* channel tokens: keep in sync with the solids above */
+  --accent-rgb:      173 58 105;
+  --sun-soft-rgb:    239 203 120;
+  --band-text-rgb:   248 238 240;
+  --band-accent-rgb: 232 180 202;
+  --hero-sun-rgb:    246 200 120;
+  --shadow-rgb:      46 34 48;
+  --glass-rgb:       255 252 248;
+
+  /* display serif: the border's own voice */
+  --display:         'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+/* ── page-specific hero sizing ── */
+.hero-illustration {
+  max-height: 210px;
+  max-width: 340px;
+}
+@media (max-width: 600px) {
+  .hero-illustration {
+    max-height: 175px;
+    max-width: 290px;
+  }
+}

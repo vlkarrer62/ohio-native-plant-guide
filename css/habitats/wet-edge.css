@@ -1,0 +1,83 @@
+/* ════════════════════════════════════════════════════════════
+   HABITAT · Wet Edge
+   Page personality: TOKEN OVERRIDES ONLY.
+   Loads after ../css/habitat-profile.css.
+
+   Voice:  Crimson Pro (display) · ironweed plum + goldenrod on pale marsh straw,
+           with a dark marsh-brown ink.
+   ════════════════════════════════════════════════════════════ */
+
+:root {
+
+  /* pale marsh straw */
+  --bg:              #f3f1e2;
+  --bg-warm:         #e6e4cc;
+  --bg-card:         #faf8ec;
+  --bg-tint:         #ebe9d2;
+
+  /* borders */
+  --border:          rgba(60, 56, 30, 0.13);
+  --border-accent:   rgba(122, 63, 142, 0.26);
+
+  /* primary accent: ironweed plum */
+  --green:           #7a3f8e;
+  --green-soft:      #b98ac8;
+  --green-pale:      #e8d8ee;
+
+  /* secondary accent: goldenrod */
+  --sun:             #ae8316;
+  --sun-soft:        #e3c46a;
+
+  /* neutral stone: wet clay */
+  --stone:           #908c70;
+  --stone-light:     #c9c5a8;
+
+  /* text: warm marsh browns */
+  --text:            #2e2b1c;
+  --text-dim:        #4f4b32;
+  --text-faint:      #85816a;
+
+  /* darks: dark marsh brown */
+  --ink:             #2f2a1d;
+  --heading:         var(--ink);
+  --h2:              #6a3480;
+
+  /* dark-band text */
+  --band-text:       #f3efdc;
+  --band-faint:      rgba(243, 239, 220, 0.46);
+  --band-accent:     #d8b8e4;
+
+  /* page-nav hover / link hue */
+  --accent:          #7a3f8e;
+
+  /* keystone emphasis: goldenrod, legible on the dark panel */
+  --keystone-strong: #f0d170;
+
+  /* surrounds */
+  --page-backdrop:   #e3e0c6;
+  --hero-top:        #fbf9ec;
+
+  /* channel tokens: keep in sync with the solids above */
+  --accent-rgb:      122 63 142;
+  --sun-soft-rgb:    227 196 106;
+  --band-text-rgb:   243 239 220;
+  --band-accent-rgb: 216 184 228;
+  --hero-sun-rgb:    200 190 120;
+  --shadow-rgb:      47 42 29;
+  --glass-rgb:       250 248 236;
+
+  /* display serif: the wet meadow's own voice */
+  --display:         'Crimson Pro', Georgia, 'Times New Roman', serif;
+}
+
+/* ── page-specific hero sizing ── */
+.hero-illustration {
+  max-height: 210px;
+  max-width: 340px;
+}
+@media (max-width: 600px) {
+  .hero-illustration {
+    max-height: 175px;
+    max-width: 290px;
+  }
+}

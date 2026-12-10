@@ -1,0 +1,83 @@
+/* ════════════════════════════════════════════════════════════
+   HABITAT · Woodland Understory
+   Page personality: TOKEN OVERRIDES ONLY.
+   Loads after ../css/habitat-profile.css.
+
+   Voice:  Spectral (display) · fern green + woodland-phlox lavender on a deep forest
+           dark, with a near-black moss ink. The one dark habitat page.
+   ════════════════════════════════════════════════════════════ */
+
+:root {
+
+  /* deep forest floor, a dark theme */
+  --bg:              #0f1b15;
+  --bg-warm:         #142419;
+  --bg-card:         #17261d;
+  --bg-tint:         #1a2c21;
+
+  /* borders */
+  --border:          rgba(200, 230, 205, 0.12);
+  --border-accent:   rgba(143, 199, 154, 0.28);
+
+  /* primary accent: fern glow */
+  --green:           #8fc79a;
+  --green-soft:      #5f9a6c;
+  --green-pale:      #24402f;
+
+  /* secondary accent: woodland-phlox lavender */
+  --sun:             #b8a4ea;
+  --sun-soft:        #8a78c0;
+
+  /* neutral stone: wet bark */
+  --stone:           #7c8a7c;
+  --stone-light:     #3d4d41;
+
+  /* text: pale moss-whites on dark */
+  --text:            #dbe8dd;
+  --text-dim:        #b3c6b7;
+  --text-faint:      #7d9382;
+
+  /* darks: near-black moss, darker than the page */
+  --ink:             #08110c;
+  --heading:         #eef7f0;
+  --h2:              #9fd6aa;
+
+  /* dark-band text */
+  --band-text:       #e3f0e6;
+  --band-faint:      rgba(227, 240, 230, 0.46);
+  --band-accent:     #9fd6aa;
+
+  /* page-nav hover / link hue */
+  --accent:          #8fc79a;
+
+  /* keystone emphasis: firefly yellow-green */
+  --keystone-strong: #e6ee92;
+
+  /* surrounds */
+  --page-backdrop:   #070e0a;
+  --hero-top:        #1b3326;
+
+  /* channel tokens: keep in sync with the solids above */
+  --accent-rgb:      143 199 154;
+  --sun-soft-rgb:    138 120 192;
+  --band-text-rgb:   227 240 230;
+  --band-accent-rgb: 159 214 170;
+  --hero-sun-rgb:    170 220 150;
+  --shadow-rgb:      0 0 0;
+  --glass-rgb:       15 27 21;
+
+  /* display serif: the understory's own voice */
+  --display:         'Spectral', Georgia, 'Times New Roman', serif;
+}
+
+/* ── page-specific hero sizing ── */
+.hero-illustration {
+  max-height: 210px;
+  max-width: 340px;
+}
+@media (max-width: 600px) {
+  .hero-illustration {
+    max-height: 175px;
+    max-width: 290px;
+  }
+}

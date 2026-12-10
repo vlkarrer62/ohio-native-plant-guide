@@ -1,0 +1,86 @@
+/* ════════════════════════════════════════════════════════════
+   HABITAT · Rain Garden
+   Page personality: TOKEN OVERRIDES ONLY.
+   Loads after ../css/habitat-profile.css. The shared file routes
+   every color (incl. translucent accents) through tokens, so this
+   page re-themes itself entirely by re-declaring tokens, with no need
+   to override any component rule.
+
+   Voice:  Lora (display) · pond teal + cardinal-flower red on a cool,
+           rain-washed pale blue-green, with a deep water-dark ink.
+   ════════════════════════════════════════════════════════════ */
+
+:root {
+  /* cool, rain-washed parchment */
+  --bg:       #edf4f2;
+  --bg-warm:  #dbe9e6;
+  --bg-card:  #f5faf9;
+  --bg-tint:  #e0eeeb;
+
+  /* borders */
+  --border:        rgba(20, 60, 66, 0.12);
+  --border-accent: rgba(38, 122, 134, 0.26);
+
+  /* primary accent: pond teal (carries the rain-garden signature) */
+  --green:      #267a86;
+  --green-soft: #6fb0b6;
+  --green-pale: #cfe5e6;
+
+  /* secondary accent: cardinal-flower red */
+  --sun:      #c4503e;
+  --sun-soft: #e6a08f;
+
+  /* neutral stone, cooled */
+  --stone:       #7d9395;
+  --stone-light: #b9cccd;
+
+  /* text: cool blue-grays */
+  --text:       #20343a;
+  --text-dim:   #3f565c;
+  --text-faint: #758b90;
+
+  /* darks: deep water, not forest green-black */
+  --ink:     #12313a;
+  --heading: var(--ink);
+  --h2:      #1f6a76;
+
+  /* dark-band text */
+  --band-text:   #e3f1f1;
+  --band-faint:  rgba(227, 241, 241, 0.46);
+  --band-accent: #9fd0d2;
+
+  /* page-nav hover / link hue */
+  --accent: #267a86;
+
+  /* keystone emphasis: warm coral, legible on the water-dark panel */
+  --keystone-strong: #f3b3a4;
+
+  /* surrounds: cooler than the default */
+  --page-backdrop: #d4e4e2;
+  --hero-top:      #f6fbfa;
+
+  /* channel tokens: keep in sync with the solids above so the
+     translucent accents re-theme too */
+  --accent-rgb:      38 122 134;   /* pond teal */
+  --sun-soft-rgb:    230 160 143;  /* = --sun-soft */
+  --band-text-rgb:   227 241 241;  /* = --band-text (band hairlines) */
+  --band-accent-rgb: 159 208 210;  /* = --band-accent (keystone glyph) */
+  --hero-sun-rgb:    120 190 200;  /* cool water-light hero glow */
+  --shadow-rgb:      18 49 58;     /* card + nav drop shadows */
+  --glass-rgb:       245 250 249;  /* nav pill frosted background */
+
+  /* display serif: the rain garden's own voice */
+  --display: 'Lora', Georgia, 'Times New Roman', serif;
+}
+
+/* ── page-specific hero sizing (same as the tier convention) ── */
+.hero-illustration {
+  max-height: 210px;
+  max-width: 340px;
+}
+@media (max-width: 600px) {
+  .hero-illustration {
+    max-height: 175px;
+    max-width: 290px;
+  }
+}

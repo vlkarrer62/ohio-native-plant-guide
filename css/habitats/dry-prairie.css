@@ -1,0 +1,83 @@
+/* ════════════════════════════════════════════════════════════
+   HABITAT · Dry Prairie
+   Page personality: TOKEN OVERRIDES ONLY.
+   Loads after ../css/habitat-profile.css.
+
+   Voice:  Zilla Slab (display) · bluestem copper + liatris purple on pale straw,
+           with a dark baked-earth ink.
+   ════════════════════════════════════════════════════════════ */
+
+:root {
+
+  /* bleached, sun-dried straw */
+  --bg:              #f5eddb;
+  --bg-warm:         #ebdcbb;
+  --bg-card:         #faf3e3;
+  --bg-tint:         #efe3c6;
+
+  /* borders */
+  --border:          rgba(70, 48, 28, 0.13);
+  --border-accent:   rgba(168, 72, 43, 0.26);
+
+  /* primary accent: little-bluestem copper */
+  --green:           #a64a2a;
+  --green-soft:      #d49a7a;
+  --green-pale:      #eed6c0;
+
+  /* secondary accent: liatris purple */
+  --sun:             #7d4a96;
+  --sun-soft:        #c3a2d4;
+
+  /* neutral stone: gravel */
+  --stone:           #9c8d76;
+  --stone-light:     #cfc2a8;
+
+  /* text: warm earth browns */
+  --text:            #38291e;
+  --text-dim:        #5a4733;
+  --text-faint:      #8f7d66;
+
+  /* darks: baked earth */
+  --ink:             #3a2619;
+  --heading:         var(--ink);
+  --h2:              #93401f;
+
+  /* dark-band text */
+  --band-text:       #f4e9d6;
+  --band-faint:      rgba(244, 233, 214, 0.46);
+  --band-accent:     #e0b79b;
+
+  /* page-nav hover / link hue */
+  --accent:          #a64a2a;
+
+  /* keystone emphasis: warm straw gold */
+  --keystone-strong: #f2cf86;
+
+  /* surrounds */
+  --page-backdrop:   #e8dbbd;
+  --hero-top:        #fbf4e4;
+
+  /* channel tokens: keep in sync with the solids above */
+  --accent-rgb:      166 74 42;
+  --sun-soft-rgb:    195 162 212;
+  --band-text-rgb:   244 233 214;
+  --band-accent-rgb: 224 183 155;
+  --hero-sun-rgb:    244 184 74;
+  --shadow-rgb:      58 38 25;
+  --glass-rgb:       250 243 227;
+
+  /* display slab: the prairie's own voice */
+  --display:         'Zilla Slab', Georgia, 'Times New Roman', serif;
+}
+
+/* ── page-specific hero sizing ── */
+.hero-illustration {
+  max-height: 210px;
+  max-width: 340px;
+}
+@media (max-width: 600px) {
+  .hero-illustration {
+    max-height: 175px;
+    max-width: 290px;
+  }
+}
