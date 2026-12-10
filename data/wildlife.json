@@ -561,7 +561,8 @@
     "relatedWildlifeSlugs": [
       "carpenter-bee",
       "bumble-bee",
-      "spicebush-swallowtail"
+      "spicebush-swallowtail",
+      "zebra-swallowtail"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -1037,12 +1038,126 @@
     "relatedWildlifeSlugs": [
       "eastern-tiger-swallowtail",
       "monarch",
-      "silver-spotted-skipper"
+      "silver-spotted-skipper",
+      "black-swallowtail",
+      "zebra-swallowtail"
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
       "woodland-understory",
       "rain-garden"
+    ]
+  },
+  {
+    "commonName": "Black Swallowtail",
+    "scientificName": "Papilio polyxenes",
+    "slug": "black-swallowtail",
+    "type": "Native Butterfly",
+    "category": "pollinators",
+    "subcategory": "butterflies",
+    "wildlifeType": [
+      "Butterfly"
+    ],
+    "ecologicalRole": [
+      "Pollinator",
+      "Nectar Feeder",
+      "Carrot-Family Specialist (larva)",
+      "Mimic"
+    ],
+    "supportedBy": [
+      "Golden Alexanders",
+      "Parsley & Dill",
+      "Nectar Flowers",
+      "Standing Stems"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "size": "2½ to 3½ in wingspan",
+    "activeSeason": "Late April through early October",
+    "shelter": "Overwinters as a chrysalis on standing stems near the host plant",
+    "range": "Statewide",
+    "description": "A black butterfly banded with yellow spots, the swallowtail of sunny meadows and vegetable gardens, whose striped caterpillars feed on golden alexanders, parsley, and dill.",
+    "url": "black-swallowtail.html",
+    "tagClass": "tag-butterfly",
+    "accentFrom": "#f2c94c",
+    "accentTo": "#6f9be0",
+    "svgIcon": "black-swallowtail",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 5.4 C12 9 12 15 12 18.6\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><path d=\"M12 8.4 C9.4 4.2 4.4 3.4 3.2 6.4 C2.4 8.8 4.8 11 8.2 11.7 C10.2 12.1 11.3 10.8 12 8.4 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><path d=\"M12 8.4 C14.6 4.2 19.6 3.4 20.8 6.4 C21.6 8.8 19.2 11 15.8 11.7 C13.8 12.1 12.7 10.8 12 8.4 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><path d=\"M12 12 C10 12.6 6.4 13.2 5.8 16 C5.4 18.4 7.4 19.6 9.4 18.4 C10.6 21 10.4 22 9.6 22.6 C8.6 21.6 8.2 20.4 8.2 19.2 C11 18.4 11.7 14.8 12 12 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M12 12 C14 12.6 17.6 13.2 18.2 16 C18.6 18.4 16.6 19.6 14.6 18.4 C13.4 21 13.6 22 14.4 22.6 C15.4 21.6 15.8 20.4 15.8 19.2 C13 18.4 12.3 14.8 12 12 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M12 5.4 C11 3.9 10 3.3 9 3.3 M12 5.4 C13 3.9 14 3.3 15 3.3\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "golden-alexanders",
+      "butterfly-weed",
+      "purple-coneflower",
+      "wild-bergamot",
+      "mountain-mint",
+      "liatris"
+    ],
+    "relatedWildlifeSlugs": [
+      "spicebush-swallowtail",
+      "eastern-tiger-swallowtail",
+      "monarch",
+      "zebra-swallowtail"
+    ],
+    "relatedHabitatSlugs": [
+      "sunny-meadow",
+      "sunny-border",
+      "rain-garden"
+    ]
+  },
+  {
+    "commonName": "Zebra Swallowtail",
+    "scientificName": "Eurytides marcellus",
+    "slug": "zebra-swallowtail",
+    "type": "Native Butterfly",
+    "category": "pollinators",
+    "subcategory": "butterflies",
+    "wildlifeType": [
+      "Butterfly"
+    ],
+    "ecologicalRole": [
+      "Pollinator",
+      "Nectar Feeder",
+      "Pawpaw Specialist (larva)"
+    ],
+    "supportedBy": [
+      "Pawpaw",
+      "Spring Nectar",
+      "Damp Mud",
+      "Leaf Litter"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer"
+    ],
+    "size": "2½ to 3½ in wingspan",
+    "activeSeason": "April through late summer",
+    "shelter": "Overwinters as a chrysalis in leaf litter or on low stems beneath pawpaw",
+    "range": "Mainly southern and central Ohio, along river valleys where pawpaw grows",
+    "description": "A black-and-white striped butterfly of river valleys, with the longest tails of any swallowtail in Ohio, whose caterpillars eat nothing but pawpaw.",
+    "url": "zebra-swallowtail.html",
+    "tagClass": "tag-butterfly",
+    "accentFrom": "#dfe9d6",
+    "accentTo": "#7d8f7b",
+    "svgIcon": "zebra-swallowtail",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 5.4 C12 9 12 15 12 18.6\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><path d=\"M12 8.4 C9.4 4.2 4.4 3.4 3.2 6.4 C2.4 8.8 4.8 11 8.2 11.7 C10.2 12.1 11.3 10.8 12 8.4 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><path d=\"M12 8.4 C14.6 4.2 19.6 3.4 20.8 6.4 C21.6 8.8 19.2 11 15.8 11.7 C13.8 12.1 12.7 10.8 12 8.4 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><path d=\"M12 12 C10 12.6 6.4 13.2 5.8 16 C5.4 18.4 7.4 19.6 9.4 18.4 C10.6 21 10.4 22 9.6 22.6 C8.6 21.6 8.2 20.4 8.2 19.2 C11 18.4 11.7 14.8 12 12 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M12 12 C14 12.6 17.6 13.2 18.2 16 C18.6 18.4 16.6 19.6 14.6 18.4 C13.4 21 13.6 22 14.4 22.6 C15.4 21.6 15.8 20.4 15.8 19.2 C13 18.4 12.3 14.8 12 12 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M12 5.4 C11 3.9 10 3.3 9 3.3 M12 5.4 C13 3.9 14 3.3 15 3.3\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "pawpaw",
+      "eastern-redbud",
+      "butterfly-weed",
+      "swamp-milkweed",
+      "buttonbush"
+    ],
+    "relatedWildlifeSlugs": [
+      "eastern-tiger-swallowtail",
+      "spicebush-swallowtail",
+      "black-swallowtail"
+    ],
+    "relatedHabitatSlugs": [
+      "floodplain",
+      "stream-edge",
+      "woodland-understory"
     ]
   },
   {
