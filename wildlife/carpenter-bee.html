@@ -48,7 +48,36 @@
         <path d="M184 164 C210 160 236 162 260 168"/>
       </g>
 
+      <!-- ── LEGS (3 pairs, stout, held close) ── -->
+      <g stroke="#1a1820" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <!-- Front legs -->
+        <path d="M148 158 C134 160 122 168 114 180" stroke-width="3.2"/>
+        <path d="M114 180 C110 188 108 196 108 204" stroke-width="2.2"/>
+        <path d="M188 158 C202 160 214 168 222 180" stroke-width="3.2"/>
+        <path d="M222 180 C226 188 228 196 228 204" stroke-width="2.2"/>
+        <!-- Middle legs -->
+        <path d="M144 176 C128 184 116 198 110 214" stroke-width="3.2"/>
+        <path d="M110 214 C106 228 104 240 104 252" stroke-width="2.2"/>
+        <path d="M192 176 C208 184 220 198 226 214" stroke-width="3.2"/>
+        <path d="M226 214 C230 228 232 240 232 252" stroke-width="2.2"/>
+        <!-- Hind legs -->
+        <path d="M150 188 C134 202 124 220 120 240" stroke-width="3.4"/>
+        <path d="M186 188 C202 202 212 220 216 240" stroke-width="3.4"/>
+        <path d="M120 240 C116 258 114 274 116 290" stroke-width="5.5"/>
+        <path d="M216 240 C220 258 222 274 220 290" stroke-width="5.5"/>
+        <path d="M116 290 C116 298 118 306 120 312" stroke-width="2"/>
+        <path d="M220 290 C220 298 218 306 216 312" stroke-width="2"/>
+      </g>
+      <!-- Pollen-collecting hairs (scopa) on the hind legs -->
+      <g stroke="#c89820" stroke-width="1" stroke-linecap="round" opacity="0.7">
+        <line x1="117" y1="250" x2="111" y2="252"/><line x1="116" y1="260" x2="110" y2="263"/>
+        <line x1="115" y1="270" x2="109" y2="274"/><line x1="115" y1="280" x2="109" y2="284"/>
+        <line x1="219" y1="250" x2="225" y2="252"/><line x1="220" y1="260" x2="226" y2="263"/>
+        <line x1="221" y1="270" x2="227" y2="274"/><line x1="221" y1="280" x2="227" y2="284"/>
+      </g>
+
       <!-- ── BODY ── -->
+      <g transform="translate(0 20)">
       <!-- HEAD: rounded, dark, slightly iridescent blue-black -->
       <ellipse cx="168" cy="100" rx="24" ry="20" fill="#1a1a24" opacity="0.95"/>
       <!-- Head highlight/sheen -->
@@ -71,6 +100,7 @@
       <!-- Right antenna -->
       <path d="M178 88 C184 76 192 64 196 56" stroke="#1a1820" stroke-width="2" stroke-linecap="round"/>
       <path d="M196 56 C200 48 208 40 214 32" stroke="#1a1820" stroke-width="1.4" stroke-linecap="round"/>
+      </g>
 
       <!-- THORAX: round, covered in dense yellow-amber hair -->
       <!-- Base thorax shape -->
@@ -113,58 +143,24 @@
         <line x1="162" y1="182" x2="158" y2="177"/>
       </g>
 
-      <!-- ABDOMEN: large, elongated oval, smooth blue-black, shiny -->
-      <!-- Main abdomen body -->
-      <ellipse cx="168" cy="290" rx="23" ry="76" fill="#16161e" opacity="0.96"/>
-      <!-- Tergite segmentation lines (5 bands) -->
-      <g stroke="rgba(80,80,100,0.5)" stroke-width="0.8">
-        <line x1="148" y1="236" x2="188" y2="236"/>
-        <line x1="146" y1="256" x2="190" y2="256"/>
-        <line x1="146" y1="276" x2="190" y2="276"/>
-        <line x1="147" y1="296" x2="189" y2="296"/>
-        <line x1="149" y1="316" x2="187" y2="316"/>
+      <!-- ABDOMEN: broad, rounded, smooth blue-black and shiny; joins the thorax directly -->
+      <path d="M140 192 C124 204 120 232 122 258 C124 284 136 304 152 316 C160 322 164 324 168 324 C172 324 176 322 184 316 C200 304 212 284 214 258 C216 232 212 204 196 192 C186 186 150 186 140 192 Z" fill="#16161e" opacity="0.97"/>
+      <!-- Tergite segment lines -->
+      <g stroke="rgba(90,90,115,0.55)" stroke-width="0.9" fill="none">
+        <path d="M124 222 Q168 214 212 222"/>
+        <path d="M122 250 Q168 242 214 250"/>
+        <path d="M125 276 Q168 268 211 276"/>
+        <path d="M135 298 Q168 291 201 298"/>
+        <path d="M151 314 Q168 309 185 314"/>
       </g>
-      <!-- Iridescent blue-purple sheen on abdomen (subtle highlights) -->
-      <ellipse cx="162" cy="254" rx="8" ry="22" fill="rgba(140,140,220,0.12)" transform="rotate(-8 162 254)"/>
-      <ellipse cx="175" cy="300" rx="6" ry="18" fill="rgba(120,120,200,0.09)" transform="rotate(5 175 300)"/>
-
-      <!-- ── LEGS (3 pairs, dark, stout) ── -->
-      <!-- Front legs (emerge from front of thorax) -->
-      <g stroke="#1a1820" stroke-linecap="round">
-        <!-- Left front leg -->
-        <path d="M152 148 C144 152 132 156 124 162 C118 166 112 172 108 178" stroke-width="2.2"/>
-        <path d="M108 178 C104 186 100 192 96 200" stroke-width="1.6"/><!-- tibia -->
-        <path d="M96 200 C92 208 88 214 84 222" stroke-width="1.2"/><!-- tarsus -->
-        <!-- Right front leg -->
-        <path d="M184 148 C192 152 204 156 212 162 C218 166 224 172 228 178" stroke-width="2.2"/>
-        <path d="M228 178 C232 186 236 192 240 200" stroke-width="1.6"/>
-        <path d="M240 200 C244 208 248 214 252 222" stroke-width="1.2"/>
+      <!-- Hairy band at the front edge of the abdomen -->
+      <g stroke="#c89820" stroke-width="1.1" stroke-linecap="round" opacity="0.55">
+        <line x1="150" y1="196" x2="148" y2="201"/><line x1="160" y1="194" x2="159" y2="200"/>
+        <line x1="176" y1="194" x2="177" y2="200"/><line x1="186" y1="196" x2="188" y2="201"/>
       </g>
-      <!-- Middle legs -->
-      <g stroke="#1a1820" stroke-linecap="round">
-        <!-- Left middle -->
-        <path d="M148 168 C136 172 120 180 108 192 C102 200 98 208 94 216" stroke-width="2"/>
-        <path d="M94 216 C90 228 86 238 82 248" stroke-width="1.5"/>
-        <path d="M82 248 C78 256 74 264 70 272" stroke-width="1.1"/>
-        <!-- Right middle -->
-        <path d="M188 168 C200 172 216 180 228 192 C234 200 238 208 242 216" stroke-width="2"/>
-        <path d="M242 216 C246 228 250 238 254 248" stroke-width="1.5"/>
-        <path d="M254 248 C258 256 262 264 266 272" stroke-width="1.1"/>
-      </g>
-      <!-- Hind legs — largest, with pollen basket area on tibia -->
-      <g stroke="#1a1820" stroke-linecap="round">
-        <!-- Left hind -->
-        <path d="M152 190 C140 200 124 214 112 228 C104 238 98 248 94 258" stroke-width="2.2"/>
-        <!-- Pollen basket (corbicula) on hind tibia — flat, slightly shinier area -->
-        <path d="M94 258 C88 272 82 284 78 296" stroke-width="2" stroke="#241c10"/>
-        <ellipse cx="88" cy="276" rx="5" ry="9" fill="#2a2010" stroke="#c89820" stroke-width="0.6" transform="rotate(-25 88 276)" opacity="0.8"/>
-        <path d="M78 296 C74 308 70 318 66 328" stroke-width="1.3"/>
-        <!-- Right hind -->
-        <path d="M184 190 C196 200 212 214 224 228 C232 238 238 248 242 258" stroke-width="2.2"/>
-        <path d="M242 258 C248 272 254 284 258 296" stroke-width="2" stroke="#241c10"/>
-        <ellipse cx="248" cy="276" rx="5" ry="9" fill="#2a2010" stroke="#c89820" stroke-width="0.6" transform="rotate(25 248 276)" opacity="0.8"/>
-        <path d="M258 296 C262 308 266 318 270 328" stroke-width="1.3"/>
-      </g>
+      <!-- Glossy blue-violet sheen -->
+      <path d="M146 214 C138 236 138 266 148 292" stroke="rgba(150,150,230,0.22)" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <ellipse cx="190" cy="250" rx="5" ry="20" fill="rgba(130,130,210,0.10)"/>
 
     </svg>
 
@@ -301,17 +297,17 @@
   <ellipse cx="232" cy="228" rx="10" ry="7" fill="#1c1a0e" stroke="#a8a078" stroke-width="0.65"/>
   <g fill="#c8a028" opacity="0.72"><circle cx="229" cy="225" r="0.9"/><circle cx="232" cy="223" r="0.9"/><circle cx="235" cy="225" r="0.9"/><circle cx="228" cy="230" r="0.8"/><circle cx="232" cy="231" r="0.9"/><circle cx="236" cy="230" r="0.8"/></g>
 
-  <path d="M215,234 C212,238 210,252 211,274 C212,295 213,317 217,333 C221,345 227,353 232,355 C237,353 243,345 247,333 C251,317 252,295 253,274 C254,252 252,238 249,234 Z" fill="#141418" stroke="#c0b890" stroke-width="0.9"/>
+  <path d="M210,232 C200,240 198,262 199,284 C200,306 206,324 216,338 C222,346 228,350 232,351 C236,350 242,346 248,338 C258,324 264,306 265,284 C266,262 264,240 254,232 Z" fill="#141418" stroke="#c0b890" stroke-width="0.9"/>
   <g stroke="#26262c" stroke-width="1.1" opacity="0.9" fill="none">
-    <path d="M211,257 Q232,254 253,257"/><path d="M211,278 Q232,275 253,278"/>
-    <path d="M211,299 Q232,296 253,299"/><path d="M212,318 Q232,315 252,318"/>
-    <path d="M214,334 Q232,331 250,334"/>
+    <path d="M200,256 Q232,252 264,256"/><path d="M199,278 Q232,274 265,278"/>
+    <path d="M202,300 Q232,296 262,300"/><path d="M209,320 Q232,316 255,320"/>
+    <path d="M219,336 Q232,333 245,336"/>
   </g>
   <g stroke="#c0b890" stroke-width="0.36" opacity="0.20" fill="none">
-    <path d="M211,257 Q232,254 253,257"/><path d="M211,278 Q232,275 253,278"/>
-    <path d="M211,299 Q232,296 253,299"/><path d="M212,318 Q232,315 252,318"/>
+    <path d="M200,256 Q232,252 264,256"/><path d="M199,278 Q232,274 265,278"/>
+    <path d="M202,300 Q232,296 262,300"/><path d="M209,320 Q232,316 255,320"/>
   </g>
-  <path d="M225,238 C222,264 221,295 222,328" stroke="rgba(155,175,210,0.22)" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M218,242 C212,268 211,298 216,326" stroke="rgba(155,175,210,0.22)" stroke-width="3.5" fill="none" stroke-linecap="round"/>
 
   <g stroke="#b0a888" stroke-width="0.9" stroke-linecap="round" fill="none">
     <path d="M220,188 C209,195 196,203 184,212 C175,219 168,228 163,240"/><path d="M163,240 C157,252 153,264 149,277"/>
@@ -382,17 +378,17 @@
   <ellipse cx="700" cy="231" rx="13" ry="9" fill="#1c1a0e" stroke="#a8a078" stroke-width="0.65"/>
   <g fill="#c8a028" opacity="0.72"><circle cx="696" cy="228" r="1.1"/><circle cx="700" cy="226" r="1.1"/><circle cx="704" cy="228" r="1.1"/><circle cx="694" cy="233" r="1.0"/><circle cx="700" cy="235" r="1.1"/><circle cx="706" cy="233" r="1.0"/></g>
 
-  <path d="M674,242 C671,246 668,260 669,284 C670,306 671,330 675,348 C679,362 687,372 700,374 C713,372 721,362 725,348 C729,330 730,306 731,284 C732,260 729,246 726,242 Z" fill="#141418" stroke="#c0b890" stroke-width="0.9"/>
+  <path d="M672,240 C658,250 656,276 657,302 C658,328 666,348 678,362 C686,372 694,376 700,377 C706,376 714,372 722,362 C734,348 742,328 743,302 C744,276 742,250 728,240 Z" fill="#141418" stroke="#c0b890" stroke-width="0.9"/>
   <g stroke="#26262c" stroke-width="1.2" opacity="0.9" fill="none">
-    <path d="M670,267 Q700,264 730,267"/><path d="M669,288 Q700,285 731,288"/>
-    <path d="M669,309 Q700,306 731,309"/><path d="M670,328 Q700,325 730,328"/>
-    <path d="M672,346 Q700,343 728,346"/>
+    <path d="M658,266 Q700,261 742,266"/><path d="M657,292 Q700,287 743,292"/>
+    <path d="M660,318 Q700,313 740,318"/><path d="M668,342 Q700,337 732,342"/>
+    <path d="M682,362 Q700,358 718,362"/>
   </g>
   <g stroke="#c0b890" stroke-width="0.36" opacity="0.20" fill="none">
-    <path d="M670,267 Q700,264 730,267"/><path d="M669,288 Q700,285 731,288"/>
-    <path d="M669,309 Q700,306 731,309"/><path d="M670,328 Q700,325 730,328"/>
+    <path d="M658,266 Q700,261 742,266"/><path d="M657,292 Q700,287 743,292"/>
+    <path d="M660,318 Q700,313 740,318"/><path d="M668,342 Q700,337 732,342"/>
   </g>
-  <path d="M686,247 C683,273 682,308 683,342" stroke="rgba(155,175,210,0.26)" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M678,252 C670,282 669,318 676,350" stroke="rgba(155,175,210,0.26)" stroke-width="4.5" fill="none" stroke-linecap="round"/>
 
   <g stroke="#b0a888" stroke-width="1.0" stroke-linecap="round" fill="none">
     <path d="M678,184 C664,193 647,203 632,214 C620,223 612,234 606,248"/><path d="M606,248 C599,262 595,276 591,290"/>
@@ -414,25 +410,25 @@
     <text x="526" y="197" font-size="7.5" fill="#b8b098" text-anchor="end">FUZZY GOLDEN THORAX</text>
     <text x="526" y="207" font-size="7" fill="#8a8060" text-anchor="end">DENSE AMBER HAIR</text>
 
-    <circle cx="669" cy="308" r="2.2" fill="none" stroke="rgba(185,173,130,0.70)" stroke-width="0.7"/>
-    <line x1="661" y1="308" x2="530" y2="308" stroke="rgba(185,173,130,0.55)" stroke-width="0.7" stroke-dasharray="3,2"/>
+    <circle cx="660" cy="308" r="2.2" fill="none" stroke="rgba(185,173,130,0.70)" stroke-width="0.7"/>
+    <line x1="652" y1="308" x2="530" y2="308" stroke="rgba(185,173,130,0.55)" stroke-width="0.7" stroke-dasharray="3,2"/>
     <text x="526" y="304" font-size="7.5" fill="#b8b098" text-anchor="end">SMOOTH SHINY ABDOMEN</text>
     <text x="526" y="314" font-size="7" fill="#8a8060" text-anchor="end">BLUE-BLACK · NOT HAIRY</text>
 
     <circle cx="740" cy="76" r="2.2" fill="none" stroke="rgba(185,173,130,0.70)" stroke-width="0.7"/>
     <line x1="748" y1="76" x2="862" y2="76" stroke="rgba(185,173,130,0.55)" stroke-width="0.7" stroke-dasharray="3,2"/>
     <text x="866" y="73" font-size="7.5" fill="#b8b098">BENT ANTENNAE</text>
-    <text x="866" y="83" font-size="7" fill="#8a8060">GENICULATE · ELBOW-JOINTED</text>
+    <text x="866" y="83" font-size="7" fill="#8a8060">ELBOW-JOINTED</text>
 
     <circle cx="798" cy="183" r="2.2" fill="none" stroke="rgba(185,173,130,0.70)" stroke-width="0.7"/>
     <line x1="806" y1="183" x2="862" y2="183" stroke="rgba(185,173,130,0.55)" stroke-width="0.7" stroke-dasharray="3,2"/>
     <text x="866" y="180" font-size="7.5" fill="#b8b098">TRANSLUCENT WINGS</text>
-    <text x="866" y="190" font-size="7" fill="#8a8060">FINE VENATION · 2 PAIRS</text>
+    <text x="866" y="190" font-size="7" fill="#8a8060">SMOKY · 2 PAIRS</text>
 
     <circle cx="801" cy="271" r="2.2" fill="none" stroke="rgba(185,173,130,0.70)" stroke-width="0.7"/>
     <line x1="809" y1="271" x2="862" y2="271" stroke="rgba(185,173,130,0.55)" stroke-width="0.7" stroke-dasharray="3,2"/>
     <text x="866" y="268" font-size="7.5" fill="#b8b098">SIX LEGS</text>
-    <text x="866" y="278" font-size="7" fill="#8a8060">HIND LEGS: POLLEN BRUSHES</text>
+    <text x="866" y="278" font-size="7" fill="#8a8060">HAIRY HIND LEGS</text>
   </g>
 
   <line x1="502" y1="416" x2="980" y2="416" stroke="rgba(185,173,130,0.18)" stroke-width="0.7"/>
