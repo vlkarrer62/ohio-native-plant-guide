@@ -1,0 +1,89 @@
+/* ════════════════════════════════════════════════════════════
+   Site menu · hamburger for the top navigation on small screens
+   Used by index.html, about.html and contact.html, loaded after each
+   page's own stylesheet. js/site-menu.js adds the toggle button and the
+   .has-menu class; without JavaScript the links stay visible and wrap
+   as before.
+   ════════════════════════════════════════════════════════════ */
+
+.nav-toggle { display: none; }
+
+@media (max-width: 700px) {
+  nav.has-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  nav.has-menu .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -0.6rem;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    color: inherit;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  nav.has-menu .nav-toggle:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -4px;
+  }
+
+  /* three bars that turn into an X when open */
+  .nav-toggle-bars,
+  .nav-toggle-bars::before,
+  .nav-toggle-bars::after {
+    display: block;
+    width: 20px;
+    height: 1.5px;
+    background: currentColor;
+    border-radius: 1px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+  }
+  .nav-toggle-bars { position: relative; }
+  .nav-toggle-bars::before,
+  .nav-toggle-bars::after { content: ""; position: absolute; left: 0; }
+  .nav-toggle-bars::before { top: -6px; }
+  .nav-toggle-bars::after  { top: 6px; }
+
+  nav.is-open .nav-toggle-bars { background-color: transparent; }
+  nav.is-open .nav-toggle-bars::before { transform: translateY(6px) rotate(45deg); }
+  nav.is-open .nav-toggle-bars::after  { transform: translateY(-6px) rotate(-45deg); }
+
+  /* the link list becomes a full-width panel inside the header */
+  nav.has-menu .nav-links {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    width: 100%;
+    margin: 0.6rem 0 0;
+    padding: 0.2rem 0 0.1rem;
+  }
+  nav.has-menu.is-open .nav-links { display: flex; }
+
+  nav.has-menu .nav-links li + li { border-top: 1px solid rgba(128, 128, 128, 0.18); }
+
+  nav.has-menu .nav-links a {
+    display: block;
+    padding: 0.9rem 0.2rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+  }
+
+  /* the header is now one row, so pages need less room above the hero */
+  body:has(> nav.has-menu) > .hero,
+  body:has(> nav.has-menu) > .welcome {
+    padding-top: 6.5rem;
+  }
+}
