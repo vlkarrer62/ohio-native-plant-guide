@@ -210,3 +210,9 @@ a.companion-link:focus-visible {
 .where-fits a.where-chip:focus-visible {
   background: rgba(128, 128, 128, 0.15);
 }
+
+/* Until a plate image exists, hide the whole plate section from visitors.
+   It reappears automatically once images/<slug>-plate.png is added. */
+.botanical-plate-section:has(.botanical-plate.is-missing) {
+  display: none;
+}
