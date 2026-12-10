@@ -1,7 +1,7 @@
 // Shared plant profile behavior.
 // 1) Reveals .section blocks as they enter the viewport.
 // 2) Auto-links companion plant names using /data/plants.json.
-// 3) Adds Botanical Plate / In the Garden switcher.
+// 3) Adds Botanical Plate / In the Garden switcher (garden photos only when no plate exists).
 //    Supports plant.garden as either one object or an array of photos.
 
 (function revealSections() {
@@ -329,6 +329,29 @@ async function plateGardenSwitcher() {
       const activeTab = tabs.find(tab => tab.getAttribute("aria-selected") === "true");
       placeThumb(activeTab);
     });
+
+    // No plate image yet but garden photos exist: show the photos on their own
+    // instead of letting the missing-plate rule hide the whole section.
+    const plateImg = platePanel.querySelector("img");
+    function useGardenOnly() {
+      figure.classList.remove("is-missing");
+      figure.classList.add("garden-only");
+      const eyebrow = figure.closest("section")?.querySelector(".eyebrow");
+      if (eyebrow && eyebrow.textContent.trim() === "Botanical Plate") {
+        eyebrow.textContent = "In the Garden";
+      }
+      switcher.remove();
+      platePanel.remove();
+      gardenPanel.hidden = false;
+      gardenPanel.classList.add("is-on");
+      showPhoto(0);
+    }
+    if (!plateImg || figure.classList.contains("is-missing") ||
+        (plateImg.complete && plateImg.naturalWidth === 0)) {
+      useGardenOnly();
+    } else {
+      plateImg.addEventListener("error", useGardenOnly, { once: true });
+    }
   } catch (error) {
     console.warn("Botanical plate switcher failed:", error);
   }
