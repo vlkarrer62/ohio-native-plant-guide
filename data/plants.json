@@ -295,7 +295,19 @@
       "Pycnanthemum",
       "Pycnanthemum spp."
     ],
-    "native": true
+    "native": true,
+    "garden": [
+      {
+        "src": "../images/mountain-mint-garden.jpg",
+        "caption": "Bay Village, Ohio · August 2026",
+        "alt": "Mountain mint stem topped with a dense, bristly flower head and a few white, purple-speckled flowers, framed by broad silvery-green leaves"
+      },
+      {
+        "src": "../images/mountain-mint-garden-2.jpg",
+        "caption": "Bay Village, Ohio · August 2026",
+        "alt": "A bee working a mountain mint flower cluster among velvety, toothed gray-green leaves, with many more pale flower heads around it"
+      }
+    ]
   },
   {
     "commonName": "Ohio Native Asters",
