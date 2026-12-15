@@ -595,3 +595,18 @@
     footer a { color: #8aaa70; text-decoration: none; transition: color 0.2s ease; }
     footer a:hover { color: #c8a840; }
     footer strong { color: #a8b890; font-weight: 500; }
+
+/* ── Facet filters (sun, moisture, bloom, wildlife, garden) ── */
+.facet-filters { margin-top: 1.1rem; display: flex; flex-direction: column; gap: .6rem; }
+.facet-filters[hidden] { display: none; }
+.facet-group { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.facet-legend { min-width: 6.5rem; font-family: 'DM Mono', monospace; font-size: .68rem; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--text-faint); }
+.facet-chip { font: 400 .8rem/1 'Outfit', sans-serif; padding: .45rem .8rem; border-radius: 999px; cursor: pointer;
+  color: var(--text-dim); background: var(--bg-card); border: 1px solid var(--border); }
+.facet-chip:hover { border-color: var(--green-soft); color: var(--green); }
+.facet-chip:focus-visible, .facet-clear:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.facet-chip[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+.facet-clear { align-self: flex-start; font: 500 .8rem/1 'Outfit', sans-serif; padding: .4rem .2rem; cursor: pointer;
+  color: var(--gold); background: none; border: 0; text-decoration: underline; }
+@media (max-width: 600px) { .facet-legend { min-width: 100%; } }
