@@ -154,9 +154,9 @@
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(circle 320px at 76% 58%, rgba(244,214,130,0.34) 0%, rgba(244,214,130,0.10) 55%, transparent 100%),
+        radial-gradient(circle 320px at 76% 58%, rgba(226,200,230,0.36) 0%, rgba(226,200,230,0.11) 55%, transparent 100%),
         radial-gradient(ellipse 80% 60% at 50% 30%, rgba(100,140,60,0.15) 0%, transparent 65%),
-        radial-gradient(ellipse 60% 40% at 70% 60%, rgba(180,140,30,0.10) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 40% at 70% 60%, rgba(170,140,185,0.10) 0%, transparent 60%),
         radial-gradient(ellipse 50% 50% at 20% 70%, rgba(60,90,40,0.10) 0%, transparent 60%),
         linear-gradient(180deg, #e8e4da 0%, #f0ece2 40%, #e4e0d4 100%);
     }

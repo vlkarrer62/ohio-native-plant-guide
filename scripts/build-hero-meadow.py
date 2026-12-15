@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the home-page hero meadow illustration (a May/June native planting).
+"""Generate the home-page hero meadow illustration (an early-spring native planting: purple, white, mauve, fresh green).
 
 Re-runnable: rewrites everything between the MEADOW markers inside the
 <svg class="hero-meadow"> in index.html. Output is deterministic (fixed seed).
@@ -48,7 +48,7 @@ def defs():
         d.append(''.join(parts))
     # coneflower
     petals = ''.join(f'<ellipse cx="0" cy="8.5" rx="3.1" ry="9" transform="rotate({a})"/>' for a in (-84, -58, -33, -11, 11, 33, 58, 84))
-    d.append(f'<g id="cone"><g fill="#d6a3bd" stroke="#a9708f" stroke-width=".7">{petals}</g><ellipse cx="0" cy="-1" rx="6.6" ry="5.6" fill="#a8672a"/><ellipse cx="-1.8" cy="-3" rx="2.4" ry="1.5" fill="#cf9a52" opacity=".8"/></g>')
+    d.append(f'<g id="cone"><g fill="#c9a0c2" stroke="#9a6f94" stroke-width=".7">{petals}</g><ellipse cx="0" cy="-1" rx="6.6" ry="5.6" fill="#7d4a5c"/><ellipse cx="-1.8" cy="-3" rx="2.4" ry="1.5" fill="#b07a88" opacity=".8"/></g>')
     # bergamot
     lines = ''.join(
         f'<path d="M0 0L{n(math.sin(math.radians(a))*(r))} {n(-math.cos(math.radians(a))*(r))}"/>'
@@ -76,10 +76,10 @@ def defs():
     d.append(f'<g id="cvr">{cc}</g>')
     # five-petal flower (wild geranium etc.)
     fp = ''.join(f'<ellipse cx="0" cy="-4.2" rx="3.4" ry="4.4" transform="rotate({k * 72})"/>' for k in range(5))
-    d.append(f'<g id="fiver"><g fill="currentColor" fill-opacity=".9" stroke="rgba(60,40,60,.28)" stroke-width=".6">{fp}</g><circle r="1.5" fill="#ecdc8e"/></g>')
+    d.append(f'<g id="fiver"><g fill="currentColor" fill-opacity=".9" stroke="rgba(60,40,60,.28)" stroke-width=".6">{fp}</g><circle r="1.5" fill="#f3e6ef"/></g>')
     # spiderwort
     sp = ''.join(f'<ellipse cx="{n(math.sin(math.radians(a)) * 4.4)}" cy="{n(-math.cos(math.radians(a)) * 4.4)}" rx="4.6" ry="4.1" transform="rotate({a} {n(math.sin(math.radians(a)) * 4.4)} {n(-math.cos(math.radians(a)) * 4.4)})"/>' for a in (0, 120, 240))
-    d.append(f'<g id="spid"><g fill="#7e8bd8" fill-opacity=".92" stroke="#5a66aa" stroke-width=".7">{sp}</g><circle r="2.3" fill="#ecd67c"/><circle r="1" fill="#c9a83a"/></g>')
+    d.append(f'<g id="spid"><g fill="#7e8bd8" fill-opacity=".92" stroke="#5a66aa" stroke-width=".7">{sp}</g><circle r="2.3" fill="#efe6f6"/><circle r="1" fill="#6a4c9a"/></g>')
     # columbine (nodding): attach point at the top of the curved stem
     spurs = ''.join(f'<path d="M0 3L{n(math.sin(math.radians(a)) * 9)} {n(-math.cos(math.radians(a)) * 8 + 2)}"/>' for a in (-64, -32, 0, 32, 64))
     d.append(f'<g id="colum"><g stroke="#df7d60" stroke-width="3.2" stroke-linecap="round" fill="none">{spurs}</g><ellipse cx="0" cy="8" rx="4.4" ry="6.2" fill="#eed267" stroke="#b9972a" stroke-width=".7"/><path d="M-1.6 13L-2.4 20M0 13V21M1.6 13L2.4 20" stroke="#e9c84a" stroke-width="1" stroke-linecap="round"/><circle cx="-2.4" cy="20.5" r="1" fill="#c9a22a"/><circle cx="0" cy="21.5" r="1" fill="#c9a22a"/><circle cx="2.4" cy="20.5" r="1" fill="#c9a22a"/></g>')
@@ -108,7 +108,7 @@ def defs():
     # hummingbird (faces left)
     d.append('<g id="hum"><path d="M5 1L15 7 11 8Z" fill="#3f6f4c"/><ellipse cx="0" cy="0" rx="8.4" ry="3.9" transform="rotate(20)" fill="#4d8c60"/><ellipse cx="-1" cy="1.8" rx="5.4" ry="2" transform="rotate(20)" fill="#d8d4c0" opacity=".8"/><circle cx="-8.5" cy="-4.6" r="3.5" fill="#3f7c54"/><ellipse cx="-9" cy="-2.6" rx="2.2" ry="1.4" fill="#b73a44"/><path d="M-11.6-5.2L-25-8.6" stroke="#2f2a1c" stroke-width="1"/><circle cx="-9.6" cy="-5.4" r=".7" fill="#111"/><g class="hum-wing"><ellipse cx="2" cy="-5.5" rx="9" ry="2.5" transform="rotate(-58 2 -5.5)" fill="rgba(255,255,255,.55)" stroke="#8a8a78" stroke-width=".5"/></g><g class="hum-wing hw2"><ellipse cx="3" cy="-5" rx="9" ry="2.5" transform="rotate(-24 3 -5)" fill="rgba(255,255,255,.4)" stroke="#8a8a78" stroke-width=".5"/></g></g>')
     # goldfinch (faces left)
-    d.append('<g id="gf"><path d="M5 2L14 8" stroke="#2f2a1c" stroke-width="2" stroke-linecap="round"/><ellipse cx="0" cy="0" rx="7.6" ry="5.2" transform="rotate(18)" fill="#e3c43c"/><ellipse cx="1" cy="0" rx="5" ry="3.1" transform="rotate(22)" fill="#34301f"/><path d="M-1 -1.4L4 1.6" stroke="#f3f0df" stroke-width="1.2"/><circle cx="-6.4" cy="-4.6" r="3.6" fill="#e3c43c"/><path d="M-9.4-5.6C-8-9-4.4-8.6-3.4-6.4-5.4-7.4-7.6-7.2-9.4-5.6Z" fill="#2b2819"/><path d="M-9.6-4.4L-12.8-3.2-9.4-2.6Z" fill="#d8873a"/><circle cx="-7.2" cy="-4.9" r=".6" fill="#111"/></g>')
+    d.append('<g id="gf"><path d="M5 2L14 8" stroke="#26306a" stroke-width="2" stroke-linecap="round"/><ellipse cx="0" cy="0" rx="7.6" ry="5.2" transform="rotate(18)" fill="#4a6fd0"/><ellipse cx="1" cy="0" rx="5" ry="3.1" transform="rotate(22)" fill="#34499e"/><circle cx="-6.4" cy="-4.6" r="3.7" fill="#3a56b4"/><path d="M-9.6-4.4L-12.8-3.2-9.4-2.6Z" fill="#8a8a92"/><circle cx="-7.2" cy="-4.9" r=".6" fill="#0c0c18"/></g>')
     d.append('</defs>')
     return ''.join(d)
 
@@ -129,9 +129,10 @@ SPECIES = {
     'alex':  ('umb', '#dcbd3e', 0.78, 2, 'ls'),
     'bw':    ('umb', '#e2933a', 0.8, 3, 'ls'),
     'milk':  ('umb', '#cd92a2', 0.8, 3, 'lb'),
-    'gera':  ('fiver', '#c293cb', 1.0, 2, 'lb'),
+    'gera':  ('fiver', '#b891cc', 1.0, 2, 'lb'),
+    'viol':  ('fiver', '#9a84cc', 0.95, 2, 'lb'),
     'whit':  ('fiver', '#f6f3ea', 0.9, 2, 'lb'),
-    'pink':  ('fiver', '#e2a5bb', 0.9, 2, 'lb'),
+    'pink':  ('fiver', '#c99ab8', 0.95, 2, 'lb'),
     'verv':  ('verv', '#7d70b9', 0.8, 2, 'ls'),
     'cvr':   ('cvr', '#f7f4ea', 0.85, 3, 'ls'),
     'spid':  ('spid', None, 1.0, 3, 'ls'),
@@ -168,7 +169,7 @@ def plant(kind, x, by, h, sc, layer):
             for f in (.5, .75, 1):
                 dx_, dy_ = quad(f, tx, ty, mx, my, ex, ey)
                 dots += f'M{n(dx_)} {n(dy_)}h.1'
-        out.append(f'<path d="{lines}" stroke="#9c9556" stroke-width=".7" fill="none" opacity=".85"/><path d="{dots}" stroke="#a59c52" stroke-width="2.3" stroke-linecap="round"/>')
+        out.append(f'<path d="{lines}" stroke="#8fae78" stroke-width=".7" fill="none" opacity=".85"/><path d="{dots}" stroke="#a9bf92" stroke-width="2.3" stroke-linecap="round"/>')
     else:
         extra = ' rotate(%s)' % n(tilt * (0.5 if kind != 'colum' else 0))
         out.append(f'<use href="#{head}"{col} transform="translate({n(tx)} {n(ty)}){extra} scale({n(hs * sc)})"/>')
@@ -219,7 +220,7 @@ def blades(count, y0, hrange, colour, wrange, spreadr):
 
 
 def wash(count, ymin, ymax, opacity):
-    cols = ('#dcbd3e', '#b79bd2', '#f4f0e6', '#d6a3bd', '#e2933a', '#8f9be0', '#e9d98a')
+    cols = ('#b79bd2', '#f4f0e6', '#c99ab8', '#8f9be0', '#a58bd0', '#ffffff', '#d9c4e6')
     out = []
     for _ in range(count):
         out.append(f'<circle cx="{n(uni(0, 1440))}" cy="{n(uni(ymin, ymax))}" r="{n(uni(1.4, 3.4))}" fill="{rng.choice(cols)}"/>')
@@ -231,7 +232,7 @@ def trees():
     for x, r in ((90, 54), (250, 40), (470, 46), (830, 50), (1010, 38), (1180, 56), (1360, 44)):
         for k in range(5):
             out.append(f'<circle cx="{n(x + uni(-r * .9, r * .9))}" cy="{n(402 - uni(0, r * .55))}" r="{n(uni(r * .45, r * .8))}"/>')
-    blossoms = ''.join(f'<circle cx="{n(x + uni(-30, 30))}" cy="{n(386 - uni(0, 20))}" r="{n(uni(1.6, 2.6))}" fill="#e6b3c4"/>' for x in (95, 1185, 470, 1010) for _ in range(9))
+    blossoms = ''.join(f'<circle cx="{n(x + uni(-30, 30))}" cy="{n(386 - uni(0, 20))}" r="{n(uni(1.6, 2.6))}" fill="#d6a0c6"/>' for x in (95, 1185, 470, 1010) for _ in range(9))
     return f'<g fill="rgba(110,140,82,.22)">{"".join(out)}</g><g opacity=".7">{blossoms}</g>'
 
 
@@ -249,37 +250,39 @@ def build():
 
     # BACK: distant, hazy, lots of small plants
     back = [wash(120, 396, 446, .42)]
-    back.append(blades(60, 440, (26, 58), '#9db37a', '.9', (4, 12)))
-    back += layer_plants(0, 54, {'cone': 3, 'berg': 3, 'alex': 3, 'whit': 3, 'pink': 3, 'verv': 3, 'gera': 2, 'core': 4, 'blaz': 3}, (418, 440), (56, 112), 0.55)
+    back.append(blades(60, 440, (26, 58), '#a2bf7c', '.9', (4, 12)))
+    back.append(blades(36, 442, (60, 110), '#8fb468', '1.1', (4, 14)))
+    back += layer_plants(0, 54, {'whit': 4, 'pink': 3, 'gera': 4, 'viol': 3, 'verv': 3, 'berg': 3, 'spid': 3, 'pen': 5, 'blaz': 2, 'cone': 1}, (418, 440), (56, 112), 0.55)
     back += [mound(x, uni(430, 448), uni(.55, .8), rng.choice((-1, 1))) for x in spread(22)]
-    P.append(f'<g class="sway sway-back" color="#93ab6c" opacity=".78">{"".join(back)}</g>')
+    P.append(f'<g class="sway sway-back" color="#9ab872" opacity=".78">{"".join(back)}</g>')
     P.append('<rect x="0" y="360" width="1440" height="140" fill="url(#mv)" opacity=".7"/>')
 
     # MID-BACK: taller accents
-    mb = layer_plants(1, 44, {'cvr': 5, 'alex': 8, 'pen': 6, 'colum': 6, 'verv': 6, 'swg': 6, 'spid': 4, 'cone': 3, 'berg': 3, 'core': 4, 'blaz': 5}, (440, 462), (104, 196), 0.78)
+    mb = [blades(46, 466, (90, 190), '#86ab5c', '1.3', (6, 20)), blades(30, 466, (60, 130), '#7aa352', '1.5', (6, 16))]
+    mb += layer_plants(1, 44, {'cvr': 5, 'pen': 9, 'verv': 6, 'gera': 5, 'viol': 4, 'spid': 5, 'swg': 7, 'berg': 3, 'blaz': 4, 'whit': 3}, (440, 462), (104, 196), 0.78)
     # a few tall accents rising above the rest (kept off the centre, under the heading)
-    tall_kinds = ['cvr', 'blaz', 'alex', 'verv', 'blaz', 'cvr', 'swg', 'alex', 'blaz', 'swg', 'verv', 'cvr', 'blaz', 'alex', 'swg', 'blaz']
+    tall_kinds = ['cvr', 'blaz', 'swg', 'verv', 'blaz', 'pen', 'swg', 'cvr', 'blaz', 'swg', 'verv', 'pen', 'blaz', 'swg', 'cvr', 'blaz']
     tall_x = [x for x in spread(22) if abs(x - 720) > 300][:16]
     for i, x in enumerate(tall_x):
         mb.append(plant(tall_kinds[i % len(tall_kinds)], x, uni(446, 466), uni(205, 285), 0.9, 1))
     mb += [mound(x, uni(448, 466), uni(.8, 1.1), rng.choice((-1, 1))) for x in spread(22)]
-    P.append(f'<g class="sway sway-mid" color="#7b9b55" opacity=".92">{"".join(mb)}</g>')
+    P.append(f'<g class="sway sway-mid" color="#80a65a" opacity=".92">{"".join(mb)}</g>')
     P.append('<rect x="0" y="380" width="1440" height="120" fill="url(#mv)" opacity=".45"/>')
 
     # MID: the flowering heart of the meadow
-    md = layer_plants(2, 40, {'cone': 9, 'berg': 6, 'bw': 4, 'milk': 3, 'gera': 5, 'spid': 4, 'verv': 3, 'alex': 2, 'pink': 3, 'colum': 3, 'core': 7, 'blaz': 4}, (462, 486), (96, 190), 1.0)
+    md = layer_plants(2, 40, {'pen': 8, 'gera': 8, 'spid': 6, 'verv': 4, 'berg': 4, 'pink': 4, 'whit': 4, 'viol': 4, 'cone': 3, 'blaz': 3, 'cvr': 2}, (462, 486), (96, 190), 1.0)
     md += [mound(x, uni(468, 490), uni(1.0, 1.35), rng.choice((-1, 1))) for x in spread(24)]
-    P.append(f'<g class="sway sway-near" color="#66884a">{"".join(md)}</g>')
+    P.append(f'<g class="sway sway-near" color="#6c9c4a">{"".join(md)}</g>')
 
     # FORE: bigger plants near the edges, framing the view
     fr = []
     edge_x = spread(7, 0, 360) + spread(7, 1080, 1440) + spread(4, 480, 960)
     rng.shuffle(edge_x)
-    kinds = ['cone', 'core', 'gera', 'blaz', 'colum', 'cone', 'bw', 'core', 'whit', 'cone', 'berg', 'core', 'blaz', 'colum', 'cone', 'spid', 'core', 'pink']
+    kinds = ['gera', 'pen', 'spid', 'blaz', 'pink', 'viol', 'berg', 'whit', 'gera', 'cone', 'pen', 'spid', 'viol', 'pink', 'blaz', 'whit', 'gera', 'berg']
     for i, x in enumerate(edge_x):
         fr.append(plant(kinds[i % len(kinds)], x, uni(494, 508), uni(92, 176) * (1.0 if abs(x - 720) > 340 else .72), 1.25, 3))
     fr += [mound(x, uni(496, 512), uni(1.35, 1.8), rng.choice((-1, 1))) for x in spread(16)]
-    P.append(f'<g class="sway sway-near" color="#4f7a38">{"".join(fr)}</g>')
+    P.append(f'<g class="sway sway-near" color="#58893c">{"".join(fr)}</g>')
 
     # ground tint and front grasses
     P.append('<rect x="0" y="430" width="1440" height="70" fill="url(#gd)"/>')
@@ -291,18 +294,18 @@ def build():
         return min(c, key=lambda t: abs(t[0] - tx)) if c else None
 
     wl = []
-    b1 = nearest('berg', 470, (1, 2)); b2 = nearest('berg', 1040, (1, 2)); b3 = nearest('cone', 300, (2,))
+    b1 = nearest('berg', 470, (1, 2)); b2 = nearest('berg', 1040, (1, 2)); b3 = nearest('gera', 300, (2,))
     for t, dx, dy, dl in ((b1, 18, -8, 0), (b2, 16, -6, -2.2), (b3, 12, -12, -4)):
         if t:
             wl.append(bee_at(t[0] + dx, t[1] + dy, dl))
-    col = nearest('colum', 860, (1, 2))
+    col = nearest('pen', 860, (1, 2))
     if col:
         wl.append(f'<g transform="translate({n(col[0] + 34)} {n(col[1] + 14)}) scale(1.7)"><g class="hum-hover"><use href="#hum"/></g></g>')
-    gf = nearest('cone', 1260, (2, 3))
+    gf = nearest('blaz', 1230, (1, 2))
     if gf:
         wl.append(f'<g transform="translate({n(gf[0] + 3)} {n(gf[1] - 12)}) scale(1.25)"><use href="#gf"/></g>')
-    wl.append('<g transform="translate(1010 318) scale(1.35)"><g class="bfly-a"><use href="#bfly" color="#ecd25a"/></g></g>')
-    wl.append('<g transform="translate(250 330) scale(1.25)"><g class="bfly-b" style="animation-delay:-5s"><use href="#bfly" color="#e58a2b"/></g></g>')
+    wl.append('<g transform="translate(1010 318) scale(1.35)"><g class="bfly-a"><use href="#bfly" color="#f4f1ea"/></g></g>')
+    wl.append('<g transform="translate(250 330) scale(1.25)"><g class="bfly-b" style="animation-delay:-5s"><use href="#bfly" color="#4f5fae"/></g></g>')
     wl.append('<g transform="translate(1330 290) scale(1.05)"><g class="bfly-b" style="animation-delay:-9s"><use href="#bfly" color="#a9c2e8"/></g></g>')
     P.append(''.join(wl))
     return '\n'.join(P)
