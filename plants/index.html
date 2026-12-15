@@ -16,7 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/base.css" />
   <link rel="stylesheet" href="../css/directory.css" />
-  <link rel="stylesheet" href="../css/plants/index.css?v=facets3" />
+  <link rel="stylesheet" href="../css/plants/index.css?v=facets4" />
 </head>
 <body>
 
@@ -531,6 +531,7 @@ card.dataset.search = [
   plant.searchKeywords || ''
 ].join(' ');
 card.dataset.tags = JSON.stringify({
+  form:     plantForm(plant),
   light:    plant.lightTags       || [],
   moisture: plant.moistureTags    || [],
   bloom:    plant.bloomSeasonTags || [],
@@ -651,7 +652,24 @@ card.setAttribute('aria-label',
     // ─────────────────────────────────────────────
 // DIRECTORY SEARCH
 // ─────────────────────────────────────────────
+// Plant form chips (tree, shrub, ...) come from each plant's plantType.
+const FORM_LABELS = {
+  'Wildflower': 'Wildflower & Perennial',
+  'Garden Plant (non-native)': 'Wildflower & Perennial',
+  'Tree': 'Tree',
+  'Shrub': 'Shrub',
+  'Grass': 'Grass & Sedge',
+  'Sedge': 'Grass & Sedge',
+  'Vine': 'Vine',
+  'Fern': 'Fern'
+};
+function plantForm(plant) {
+  return [FORM_LABELS[plant.plantType] || plant.plantType || 'Other'];
+}
+
 const FACET_GROUPS = [
+  { key: 'form',     field: 'formTags',        label: 'Plant type',
+    order: ['Tree', 'Shrub', 'Wildflower & Perennial', 'Grass & Sedge', 'Vine', 'Fern'] },
   { key: 'light',    field: 'lightTags',       label: 'Sun',
     order: ['Full Sun', 'Part Sun', 'Shade'] },
   { key: 'moisture', field: 'moistureTags',    label: 'Moisture',
@@ -700,7 +718,7 @@ function buildFacetFilters(plants, onChange) {
 
   FACET_GROUPS.forEach(group => {
     const counts = {};
-    plants.forEach(pl => (pl[group.field] || []).forEach(t => { counts[t] = (counts[t] || 0) + 1; }));
+    plants.forEach(pl => (group.key === 'form' ? plantForm(pl) : (pl[group.field] || [])).forEach(t => { counts[t] = (counts[t] || 0) + 1; }));
     let tags = Object.keys(counts);
     if (!tags.length) return;
     tags.sort((a, b) => {
