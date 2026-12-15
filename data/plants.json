@@ -3958,5 +3958,61 @@
       "Sugar Maple"
     ],
     "native": true
+  },
+  {
+    "commonName": "Catmint",
+    "scientificName": "Nepeta × faassenii",
+    "type": "Non-Native Garden Perennial",
+    "category": "wildflowers",
+    "bloom": "Blooms late spring to fall",
+    "season": "Spring · Summer",
+    "sun": "Full sun to part shade",
+    "moisture": "Dry to medium",
+    "height": "1–2 ft",
+    "description": "Not native to Ohio, but a long-blooming border edger that draws bumblebees, small native bees, hover flies, and butterflies from May into September.",
+    "url": "catmint.html",
+    "tagClass": "tag-perennial",
+    "accentFrom": "#e8e6f0",
+    "accentTo": "#dcd8ea",
+    "svgIcon": "catmint",
+    "plantType": "Garden Plant (non-native)",
+    "lightTags": [
+      "Full Sun",
+      "Part Sun"
+    ],
+    "moistureTags": [
+      "Dry",
+      "Medium"
+    ],
+    "bloomSeasonTags": [
+      "Spring",
+      "Summer",
+      "Late Summer"
+    ],
+    "wildlifeRole": [
+      "Nectar Plant",
+      "Pollen Plant"
+    ],
+    "gardenRole": [
+      "Edge Plant"
+    ],
+    "slug": "catmint",
+    "relatedWildlifeSlugs": [
+      "bumble-bee",
+      "sweat-bee",
+      "hover-fly",
+      "lady-beetle"
+    ],
+    "relatedPlantSlugs": [],
+    "relatedHabitatSlugs": [
+      "sunny-border"
+    ],
+    "aliases": [
+      "Nepeta × faassenii",
+      "Nepeta",
+      "Cat mint"
+    ],
+    "native": false,
+    "searchKeywords": "non-native garden plant pollinator bees border edging"
   }
 ]

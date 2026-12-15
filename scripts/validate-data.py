@@ -82,8 +82,12 @@ def validate_plant_schema(plant: dict) -> tuple[list[str], list[str]]:
     warnings: list[str] = []
     slug = plant.get("slug", "(unknown)")
 
-    if plant.get("native") is not True:
-        errors.append(f"{slug}: native must be true for directory entries")
+    if plant.get("native") is False:
+        # Non-native garden plants are allowed, but must say so in their type label.
+        if not str(plant.get("type", "")).lower().startswith("non-native"):
+            errors.append(f"{slug}: native is false, so type must start with 'Non-Native'")
+    elif plant.get("native") is not True:
+        errors.append(f"{slug}: native must be true or false for directory entries")
 
     height = plant.get("height", "")
     if HEIGHT_PATTERN.search(height):
@@ -164,7 +168,7 @@ def validate_plants(plants: list, html_slugs: set[str], habitat_set: set[str], w
                 errors.append(f"{slug}: missing garden image {src}")
 
     json_slugs = {plant["slug"] for plant in plants if plant.get("slug")}
-    optional_html = {"catmint"}
+    optional_html: set[str] = set()
     for html_slug in sorted(html_slugs - json_slugs - optional_html):
         errors.append(f"HTML profile missing from plants.json: {html_slug}")
     for html_slug in sorted((html_slugs - json_slugs) & optional_html):
