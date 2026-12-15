@@ -508,6 +508,8 @@
     .dot-sun    { background: #b08a28; }
     .dot-water  { background: #3a8090; }
     .dot-height { background: #4a7030; }
+    .dot-deer   { background: #8a5c36; }
+    .trait-deer { color: #7a5232; }
 
     /* Arrow */
     .plant-card-arrow {

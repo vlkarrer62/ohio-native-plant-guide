@@ -205,3 +205,19 @@ Pages updated:
 - **Butterflies:** `wildlife/zebra-swallowtail.html` and `wildlife/black-swallowtail.html`, with stylesheets copied from `css/wildlife/spicebush-swallowtail.css` and recolored, hand-drawn hero and field-guide plate SVGs, and `wildlife.json` entries (reusing the swallowtail directory icon).
 - **Cross-links:** Pawpaw gained a "Where It Fits" section (Zebra Swallowtail, Hover Fly) and links to the persimmon page; Eastern Redbud links to dogwood; Golden Alexanders and the Spicebush Swallowtail look-alikes link to Black Swallowtail; the Stream Edge and Rain Garden insect tags link to the new butterflies. Pawpaw's persimmon card no longer says the fruit ripens "after frost", matching the persimmon page.
 
+
+## White-tailed Deer page and deer-resistant filter
+
+- New wildlife page `wildlife/white-tailed-deer.html` with `css/wildlife/white-tailed-deer.css`. The palette was copied from the cardinal page's tokens and recolored to tawny browns.
+  - It is the first entry in the directory's `mammals` category (`tagClass: tag-mammal`).
+  - The doe, antler and fawn-spot drawings are shared `<defs>` at the top of the page, used by both the hero and the plate. The coat color comes from `currentColor`.
+  - The plate's right panel shows deer signs: track, torn versus clean-cut browse, antler rub, bed and droppings.
+- `plants.json` has a new optional boolean, `deerResistant`, set on 28 plants. The validator checks that it is a boolean.
+  - `plants/index.html` turns it into a "Deer" facet group with one chip, "Deer resistant", and a "Deer resistant" trait on each card.
+  - `plants/index.html?deer=resistant` opens the directory with that filter on (facet groups may declare `param`/`paramValue`).
+- Which plants are tagged: only plants backed by at least one source.
+  - Rutgers NJAES "Landscape Plants Rated by Deer Resistance" (ratings A or B).
+  - Ohio lists: Ohio Division of Wildlife's native deer-resistant list and the City of Worthington list.
+  - Plant pages that already said deer avoid the plant.
+  - Plants with mixed reports were left untagged, including asters, liatris, black-eyed Susan, Joe Pye weed, phlox and the browsed trees.
+- Back-links: a "White-tailed Deer" chip was added to the Where It Fits section of the 13 plants the deer page features. Eastern redbud got its first Where It Fits section. The same 13 plants list `white-tailed-deer` in `relatedWildlifeSlugs`.
