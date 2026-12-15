@@ -536,7 +536,8 @@ card.dataset.tags = JSON.stringify({
   moisture: plant.moistureTags    || [],
   bloom:    plant.bloomSeasonTags || [],
   wildlife: plant.wildlifeRole    || [],
-  garden:   plant.gardenRole      || []
+  garden:   plant.gardenRole      || [],
+  deer:     deerTags(plant)
 });
 
 card.setAttribute('aria-label',
@@ -558,6 +559,7 @@ card.setAttribute('aria-label',
             <span class="trait"><span class="trait-dot dot-sun"></span>${plant.sun}</span>
             <span class="trait"><span class="trait-dot dot-water"></span>${plant.moisture}</span>
             <span class="trait"><span class="trait-dot dot-height"></span>${plant.height}</span>
+            ${plant.deerResistant ? '<span class="trait trait-deer"><span class="trait-dot dot-deer"></span>Deer resistant</span>' : ''}
           </div>
         </div>
         <div class="plant-card-arrow"><span class="arrow-inner">Profile</span></div>`;
@@ -667,6 +669,12 @@ function plantForm(plant) {
   return [FORM_LABELS[plant.plantType] || plant.plantType || 'Other'];
 }
 
+// Deer chip comes from the plant's deerResistant flag.
+const DEER_TAG = 'Deer resistant';
+function deerTags(plant) {
+  return plant.deerResistant ? [DEER_TAG] : [];
+}
+
 const FACET_GROUPS = [
   { key: 'form',     field: 'formTags',        label: 'Plant type',
     order: ['Tree', 'Shrub', 'Wildflower & Perennial', 'Grass & Sedge', 'Vine', 'Fern'] },
@@ -677,7 +685,9 @@ const FACET_GROUPS = [
   { key: 'bloom',    field: 'bloomSeasonTags', label: 'Blooms',
     order: ['Spring', 'Summer', 'Late Summer', 'Fall', 'Winter'] },
   { key: 'wildlife', field: 'wildlifeRole',    label: 'Wildlife value' },
-  { key: 'garden',   field: 'gardenRole',      label: 'Garden use' }
+  { key: 'garden',   field: 'gardenRole',      label: 'Garden use' },
+  { key: 'deer',     field: null,              label: 'Deer',
+    get: deerTags, param: 'deer', paramValue: 'resistant' }
 ];
 
 // Builds the chip groups from the data so the options never drift from plants.json.
@@ -718,7 +728,8 @@ function buildFacetFilters(plants, onChange) {
 
   FACET_GROUPS.forEach(group => {
     const counts = {};
-    plants.forEach(pl => (group.key === 'form' ? plantForm(pl) : (pl[group.field] || [])).forEach(t => { counts[t] = (counts[t] || 0) + 1; }));
+    const tagsFor = pl => group.get ? group.get(pl) : group.key === 'form' ? plantForm(pl) : (pl[group.field] || []);
+    plants.forEach(pl => tagsFor(pl).forEach(t => { counts[t] = (counts[t] || 0) + 1; }));
     let tags = Object.keys(counts);
     if (!tags.length) return;
     tags.sort((a, b) => {
@@ -770,6 +781,18 @@ function buildFacetFilters(plants, onChange) {
   });
   bar.appendChild(clear);
   root.hidden = true;
+
+  // A link such as plants/index.html?deer=resistant opens the directory with
+  // that filter already on (used by the White-tailed Deer page).
+  const params = new URLSearchParams(location.search);
+  FACET_GROUPS.forEach(group => {
+    if (!group.param || params.get(group.param) !== group.paramValue) return;
+    root.querySelectorAll(`.facet-group[aria-label="${group.label}"] .facet-chip`).forEach(btn => btn.click());
+  });
+  if (FACET_GROUPS.some(g => selected[g.key].size)) {
+    root.hidden = false;
+    toggle.setAttribute('aria-expanded', 'true');
+  }
   return selected;
 }
 
@@ -839,6 +862,7 @@ function initDirectorySearch(totalProfiles, plants) {
 
   input.addEventListener('input', updateSearch);
   facets = buildFacetFilters(plants || [], updateSearch);
+  if (facetsActive()) updateSearch();  // filters preset from the URL
 }
 
     // ─────────────────────────────────────────────

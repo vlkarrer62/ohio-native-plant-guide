@@ -99,6 +99,9 @@ def validate_plant_schema(plant: dict) -> tuple[list[str], list[str]]:
     if HEIGHT_PATTERN.search(height):
         errors.append(f"{slug}: height should use ft/in, not feet/inches ({height!r})")
 
+    if "deerResistant" in plant and not isinstance(plant["deerResistant"], bool):
+        errors.append(f"{slug}: deerResistant must be true or false when present (drives the plant directory's Deer filter)")
+
     garden = plant.get("garden")
     if garden is not None and not isinstance(garden, list):
         errors.append(f"{slug}: garden must be an array when present")

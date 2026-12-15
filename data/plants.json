@@ -126,7 +126,8 @@
     "aliases": [
       "Eryngium yuccifolium"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Switchgrass",
@@ -196,7 +197,8 @@
     "aliases": [
       "Panicum virgatum"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Purple Lovegrass",
@@ -308,7 +310,8 @@
       "hover-fly",
       "lady-beetle",
       "lacewing",
-      "silver-spotted-skipper"
+      "silver-spotted-skipper",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "wild-bergamot",
@@ -338,7 +341,8 @@
         "caption": "Bay Village, Ohio · August 2026",
         "alt": "A bee working a mountain mint flower cluster among velvety, toothed, silvery gray-green leaves, with many more pale flower heads around it"
       }
-    ]
+    ],
+    "deerResistant": true
   },
   {
     "commonName": "Ohio Native Asters",
@@ -480,7 +484,8 @@
     "aliases": [
       "Sporobolus heterolepis"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Little Bluestem",
@@ -550,7 +555,8 @@
     "aliases": [
       "Schizachyrium scoparium"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Purple Coneflower",
@@ -632,7 +638,8 @@
         "caption": "Bay Village, Ohio · July 2025"
       }
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Ohio Buckeye",
@@ -754,7 +761,8 @@
     "relatedWildlifeSlugs": [
       "katydid",
       "cicada",
-      "eastern-bluebird"
+      "eastern-bluebird",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "bur-oak",
@@ -981,7 +989,8 @@
         "caption": "Swamp milkweed rising with narrow leaves and summer buds · Bay Village, Ohio · July 2026"
       }
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Wild Bergamot",
@@ -1049,7 +1058,8 @@
     "aliases": [
       "Monarda fistulosa"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Fox Sedge",
@@ -1182,7 +1192,8 @@
     "aliases": [
       "Carex pensylvanica"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Butterfly Weed",
@@ -1248,7 +1259,8 @@
       "Butterfly Milkweed",
       "Asclepias tuberosa"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Joe Pye Weed",
@@ -1543,7 +1555,8 @@
       "Smooth Penstemon",
       "Penstemon digitalis"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Cardinal Flower",
@@ -1609,7 +1622,8 @@
     "aliases": [
       "Lobelia cardinalis"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Tickseed",
@@ -1679,7 +1693,8 @@
     "aliases": [
       "Coreopsis"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Ironweed",
@@ -1757,7 +1772,8 @@
       "Vernonia",
       "Vernonia spp."
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Goldenrod",
@@ -1841,7 +1857,8 @@
       "dry-prairie",
       "wet-edge"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "False Sunflower",
@@ -1968,7 +1985,8 @@
       "cicada",
       "cedar-waxwing",
       "eastern-bluebird",
-      "northern-cardinal"
+      "northern-cardinal",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "witch-hazel",
@@ -2128,7 +2146,8 @@
     "relatedWildlifeSlugs": [
       "carpenter-bee",
       "sweat-bee",
-      "hover-fly"
+      "hover-fly",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "little-bluestem",
@@ -2144,7 +2163,8 @@
       "dry-prairie",
       "sunny-border",
       "street-tree"
-    ]
+    ],
+    "deerResistant": true
   },
   {
     "commonName": "Culver's Root",
@@ -2214,7 +2234,8 @@
       "sunny-meadow",
       "sunny-border",
       "wet-edge"
-    ]
+    ],
+    "deerResistant": true
   },
   {
     "commonName": "Ohio Spiderwort",
@@ -2341,7 +2362,8 @@
       "Matrix Plant"
     ],
     "relatedWildlifeSlugs": [
-      "firefly"
+      "firefly",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "pennsylvania-sedge",
@@ -2357,7 +2379,8 @@
       "woodland-edge",
       "woodland-understory",
       "stream-edge"
-    ]
+    ],
+    "deerResistant": true
   },
   {
     "commonName": "Wild Columbine",
@@ -2429,7 +2452,8 @@
     "relatedHabitatSlugs": [
       "woodland-edge",
       "oak-savanna"
-    ]
+    ],
+    "deerResistant": true
   },
   {
     "commonName": "Wild Geranium",
@@ -2502,7 +2526,8 @@
     "relatedHabitatSlugs": [
       "woodland-edge",
       "woodland-understory"
-    ]
+    ],
+    "deerResistant": true
   },
   {
     "commonName": "White Snakeroot",
@@ -2572,7 +2597,8 @@
       "Snakeroot",
       "White Sanicle"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Boneset",
@@ -2857,7 +2883,8 @@
     "relatedWildlifeSlugs": [
       "katydid",
       "spicebush-swallowtail",
-      "cedar-waxwing"
+      "cedar-waxwing",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "witch-hazel",
@@ -2885,7 +2912,8 @@
       "Benjamin Bush",
       "Spicebush"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Blue Vervain",
@@ -3014,7 +3042,8 @@
     "slug": "woodland-phlox",
     "relatedWildlifeSlugs": [
       "bumble-bee",
-      "eastern-tiger-swallowtail"
+      "eastern-tiger-swallowtail",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "wild-geranium",
@@ -3201,7 +3230,8 @@
       "Grama Grass",
       "Sideoats Grama"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Foamflower",
@@ -3356,7 +3386,8 @@
       "Big Blue Lobelia",
       "Great Blue Lobelia"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Buttonbush",
@@ -3488,7 +3519,8 @@
     ],
     "slug": "christmas-fern",
     "relatedWildlifeSlugs": [
-      "firefly"
+      "firefly",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "foamflower",
@@ -3512,7 +3544,8 @@
       "Dagger Fern",
       "Evergreen Fern"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Wild Hydrangea",
@@ -3564,7 +3597,8 @@
       "carpenter-bee",
       "sweat-bee",
       "bumble-bee",
-      "hover-fly"
+      "hover-fly",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "spicebush",
@@ -3722,7 +3756,8 @@
     "relatedWildlifeSlugs": [
       "carpenter-bee",
       "bumble-bee",
-      "silver-spotted-skipper"
+      "silver-spotted-skipper",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "little-bluestem",
@@ -3751,7 +3786,8 @@
       "Rattleweed",
       "False Indigo"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Virginia Creeper",
@@ -3961,7 +3997,8 @@
       "bumble-bee",
       "carpenter-bee",
       "long-horned-bee",
-      "sweat-bee"
+      "sweat-bee",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -4038,7 +4075,8 @@
     "slug": "pawpaw",
     "relatedWildlifeSlugs": [
       "hover-fly",
-      "zebra-swallowtail"
+      "zebra-swallowtail",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "tuliptree",
@@ -4068,7 +4106,8 @@
       "Indiana Banana",
       "Pawpaw"
     ],
-    "native": true
+    "native": true,
+    "deerResistant": true
   },
   {
     "commonName": "Flowering Dogwood",
@@ -4118,7 +4157,8 @@
       "eastern-bluebird",
       "cedar-waxwing",
       "sweat-bee",
-      "northern-cardinal"
+      "northern-cardinal",
+      "white-tailed-deer"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -4360,6 +4400,7 @@
       "Cat mint"
     ],
     "native": false,
-    "searchKeywords": "non-native garden plant pollinator bees border edging"
+    "searchKeywords": "non-native garden plant pollinator bees border edging",
+    "deerResistant": true
   }
 ]
