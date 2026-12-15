@@ -1104,3 +1104,38 @@
       from { opacity: 0; transform: translateY(18px); }
       to   { opacity: 1; transform: translateY(0); }
     }
+
+/* ── What's Blooming Now ── */
+.bloom-now { padding: 5rem 2rem; background: var(--bg); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.bloom-now[hidden] { display: none; }
+.bloom-now .section-header { margin-bottom: 2rem; }
+.bloom-months { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-bottom: 2rem; }
+.bloom-month { -webkit-appearance: none; appearance: none; margin: 0; cursor: pointer; font-family: 'DM Mono', monospace;
+  font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; padding: .5rem .8rem; border-radius: 999px;
+  color: var(--text-dim); background: #fff; border: 1px solid #c4bfae; }
+.bloom-month:hover { border-color: var(--green); color: var(--green); }
+.bloom-month:focus-visible, .bloom-toggle:focus-visible, .bloom-card:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.bloom-month.is-today { border-color: var(--gold-soft); }
+.bloom-month[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+.bloom-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+.bloom-card { display: flex; background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; overflow: hidden;
+  text-decoration: none; color: inherit; transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease; }
+.bloom-card:hover { transform: translateY(-2px); border-color: var(--green-soft); box-shadow: 0 6px 18px rgba(40,50,25,.10); }
+.bloom-card-swatch { flex: 0 0 .7rem; background: linear-gradient(180deg, var(--bloom-from), var(--bloom-to)); border-right: 1px solid var(--border); }
+.bloom-card-body { display: flex; flex-direction: column; gap: .2rem; padding: .9rem 1rem; min-width: 0; }
+.bloom-card-kind { font-family: 'DM Mono', monospace; font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: var(--green-soft); }
+.bloom-kind-seed { color: var(--rust); }
+.bloom-kind-evergreen { color: var(--steel); }
+.bloom-card-name { font-family: 'Playfair Display', Georgia, serif; font-size: 1.1rem; font-weight: 700; color: var(--white); line-height: 1.2; }
+.bloom-card-latin { font-family: 'Outfit', sans-serif; font-size: .82rem; font-style: italic; color: var(--text-faint); }
+.bloom-card-value { margin-top: .3rem; font-family: 'Outfit', sans-serif; font-size: .78rem; color: var(--text-dim); }
+.bloom-more { text-align: center; margin: 1.5rem 0 0; }
+.bloom-toggle { -webkit-appearance: none; appearance: none; cursor: pointer; font-family: 'Outfit', sans-serif; font-size: .85rem;
+  font-weight: 500; padding: .6rem 1.4rem; border-radius: 999px; color: var(--gold); background: transparent; border: 1px solid var(--border-gold); }
+.bloom-toggle:hover { background: rgba(160,120,30,.08); }
+.bloom-toggle[hidden] { display: none; }
+.bloom-foot { text-align: center; margin: 1.5rem auto 0; max-width: 560px; font-family: 'Outfit', sans-serif; font-size: .82rem; font-weight: 300; color: var(--text-dim); }
+.bloom-foot a { color: var(--green); }
+.bloom-foot[hidden] { display: none; }
+@media (max-width: 600px) { .bloom-now { padding: 3.5rem 1.25rem; } }
+.bloom-card-nn { font-family: 'DM Mono', monospace; font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-faint); }

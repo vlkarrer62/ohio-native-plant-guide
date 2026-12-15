@@ -16,7 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/directory.css" />
-  <link rel="stylesheet" href="css/pages/index.css" />
+  <link rel="stylesheet" href="css/pages/index.css?v=bloom1" />
   <link rel="stylesheet" href="css/site-menu.css" />
 </head>
 <body>
@@ -582,6 +582,21 @@
     </div>
   </section>
 
+  <!-- WHAT'S BLOOMING NOW (filled by js/bloom-now.js from data/plants.json) -->
+  <section class="bloom-now" id="blooming-now" aria-labelledby="bloom-now-title" hidden>
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <p class="section-eyebrow" id="bloom-now-eyebrow">In the Garden</p>
+        <h2 class="section-title" id="bloom-now-title">What's <em>Blooming Now</em></h2>
+        <p class="section-body" id="bloom-now-lede"></p>
+      </div>
+      <div class="bloom-months" id="bloom-months" role="group" aria-label="Choose a month"></div>
+      <div class="bloom-grid" id="bloom-grid" aria-live="polite"></div>
+      <p class="bloom-more"><button type="button" class="bloom-toggle" id="bloom-toggle" hidden></button></p>
+      <p class="bloom-foot" id="bloom-foot" hidden>Timing is typical for Ohio and shifts a couple of weeks with weather and location. <a href="plants/index.html">Browse the full directory</a>.</p>
+    </div>
+  </section>
+
   <!-- FEATURED PLANT PROFILES -->
   <section class="directory" id="featured" aria-labelledby="directory-title">
     <div class="section-inner">
@@ -1040,6 +1055,7 @@
         : 'rgba(244, 241, 235, 0.92)';
     }, { passive: true });
   </script>
+  <script src="js/bloom-now.js" defer></script>
   <script src="js/site-menu.js"></script>
 </body>
 </html>
