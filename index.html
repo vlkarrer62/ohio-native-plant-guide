@@ -17,33 +17,32 @@
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/directory.css" />
   <link rel="stylesheet" href="css/pages/index.css?v=meadow2" />
+  <link rel="stylesheet" href="css/site-nav.css" />
   <link rel="stylesheet" href="css/site-menu.css" />
 </head>
 <body>
 
   <!-- NAVIGATION -->
-  <nav aria-label="Site navigation">
-    <a href="index.html" class="nav-logo">
-      <!-- Leaf mark -->
-      <svg class="nav-logo-mark" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-        <path d="M14 24 C14 24 4 18 4 10 C4 6 8 3 14 3 C20 3 24 6 24 10 C24 18 14 24 14 24Z" stroke="#6a9448" stroke-width="1.3" fill="none"/>
-        <path d="M14 24 L14 8" stroke="#6a9448" stroke-width="1" opacity="0.5"/>
-        <path d="M14 14 C11 12 8 12 6 13" stroke="#6a9448" stroke-width="0.9" opacity="0.5"/>
-        <path d="M14 18 C17 16 20 16 22 17" stroke="#6a9448" stroke-width="0.9" opacity="0.5"/>
+  <nav class="site-nav site-nav--overlay" aria-label="Site navigation">
+    <a class="nav-logo" href="index.html">
+      <svg class="nav-emblem" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="19" cy="19" r="17.5" stroke="#2a2016" stroke-width="1.1"/>
+        <path d="M19 30 C19 22 14 16 10 12 C14 14 18 18 19 23 C19 18 23 13 28 11 C24 15 19 22 19 30 Z" fill="#2a2016" opacity="0.85"/>
+        <path d="M19 23 C19 26 18 28 17 30" stroke="#2a2016" stroke-width="0.8" stroke-linecap="round" opacity="0.5"/>
       </svg>
-      <div class="nav-logo-text">
-        Ohio Native Plant Guide
-        <span>Ecological Reference</span>
+      <div class="nav-title">
+        <span class="nav-name">Ohio Native Plant Guide</span>
+        <span class="nav-sub">Ecological Reference</span>
       </div>
     </a>
-    <ul class="nav-links" role="list">
-  <li><a href="plants/index.html">Plants</a></li>
-  <li><a href="habitats/index.html">Habitats</a></li>
-  <li><a href="wildlife/index.html">Wildlife</a></li>
-  <li><a href="#why">Why Native</a></li>
-  <li><a href="about.html">About This Garden</a></li>
-  <li><a href="contact.html">Contact</a></li>
-   </ul>
+    <div class="nav-links">
+      <a href="index.html" class="active" aria-current="page">Home</a>
+      <a href="plants/index.html">Plants</a>
+      <a href="habitats/index.html">Habitats</a>
+      <a href="wildlife/index.html">Wildlife</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
   </nav>
 
   <!-- HERO -->
@@ -629,14 +628,6 @@
       });
     }, { threshold: 0.08 });
     reveals.forEach(r => revealObs.observe(r));
-
-    // Nav background on scroll
-    const nav = document.querySelector('nav');
-    window.addEventListener('scroll', () => {
-      nav.style.background = window.scrollY > 60
-        ? 'rgba(237, 234, 226, 0.98)'
-        : 'rgba(244, 241, 235, 0.92)';
-    }, { passive: true });
   </script>
   <script src="js/bloom-now.js" defer></script>
   <script src="js/site-menu.js"></script>
