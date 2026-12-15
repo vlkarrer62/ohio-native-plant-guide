@@ -137,7 +137,7 @@
        HERO
     ───────────────────────────────────────────── */
     .hero {
-      --meadow-h: clamp(230px, 34vh, 360px);
+      --meadow-h: clamp(250px, 40vh, 420px);
       min-height: 100vh;
       min-height: 100svh;
       display: flex;
@@ -147,7 +147,7 @@
       text-align: center;
       position: relative;
       overflow: hidden;
-      padding: 6.5rem 2rem calc(var(--meadow-h) + 1.5rem);
+      padding: 6.5rem 2rem calc(var(--meadow-h) * 0.78 + 1rem);
     }
 
     .hero-bg {
@@ -168,6 +168,8 @@
       width: 100%;
       height: var(--meadow-h);
       pointer-events: none;
+      -webkit-mask-image: linear-gradient(to top, #000 80%, transparent 100%);
+      mask-image: linear-gradient(to top, #000 80%, transparent 100%);
     }
 
     .particles {
@@ -374,16 +376,17 @@
       transform-origin: 50% 100%;
       animation: sway 7s ease-in-out infinite;
     }
-    .sway-mid   { animation-duration: 9s;  --sway: 0.7deg; }
-    .sway-fore  { animation-duration: 6s;  --sway: 2.4deg; animation-delay: -2s; }
-    .sway-front { animation-duration: 5s;  --sway: 3deg;   animation-delay: -1s; }
+    .sway-back  { animation-duration: 12s; --sway: 0.5deg; }
+    .sway-mid   { animation-duration: 9s;  --sway: 0.8deg; animation-delay: -3s; }
+    .sway-near  { animation-duration: 7s;  --sway: 1.3deg; animation-delay: -1s; }
+    .sway-front { animation-duration: 5s;  --sway: 3deg;   animation-delay: -2s; }
 
     @keyframes sway {
       0%, 100% { transform: skewX(calc(var(--sway, 1deg) * -1)); }
       50%      { transform: skewX(var(--sway, 1deg)); }
     }
 
-    /* Bee hovers at the bergamot */
+    /* Wildlife: bees hover, butterflies drift and flap, hummingbird hovers */
     .bee { animation: beeHover 6s ease-in-out infinite; }
     .bee-wing { transform-box: fill-box; transform-origin: 50% 100%; animation: wingBuzz 0.16s linear infinite alternate; }
     @keyframes beeHover {
@@ -394,11 +397,39 @@
     }
     @keyframes wingBuzz { from { transform: scaleY(1); } to { transform: scaleY(0.45); } }
 
+    .wl, .wr { transform-box: fill-box; animation: flap 0.55s ease-in-out infinite alternate; }
+    .wl { transform-origin: 100% 50%; }
+    .wr { transform-origin: 0% 50%; }
+    @keyframes flap { from { transform: scaleX(1); } to { transform: scaleX(0.3); } }
+    .bfly-a { animation: flyA 18s ease-in-out infinite; }
+    .bfly-b { animation: flyB 22s ease-in-out infinite; }
+    @keyframes flyA {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      25%      { transform: translate(70px, -22px) rotate(8deg); }
+      50%      { transform: translate(135px, 8px) rotate(-6deg); }
+      75%      { transform: translate(60px, 26px) rotate(5deg); }
+    }
+    @keyframes flyB {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      30%      { transform: translate(-60px, -26px) rotate(-8deg); }
+      60%      { transform: translate(-110px, 4px) rotate(6deg); }
+      80%      { transform: translate(-50px, 20px) rotate(-4deg); }
+    }
+    .hum-hover { animation: humHover 3.4s ease-in-out infinite; }
+    @keyframes humHover {
+      0%, 100% { transform: translate(0, 0); }
+      30%      { transform: translate(2px, -2px); }
+      60%      { transform: translate(-2px, 1.5px); }
+    }
+    .hum-wing { transform-box: fill-box; transform-origin: 20% 100%; animation: humFlap 0.09s linear infinite alternate; }
+    .hw2 { animation-delay: -0.045s; }
+    @keyframes humFlap { from { transform: rotate(-10deg); } to { transform: rotate(14deg); } }
+
     /* Respect "reduce motion": show everything, move nothing */
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .particles { display: none; }
-      .sway, .bee, .bee-wing, .hero-scroll svg { animation: none; }
+      .sway, .bee, .bee-wing, .wl, .wr, .bfly-a, .bfly-b, .hum-hover, .hum-wing, .hero-scroll svg { animation: none; }
       .hero-eyebrow, .hero h1, .hero-subtitle, .hero-divider, .cta-btn, .hero-scroll {
         animation: none;
         opacity: 1;
