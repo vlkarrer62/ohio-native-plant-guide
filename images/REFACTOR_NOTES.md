@@ -83,7 +83,7 @@ Known intentional open item: `nodding-onion.html` is still referenced in `plants
 
 ## Botanical plate placeholders
 
-Added placeholder botanical plate sections to plant pages that did not yet have a plate. Each placeholder looks for `images/[plant-page-slug]-plate.png`; adding an image with that exact filename will make it appear automatically.
+Added placeholder botanical plate sections to plant pages that did not yet have a plate. Each placeholder looks for `images/[plant-page-slug]-plate.jpg`; adding an image with that exact filename will make it appear automatically.
 
 Pages updated:
 - `bur-oak.html`

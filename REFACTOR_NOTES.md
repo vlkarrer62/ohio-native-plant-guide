@@ -83,7 +83,7 @@ Known intentional open item: `nodding-onion.html` is still referenced in `plants
 
 ## Botanical plate placeholders
 
-Added placeholder botanical plate sections to plant pages that did not yet have a plate. Each placeholder looks for `images/[plant-page-slug]-plate.png`; adding an image with that exact filename will make it appear automatically.
+Added placeholder botanical plate sections to plant pages that did not yet have a plate. Each placeholder looks for `images/[plant-page-slug]-plate.jpg`; adding an image with that exact filename will make it appear automatically.
 
 Pages updated:
 - `bur-oak.html`
@@ -126,7 +126,7 @@ Pages updated:
 - Added matching entries to `data/plants.json`, with aliases so existing companion mentions (e.g. Blue Vervain on the Boneset, Cardinal Flower, Ironweed, Joe-Pye Weed, and Wingstem pages) auto-link through `js/plant-profile.js`.
 - Added reciprocal `relatedPlantSlugs` on the pages that already named these plants as companions.
 - Added `spicebush`, `vervain`, and `phlox` icons to the directory icon library in `plants/index.html`.
-- Botanical plates follow the placeholder pattern: drop `images/spicebush-plate.png`, `images/blue-vervain-plate.png`, or `images/woodland-phlox-plate.png` into place and they appear automatically.
+- Botanical plates follow the placeholder pattern: drop `images/spicebush-plate.jpg`, `images/blue-vervain-plate.jpg`, or `images/woodland-phlox-plate.jpg` into place and they appear automatically.
 
 
 ## Wildlife expansion: Monarch, Silver-spotted Skipper, Katydid, Cicada, Grasshopper
@@ -149,7 +149,7 @@ Pages updated:
 - Added three more plant profiles on the Cup Plant template: `plants/elderberry.html` (third shrub, with a "Shrubs for Wet Ground" showcase), `plants/sideoats-grama.html` (seventh grass, with a "Meet the Gramas" showcase), and `plants/foamflower.html` (fifth groundcover, with a saxifrage-family "Telling Them Apart" showcase). Each has its own stylesheet in `css/plants/` and an original hero SVG.
 - Added entries to `data/plants.json` with aliases, reciprocal `relatedPlantSlugs` on every existing page that already named these as companions, and `relatedWildlifeSlugs` to the new wildlife pages.
 - Added `elderberry`, `sideoats`, and `foamflower` icons to the directory icon library in `plants/index.html`.
-- Plates follow the placeholder pattern: `images/elderberry-plate.png`, `images/sideoats-grama-plate.png`, `images/foamflower-plate.png`.
+- Plates follow the placeholder pattern: `images/elderberry-plate.jpg`, `images/sideoats-grama-plate.jpg`, `images/foamflower-plate.jpg`.
 
 
 ## Plant page expansion: Great Blue Lobelia, Buttonbush, Christmas Fern
@@ -193,11 +193,11 @@ Pages updated:
 - `data/plants.json`: the `red-buckeye` entry was replaced by `ohio-buckeye` (wildlife: bumble bee, cicada; habitats: floodplain, stream edge, woodland edge), and every `red-buckeye` in other plants' `relatedPlantSlugs` now points to `ohio-buckeye`. `data/wildlife.json`: Cicada now lists `ohio-buckeye`; Ruby-throated Hummingbird and Eastern Tiger Swallowtail dropped the buckeye. `data/habitats.json`: Floodplain and Stream Edge now list `ohio-buckeye`.
 - Cross-links updated in context: the hummingbird page now leans on wild columbine for April arrivals; the tiger swallowtail page dropped its "Early nectar" buckeye row; the cicada page lists Ohio Buckeye with the canopy trees; companion lists on Spicebush, Witch Hazel (and its story 04), Woodland Phlox, Serviceberry, Floodplain (moved to the trees group), and Stream Edge now name Ohio Buckeye; White Oak's "Woodland edge shrubs" list dropped it (dry upland oak, bottomland buckeye).
 - Added an `ohio-buckeye` icon to the directory icon library (Red Buckeye had none and used the fallback).
-- The botanical plate placeholder points at `images/ohio-buckeye-plate.png` (not yet drawn). `images/red-buckeye-plate.png` depicted the red species and was later deleted as unused.
+- The botanical plate placeholder points at `images/ohio-buckeye-plate.jpg` (not yet drawn). `images/red-buckeye-plate.jpg` depicted the red species and was later deleted as unused.
 
 ## Missing botanical plates
 
-- `css/plant-profile.css` now hides the whole Botanical Plate section when its image fails to load, so visitors no longer see the "Plate pending" placeholder and file name. Adding `images/<slug>-plate.png` makes the section appear again with no HTML change.
+- `css/plant-profile.css` now hides the whole Botanical Plate section when its image fails to load, so visitors no longer see the "Plate pending" placeholder and file name. Adding `images/<slug>-plate.jpg` makes the section appear again with no HTML change.
 
 ## New pages: Flowering Dogwood, American Persimmon, Zebra and Black Swallowtails
 

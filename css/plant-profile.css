@@ -33,8 +33,8 @@ a.companion-link:focus-visible {
 
 /* ── BOTANICAL PLATE PLACEHOLDERS ──
    Missing plant plates use a predictable filename:
-   /images/[plant-page-slug]-plate.png
-   Example: plants/catmint.html looks for images/catmint-plate.png.
+   /images/[plant-page-slug]-plate.jpg
+   Example: plants/catmint.html looks for images/catmint-plate.jpg.
    Drop the real image into /images/ with that exact name and it will appear automatically.
 */
 .botanical-plate-section {
@@ -212,7 +212,7 @@ a.companion-link:focus-visible {
 }
 
 /* Until a plate image exists, hide the whole plate section from visitors.
-   It reappears automatically once images/<slug>-plate.png is added. */
+   It reappears automatically once images/<slug>-plate.jpg is added. */
 .botanical-plate-section:has(.botanical-plate.is-missing) {
   display: none;
 }
