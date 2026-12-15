@@ -1,0 +1,86 @@
+/* ════════════════════════════════════════════════════════════
+   Site navigation · one top bar for every top-level page
+   Used by index, about, contact and the Plant, Habitat and Wildlife
+   directories. Load after the page's own stylesheet. The mobile
+   hamburger comes from css/site-menu.css and js/site-menu.js.
+
+   Default: a cream bar that sticks to the top of the page.
+   .site-nav--overlay: fixed over a full-screen hero (home, about).
+   ════════════════════════════════════════════════════════════ */
+
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px max(32px, calc((100% - 1100px) / 2 + 32px));
+  background-color: rgba(248, 246, 242, 0.95);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  /* hairline under the bar, as wide as the page content */
+  background-image: linear-gradient(#e2dcd2, #e2dcd2);
+  background-size: min(1100px, 100%) 1px;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  border: 0;
+  box-sizing: border-box;
+}
+.site-nav.site-nav--overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.site-nav .nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+.site-nav .nav-emblem { width: 38px; height: 38px; flex-shrink: 0; }
+.site-nav .nav-title { display: flex; flex-direction: column; line-height: 1; }
+.site-nav .nav-name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #1c1608;
+}
+.site-nav .nav-sub {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.56rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8a7e68;
+  margin-top: 2px;
+}
+
+.site-nav .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+}
+.site-nav .nav-links a {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a7e68;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.site-nav .nav-links a:hover { color: #1c1608; }
+.site-nav .nav-links a.active { color: #1c1608; }
+
+@media (max-width: 1000px) {
+  .site-nav .nav-links { gap: 18px; }
+}
+@media (max-width: 700px) {
+  .site-nav { padding: 14px 20px; }
+  .site-nav .nav-links a { font-size: 0.72rem; }
+}

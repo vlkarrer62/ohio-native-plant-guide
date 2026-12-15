@@ -17,11 +17,12 @@
   <link rel="stylesheet" href="../css/base.css" />
   <link rel="stylesheet" href="../css/directory.css" />
   <link rel="stylesheet" href="../css/habitats/index.css" />
+  <link rel="stylesheet" href="../css/site-nav.css" />
+  <link rel="stylesheet" href="../css/site-menu.css" />
 </head>
 <body>
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="Site navigation">
     <a class="nav-logo" href="../index.html">
-      <!-- Botanical emblem -->
       <svg class="nav-emblem" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <circle cx="19" cy="19" r="17.5" stroke="#2a2016" stroke-width="1.1"/>
         <path d="M19 30 C19 22 14 16 10 12 C14 14 18 18 19 23 C19 18 23 13 28 11 C24 15 19 22 19 30 Z" fill="#2a2016" opacity="0.85"/>
@@ -33,10 +34,12 @@
       </div>
     </a>
     <div class="nav-links">
-      <a href="../index.html">← Home</a>
-      <a href="../plants/">← Plants</a>
-      <a href="../wildlife/">← Wildlife</a>
-      <a href="../about.html">← About</a>
+      <a href="../index.html">Home</a>
+      <a href="../plants/index.html">Plants</a>
+      <a href="../habitats/index.html" class="active" aria-current="page">Habitats</a>
+      <a href="../wildlife/index.html">Wildlife</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
     </div>
   </nav>
 
@@ -171,5 +174,6 @@
   </footer>
 
   <script src="../js/plant-profile.js"></script>
+  <script src="../js/site-menu.js"></script>
 </body>
 </html>

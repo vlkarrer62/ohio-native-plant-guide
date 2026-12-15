@@ -33,66 +33,6 @@
       flex-direction: column;
     }
 
-    /* ── NAV ──────────────────────────────────── */
-    nav {
-      background: rgba(244,241,235,0.94);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-      padding: 1.1rem 2.5rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      position: sticky;
-      top: 0;
-      z-index: 50;
-    }
-
-    .nav-logo {
-      display: flex;
-      align-items: center;
-      gap: 0.7rem;
-      text-decoration: none;
-    }
-
-    .nav-logo-text {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--text);
-      letter-spacing: -0.01em;
-      line-height: 1.2;
-    }
-
-    .nav-logo-text span {
-      display: block;
-      font-family: 'DM Mono', monospace;
-      font-size: 0.58rem;
-      font-weight: 400;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--text-faint);
-    }
-
-    .nav-back {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-family: 'DM Mono', monospace;
-      font-size: 0.63rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--text-dim);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-
-    .nav-back:hover { color: var(--gold); }
-    .nav-back::before { content: '←'; }
-
-    @media (max-width: 540px) {
-      nav { padding: 1rem 1.4rem; }
-    }
-
     /* ── PAGE HEADER ──────────────────────────── */
     .page-header {
       background: var(--bg-raised);
