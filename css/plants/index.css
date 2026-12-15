@@ -596,24 +596,34 @@
     footer a:hover { color: #c8a840; }
     footer strong { color: #a8b890; font-weight: 500; }
 
-/* ── Facet filters (sun, moisture, bloom, wildlife, garden) ── */
-.facet-filters { margin-top: 1.25rem; padding-top: 1.1rem; border-top: 1px solid var(--border);
-  display: flex; flex-direction: column; gap: .9rem; }
+/* ── Facet filters (collapsed behind a Filters button) ── */
+.facet-bar { margin-top: 1rem; display: flex; align-items: center; gap: .75rem; }
+.facet-toggle { -webkit-appearance: none; appearance: none; margin: 0; display: inline-flex; align-items: center; gap: .5rem;
+  font-family: 'Outfit', sans-serif; font-size: .85rem; font-weight: 500; line-height: 1; padding: .55rem 1rem .55rem 1.1rem;
+  border-radius: 999px; cursor: pointer; color: var(--text); background: #fff; border: 1px solid #c4bfae; }
+.facet-toggle::after { content: ""; width: .45rem; height: .45rem; margin-left: .15rem; border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .15s ease; }
+.facet-toggle[aria-expanded="true"]::after { transform: translateY(1px) rotate(-135deg); }
+.facet-toggle:hover { border-color: var(--green); color: var(--green); }
+.facet-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.25rem; height: 1.25rem; padding: 0 .35rem;
+  border-radius: 999px; background: var(--green); color: #fff; font-size: .72rem; font-weight: 500; }
+.facet-badge[hidden] { display: none; }
+.facet-filters { margin-top: .9rem; padding: 1rem 1.1rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
+  display: flex; flex-direction: column; gap: .6rem; }
 .facet-filters[hidden] { display: none; }
-.facet-group { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .5rem; }
-.facet-legend { flex: 0 0 8rem; font-family: 'DM Mono', monospace; font-size: .68rem; font-weight: 400;
-  letter-spacing: .12em; text-transform: uppercase; color: var(--text-faint); }
+.facet-group { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .4rem; }
+.facet-legend { flex: 0 0 6.5rem; font-family: 'DM Mono', monospace; font-size: .64rem; font-weight: 400;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--text-faint); }
 .facet-chip { -webkit-appearance: none; appearance: none; display: inline-block; margin: 0;
-  font-family: 'Outfit', sans-serif; font-size: .82rem; font-weight: 400; line-height: 1;
-  padding: .5rem .85rem; border-radius: 999px; cursor: pointer;
+  font-family: 'Outfit', sans-serif; font-size: .78rem; font-weight: 400; line-height: 1;
+  padding: .4rem .7rem; border-radius: 999px; cursor: pointer;
   color: var(--text-dim); background: #fff; border: 1px solid #c4bfae;
   transition: background .15s ease, border-color .15s ease, color .15s ease; }
 .facet-chip:hover { border-color: var(--green); color: var(--green); }
-.facet-chip:focus-visible, .facet-clear:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.facet-toggle:focus-visible, .facet-chip:focus-visible, .facet-clear:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
 .facet-chip[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; font-weight: 500; }
-.facet-clear { -webkit-appearance: none; appearance: none; align-self: flex-start; margin: 0;
-  font-family: 'Outfit', sans-serif; font-size: .82rem; font-weight: 500; line-height: 1; padding: .5rem 1rem;
-  border-radius: 999px; cursor: pointer; color: var(--gold); background: transparent; border: 1px solid var(--border-gold); }
-.facet-clear:hover { background: rgba(160,120,30,.08); }
+.facet-clear { -webkit-appearance: none; appearance: none; margin: 0; font-family: 'Outfit', sans-serif; font-size: .82rem;
+  font-weight: 500; line-height: 1; padding: .5rem .2rem; cursor: pointer; color: var(--gold); background: transparent;
+  border: 0; text-decoration: underline; text-underline-offset: 3px; }
 .facet-clear[hidden] { display: none; }
 @media (max-width: 600px) { .facet-legend { flex-basis: 100%; } }

@@ -16,7 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/base.css" />
   <link rel="stylesheet" href="../css/directory.css" />
-  <link rel="stylesheet" href="../css/plants/index.css?v=facets2" />
+  <link rel="stylesheet" href="../css/plants/index.css?v=facets3" />
 </head>
 <body>
 
@@ -670,6 +670,34 @@ function buildFacetFilters(plants, onChange) {
   FACET_GROUPS.forEach(g => { selected[g.key] = new Set(); });
   if (!root) return selected;
 
+  // Collapsed by default: a "Filters" button with a count of active filters.
+  const bar = document.createElement('div');
+  bar.className = 'facet-bar';
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'facet-toggle';
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.setAttribute('aria-controls', 'facet-filters');
+  const toggleLabel = document.createElement('span');
+  toggleLabel.textContent = 'Filters';
+  const badge = document.createElement('span');
+  badge.className = 'facet-badge';
+  badge.hidden = true;
+  toggle.append(toggleLabel, badge);
+  bar.appendChild(toggle);
+  root.parentNode.insertBefore(bar, root);
+  toggle.addEventListener('click', () => {
+    const open = root.hidden;
+    root.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  function updateBadge() {
+    const n = FACET_GROUPS.reduce((sum, g) => sum + selected[g.key].size, 0);
+    badge.textContent = n;
+    badge.hidden = n === 0;
+    toggle.setAttribute('aria-label', n ? `Filters, ${n} active` : 'Filters');
+  }
+
   FACET_GROUPS.forEach(group => {
     const counts = {};
     plants.forEach(pl => (pl[group.field] || []).forEach(t => { counts[t] = (counts[t] || 0) + 1; }));
@@ -702,6 +730,7 @@ function buildFacetFilters(plants, onChange) {
         const on = !selected[group.key].has(tag);
         if (on) selected[group.key].add(tag); else selected[group.key].delete(tag);
         btn.setAttribute('aria-pressed', String(on));
+        updateBadge();
         onChange();
       });
       fieldset.appendChild(btn);
@@ -718,10 +747,11 @@ function buildFacetFilters(plants, onChange) {
   clear.addEventListener('click', () => {
     FACET_GROUPS.forEach(g => selected[g.key].clear());
     root.querySelectorAll('.facet-chip').forEach(b => b.setAttribute('aria-pressed', 'false'));
+    updateBadge();
     onChange();
   });
-  root.appendChild(clear);
-  root.hidden = false;
+  bar.appendChild(clear);
+  root.hidden = true;
   return selected;
 }
 
