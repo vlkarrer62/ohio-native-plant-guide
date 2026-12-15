@@ -612,7 +612,9 @@
       "monarch",
       "silver-spotted-skipper",
       "american-goldfinch",
-      "northern-cardinal"
+      "northern-cardinal",
+      "carolina-chickadee",
+      "tufted-titmouse"
     ],
     "relatedPlantSlugs": [
       "mountain-mint",
@@ -763,7 +765,9 @@
       "cicada",
       "eastern-bluebird",
       "white-tailed-deer",
-      "blue-jay"
+      "blue-jay",
+      "carolina-chickadee",
+      "tufted-titmouse"
     ],
     "relatedPlantSlugs": [
       "bur-oak",
@@ -894,7 +898,8 @@
       "katydid",
       "cicada",
       "eastern-bluebird",
-      "blue-jay"
+      "blue-jay",
+      "tufted-titmouse"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -1840,7 +1845,8 @@
       "aphid",
       "monarch",
       "grasshopper",
-      "american-goldfinch"
+      "american-goldfinch",
+      "carolina-chickadee"
     ],
     "relatedPlantSlugs": [
       "ironweed",
@@ -1989,7 +1995,8 @@
       "eastern-bluebird",
       "northern-cardinal",
       "white-tailed-deer",
-      "gray-catbird"
+      "gray-catbird",
+      "carolina-chickadee"
     ],
     "relatedPlantSlugs": [
       "witch-hazel",
@@ -2071,7 +2078,8 @@
       "aphid",
       "grasshopper",
       "milkweed-bug",
-      "american-goldfinch"
+      "american-goldfinch",
+      "carolina-chickadee"
     ],
     "relatedPlantSlugs": [
       "purple-coneflower",
@@ -3854,7 +3862,9 @@
       "cedar-waxwing",
       "eastern-bluebird",
       "wood-thrush",
-      "gray-catbird"
+      "gray-catbird",
+      "carolina-chickadee",
+      "tufted-titmouse"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -3935,7 +3945,9 @@
       "cicada",
       "cedar-waxwing",
       "gray-catbird",
-      "blue-jay"
+      "blue-jay",
+      "carolina-chickadee",
+      "tufted-titmouse"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -4176,7 +4188,8 @@
       "white-tailed-deer",
       "wood-thrush",
       "gray-catbird",
-      "blue-jay"
+      "blue-jay",
+      "tufted-titmouse"
     ],
     "relatedPlantSlugs": [
       "white-oak",

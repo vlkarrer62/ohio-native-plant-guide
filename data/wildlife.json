@@ -1325,7 +1325,9 @@
     ],
     "relatedWildlifeSlugs": [
       "grasshopper",
-      "katydid"
+      "katydid",
+      "carolina-chickadee",
+      "tufted-titmouse"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -1381,7 +1383,9 @@
     ],
     "relatedWildlifeSlugs": [
       "american-goldfinch",
-      "eastern-bluebird"
+      "eastern-bluebird",
+      "carolina-chickadee",
+      "tufted-titmouse"
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
@@ -1543,7 +1547,9 @@
     ],
     "relatedWildlifeSlugs": [
       "northern-cardinal",
-      "eastern-bluebird"
+      "eastern-bluebird",
+      "carolina-chickadee",
+      "tufted-titmouse"
     ],
     "relatedHabitatSlugs": [
       "oak-savanna",
@@ -1608,6 +1614,127 @@
       "woodland-edge",
       "woodland-understory",
       "oak-savanna"
+    ]
+  },
+  {
+    "commonName": "Carolina Chickadee",
+    "scientificName": "Poecile carolinensis",
+    "slug": "carolina-chickadee",
+    "type": "Insect-Eating Songbird",
+    "category": "birds",
+    "subcategory": "chickadees-titmice",
+    "wildlifeType": [
+      "Chickadee"
+    ],
+    "ecologicalRole": [
+      "Insect Eater",
+      "Seed Eater",
+      "Cavity Nester"
+    ],
+    "supportedBy": [
+      "Native Trees with Caterpillars",
+      "Seed Heads",
+      "Dead Wood",
+      "Native Fruit"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "size": "4 to 5 in long",
+    "activeSeason": "Year-round; nests April to June",
+    "shelter": "Cavities in dead or rotting wood, usually 2 to 25 ft up, or nest boxes",
+    "range": "Central and southern Ohio; Black-capped Chickadee in the north, with a hybrid zone between",
+    "description": "A tiny black-capped songbird that raises its young almost entirely on caterpillars. A single nest can take thousands, and most come from native trees.",
+    "url": "carolina-chickadee.html",
+    "tagClass": "tag-bird",
+    "accentFrom": "#d9b98a",
+    "accentTo": "#3d4652",
+    "svgIcon": "chickadee",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 14.5 L21.5 18.5 L20.5 20 L13 16.5 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M5 12.5 C5 9 8.5 7.4 12 8.6 C15.6 9.8 17 13.4 15.2 16.2 C13.4 18.6 8.4 18.8 6.4 16.6 C5.4 15.6 5 14.2 5 12.5 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><circle cx=\"6.9\" cy=\"9.8\" r=\"3\" fill=\"currentColor\"/><path d=\"M4.3 10.2 L2.4 10.8 L4.4 11.6 Z\" fill=\"currentColor\"/><path d=\"M5.2 11.4 C6 12.6 7.6 12.8 8.6 11.8\" stroke=\"#fff\" stroke-width=\"1.1\" stroke-linecap=\"round\" opacity=\"0.85\"/><path d=\"M9.4 17.6 L9 20.6 M12 17.4 L12 20.6\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "white-oak",
+      "black-cherry",
+      "serviceberry",
+      "purple-coneflower",
+      "goldenrod",
+      "black-eyed-susan",
+      "virginia-creeper"
+    ],
+    "relatedWildlifeSlugs": [
+      "tufted-titmouse",
+      "northern-cardinal",
+      "eastern-bluebird",
+      "blue-jay"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-edge",
+      "woodland-understory",
+      "oak-savanna",
+      "sunny-border",
+      "street-tree"
+    ]
+  },
+  {
+    "commonName": "Tufted Titmouse",
+    "scientificName": "Baeolophus bicolor",
+    "slug": "tufted-titmouse",
+    "type": "Cavity-Nesting Songbird",
+    "category": "birds",
+    "subcategory": "chickadees-titmice",
+    "wildlifeType": [
+      "Titmouse"
+    ],
+    "ecologicalRole": [
+      "Insect Eater",
+      "Seed Eater",
+      "Nut Eater",
+      "Cavity Nester"
+    ],
+    "supportedBy": [
+      "Oaks and Nut Trees",
+      "Native Fruit",
+      "Dead Wood",
+      "Seed Heads"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "size": "6 to 6½ in long",
+    "activeSeason": "Year-round; nests April to June",
+    "shelter": "Old woodpecker holes and natural cavities, usually 3 to 90 ft up, or nest boxes",
+    "range": "Statewide",
+    "description": "A crested gray songbird with a big dark eye and a whistled song. It lines its nest with hair, cracks acorns and seeds, and depends on old trees with holes.",
+    "url": "tufted-titmouse.html",
+    "tagClass": "tag-bird",
+    "accentFrom": "#bcc1d0",
+    "accentTo": "#4f5870",
+    "svgIcon": "titmouse",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 14.5 L21.5 18.5 L20.5 20 L13 16.5 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M5 12.5 C5 9 8.5 7.4 12 8.6 C15.6 9.8 17 13.4 15.2 16.2 C13.4 18.6 8.4 18.8 6.4 16.6 C5.4 15.6 5 14.2 5 12.5 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><circle cx=\"6.9\" cy=\"10.4\" r=\"2.8\" fill=\"currentColor\"/><path d=\"M4.4 8.8 C4.4 6.2 6.2 4.4 8.8 3.4 C8.2 5 8.4 6.6 8.8 8.4 Z\" fill=\"currentColor\"/><path d=\"M4.2 10.8 L2.2 11.4 L4.4 12.2 Z\" fill=\"currentColor\"/><circle cx=\"6\" cy=\"10.2\" r=\"0.9\" fill=\"#fff\" opacity=\"0.85\"/><path d=\"M9.4 17.6 L9 20.6 M12 17.4 L12 20.6\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "white-oak",
+      "bur-oak",
+      "flowering-dogwood",
+      "virginia-creeper",
+      "purple-coneflower",
+      "black-cherry"
+    ],
+    "relatedWildlifeSlugs": [
+      "carolina-chickadee",
+      "blue-jay",
+      "northern-cardinal",
+      "eastern-bluebird"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-edge",
+      "woodland-understory",
+      "oak-savanna",
+      "street-tree"
     ]
   }
 ]
