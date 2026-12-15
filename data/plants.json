@@ -5,6 +5,11 @@
     "type": "Spring Wildflower",
     "category": "wildflowers",
     "bloom": "Blooms late spring",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "bloomKind": "bloom",
     "season": "Spring",
     "sun": "Full sun to part shade",
     "moisture": "Moist to medium",
@@ -70,6 +75,11 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms mid–late summer",
+    "bloomMonths": [
+      7,
+      8
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun",
     "moisture": "Dry to medium",
@@ -124,6 +134,16 @@
     "type": "Warm-Season Grass",
     "category": "grasses",
     "bloom": "Seeds late summer–winter",
+    "bloomMonths": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "bloomKind": "seed",
     "season": "Summer · Fall",
     "sun": "Full sun to part sun",
     "moisture": "Dry to medium",
@@ -184,6 +204,12 @@
     "type": "Warm-Season Grass",
     "category": "grasses",
     "bloom": "Blooms late summer–fall",
+    "bloomMonths": [
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun",
     "moisture": "Dry to medium",
@@ -239,6 +265,11 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms mid–late summer",
+    "bloomMonths": [
+      7,
+      8
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Medium; adaptable",
@@ -323,6 +354,12 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms late summer through frost",
+    "bloomMonths": [
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium; varies by species",
@@ -386,6 +423,12 @@
     "type": "Warm-Season Grass",
     "category": "grasses",
     "bloom": "Seeds late summer to fall",
+    "bloomMonths": [
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "seed",
     "season": "Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
@@ -445,6 +488,16 @@
     "type": "Warm-Season Grass",
     "category": "grasses",
     "bloom": "Seeds late summer through winter",
+    "bloomMonths": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "bloomKind": "seed",
     "season": "Summer · Fall",
     "sun": "Full sun",
     "moisture": "Dry to medium",
@@ -505,6 +558,12 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms midsummer to early fall",
+    "bloomMonths": [
+      7,
+      8,
+      9
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun to light part shade",
     "moisture": "Dry to medium",
@@ -580,6 +639,11 @@
     "type": "Native Tree",
     "category": "trees",
     "bloom": "Blooms April to May",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Medium to moist",
@@ -650,6 +714,11 @@
     "type": "Large Native Tree",
     "category": "trees",
     "bloom": "Catkins April to May",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
@@ -709,6 +778,12 @@
     "type": "Native Shrub",
     "category": "shrubs",
     "bloom": "Blooms October to December",
+    "bloomMonths": [
+      10,
+      11,
+      12
+    ],
+    "bloomKind": "bloom",
     "season": "Fall · Winter",
     "sun": "Part shade to full sun",
     "moisture": "Medium to moist",
@@ -770,6 +845,11 @@
     "type": "Large Native Tree",
     "category": "trees",
     "bloom": "Catkins April to May",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Summer · Fall",
     "sun": "Full sun",
     "moisture": "Dry to medium",
@@ -826,6 +906,12 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms midsummer to early fall",
+    "bloomMonths": [
+      7,
+      8,
+      9
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Medium to wet",
@@ -902,6 +988,10 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms midsummer",
+    "bloomMonths": [
+      7
+    ],
+    "bloomKind": "bloom",
     "season": "Summer",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
@@ -966,6 +1056,13 @@
     "type": "Native Sedge",
     "category": "grasses",
     "bloom": "Seeds late spring to summer",
+    "bloomMonths": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "bloomKind": "seed",
     "season": "Spring · Summer",
     "sun": "Full sun to part shade",
     "moisture": "Moist to wet",
@@ -1028,6 +1125,11 @@
     "type": "Native Sedge",
     "category": "grasses",
     "bloom": "Blooms April to May",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "bloomKind": "bloom",
     "season": "Spring",
     "sun": "Part to full shade",
     "moisture": "Dry to medium",
@@ -1087,6 +1189,12 @@
     "type": "Perennial Milkweed",
     "category": "wildflowers",
     "bloom": "Blooms June to August",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "bloomKind": "bloom",
     "season": "Summer",
     "sun": "Full sun",
     "moisture": "Dry, well-drained",
@@ -1147,6 +1255,12 @@
     "type": "Perennial Wildflower",
     "category": "wildflowers",
     "bloom": "Blooms July to September",
+    "bloomMonths": [
+      7,
+      8,
+      9
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Medium to wet",
@@ -1213,6 +1327,12 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms July to September",
+    "bloomMonths": [
+      7,
+      8,
+      9
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun",
     "moisture": "Dry to moist (by species)",
@@ -1299,6 +1419,11 @@
     "type": "Native Tree",
     "category": "trees",
     "bloom": "Blooms May to June",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Summer · Fall",
     "sun": "Full sun",
     "moisture": "Adaptable; drought-tolerant",
@@ -1356,6 +1481,11 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms May to June",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Summer",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
@@ -1420,6 +1550,12 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms July to September",
+    "bloomMonths": [
+      7,
+      8,
+      9
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Moist to wet",
@@ -1480,6 +1616,13 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms June to September",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun",
     "moisture": "Dry to medium",
@@ -1544,6 +1687,12 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms August to October",
+    "bloomMonths": [
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "bloom",
     "season": "Late Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Medium to moist",
@@ -1621,6 +1770,12 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms August to October",
+    "bloomMonths": [
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "bloom",
     "season": "Late Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Dry to moist (by species)",
@@ -1694,6 +1849,13 @@
     "type": "Summer Wildflower",
     "category": "wildflowers",
     "bloom": "Golden daisy-like heads, June to September",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
@@ -1762,6 +1924,11 @@
     "type": "Spring-Flowering Tree",
     "category": "trees",
     "bloom": "Drooping clusters of white flowers, early spring",
+    "bloomMonths": [
+      3,
+      4
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Medium",
@@ -1831,6 +1998,14 @@
     "type": "Summer Wildflower",
     "category": "wildflowers",
     "bloom": "Golden rays around a dark central cone, June to October",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun",
     "moisture": "Dry to medium",
@@ -1905,6 +2080,11 @@
     "type": "Summer Wildflower",
     "category": "wildflowers",
     "bloom": "Pink to lilac bells in nodding umbels",
+    "bloomMonths": [
+      7,
+      8
+    ],
+    "bloomKind": "bloom",
     "season": "Summer",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
@@ -1971,6 +2151,11 @@
     "type": "Summer Wildflower",
     "category": "wildflowers",
     "bloom": "Slender white candelabra spikes",
+    "bloomMonths": [
+      7,
+      8
+    ],
+    "bloomKind": "bloom",
     "season": "Summer",
     "sun": "Full sun to part shade",
     "moisture": "Medium to moist",
@@ -2036,6 +2221,13 @@
     "type": "Summer Wildflower",
     "category": "wildflowers",
     "bloom": "Violet-blue three-petaled flowers",
+    "bloomMonths": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Summer",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",
@@ -2103,6 +2295,11 @@
     "type": "Woodland Groundcover",
     "category": "wildflowers",
     "bloom": "Hidden maroon flowers at ground level",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "bloomKind": "bloom",
     "season": "Spring",
     "sun": "Part to full shade",
     "moisture": "Medium to moist",
@@ -2167,6 +2364,12 @@
     "type": "Spring Wildflower",
     "category": "wildflowers",
     "bloom": "Nodding red-and-yellow spurred flowers",
+    "bloomMonths": [
+      4,
+      5,
+      6
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Summer",
     "sun": "Part shade to full sun",
     "moisture": "Dry to medium",
@@ -2233,6 +2436,12 @@
     "type": "Spring Wildflower",
     "category": "wildflowers",
     "bloom": "Rose-pink saucer flowers in loose clusters",
+    "bloomMonths": [
+      4,
+      5,
+      6
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Summer",
     "sun": "Part shade to full sun",
     "moisture": "Medium",
@@ -2299,6 +2508,12 @@
     "type": "Woodland Wildflower",
     "category": "wildflowers",
     "bloom": "Blooms late summer to fall",
+    "bloomMonths": [
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "bloom",
     "season": "Late Summer · Fall",
     "sun": "Part shade to shade",
     "moisture": "Medium to moist",
@@ -2363,6 +2578,12 @@
     "type": "Wet-Meadow Wildflower",
     "category": "wildflowers",
     "bloom": "Blooms late summer to fall",
+    "bloomMonths": [
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "bloom",
     "season": "Late Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Moist to wet",
@@ -2430,6 +2651,12 @@
     "type": "Bottomland Wildflower",
     "category": "wildflowers",
     "bloom": "Blooms late summer to fall",
+    "bloomMonths": [
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "bloom",
     "season": "Late Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Medium to moist",
@@ -2499,6 +2726,11 @@
     "type": "Prairie Wildflower",
     "category": "wildflowers",
     "bloom": "Blooms mid to late summer",
+    "bloomMonths": [
+      7,
+      8
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Late Summer",
     "sun": "Full sun to part shade",
     "moisture": "Medium to moist",
@@ -2579,6 +2811,11 @@
     "type": "Native Shrub",
     "category": "shrubs",
     "bloom": "Blooms March to April",
+    "bloomMonths": [
+      3,
+      4
+    ],
+    "bloomKind": "bloom",
     "season": "Spring",
     "sun": "Part shade to full sun",
     "moisture": "Medium to moist",
@@ -2654,6 +2891,12 @@
     "type": "Wet-Meadow Wildflower",
     "category": "wildflowers",
     "bloom": "Blooms July to September",
+    "bloomMonths": [
+      7,
+      8,
+      9
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Late Summer",
     "sun": "Full sun to part shade",
     "moisture": "Moist to wet",
@@ -2729,6 +2972,11 @@
     "type": "Spring Wildflower",
     "category": "wildflowers",
     "bloom": "Blooms April to May",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "bloomKind": "bloom",
     "season": "Spring",
     "sun": "Part shade to shade",
     "moisture": "Medium to moist",
@@ -2795,6 +3043,11 @@
     "type": "Native Shrub",
     "category": "shrubs",
     "bloom": "Blooms June to July",
+    "bloomMonths": [
+      6,
+      7
+    ],
+    "bloomKind": "bloom",
     "season": "Summer",
     "sun": "Full sun to part shade",
     "moisture": "Moist to wet",
@@ -2874,6 +3127,12 @@
     "type": "Warm-Season Grass",
     "category": "grasses",
     "bloom": "Blooms July to September",
+    "bloomMonths": [
+      7,
+      8,
+      9
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun",
     "moisture": "Dry to medium",
@@ -2946,6 +3205,11 @@
     "type": "Woodland Groundcover",
     "category": "wildflowers",
     "bloom": "Blooms April to May",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "bloomKind": "bloom",
     "season": "Spring",
     "sun": "Part shade to full shade",
     "moisture": "Medium to moist",
@@ -3017,6 +3281,12 @@
     "type": "Wet-Meadow Wildflower",
     "category": "wildflowers",
     "bloom": "Blooms August to October",
+    "bloomMonths": [
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "bloom",
     "season": "Late Summer · Fall",
     "sun": "Full sun to part shade",
     "moisture": "Moist to wet",
@@ -3090,6 +3360,12 @@
     "type": "Native Shrub",
     "category": "shrubs",
     "bloom": "Blooms June to August",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "bloomKind": "bloom",
     "season": "Summer",
     "sun": "Full sun to part shade",
     "moisture": "Moist to wet",
@@ -3168,6 +3444,14 @@
     "type": "Native Fern",
     "category": "wildflowers",
     "bloom": "Evergreen · no flowers",
+    "bloomMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "bloomKind": "evergreen",
     "season": "Evergreen",
     "sun": "Part shade to full shade",
     "moisture": "Medium to moist",
@@ -3232,6 +3516,12 @@
     "type": "Native Shrub",
     "category": "shrubs",
     "bloom": "Blooms June to August",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "bloomKind": "bloom",
     "season": "Summer",
     "sun": "Part shade to full shade",
     "moisture": "Medium to moist",
@@ -3305,6 +3595,11 @@
     "type": "Large Native Tree",
     "category": "trees",
     "bloom": "Blooms May to June",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "bloomKind": "bloom",
     "season": "Late Spring",
     "sun": "Full sun",
     "moisture": "Medium to moist",
@@ -3380,6 +3675,11 @@
     "type": "Native Perennial",
     "category": "wildflowers",
     "bloom": "Blooms May to June",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "bloomKind": "bloom",
     "season": "Late Spring",
     "sun": "Full sun",
     "moisture": "Dry to medium",
@@ -3454,6 +3754,11 @@
     "type": "Native Vine",
     "category": "vines",
     "bloom": "Blooms June to July",
+    "bloomMonths": [
+      6,
+      7
+    ],
+    "bloomKind": "bloom",
     "season": "Summer · Fall",
     "sun": "Full sun to full shade",
     "moisture": "Dry to moist",
@@ -3531,6 +3836,10 @@
     "type": "Large Native Tree",
     "category": "trees",
     "bloom": "Blooms May",
+    "bloomMonths": [
+      5
+    ],
+    "bloomKind": "bloom",
     "season": "Spring",
     "sun": "Full sun",
     "moisture": "Medium",
@@ -3606,6 +3915,10 @@
     "type": "Small Native Tree",
     "category": "trees",
     "bloom": "Blooms April",
+    "bloomMonths": [
+      4
+    ],
+    "bloomKind": "bloom",
     "season": "Spring",
     "sun": "Full sun to part shade",
     "moisture": "Medium",
@@ -3679,6 +3992,11 @@
     "type": "Small Native Tree",
     "category": "trees",
     "bloom": "Blooms April–May",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "bloomKind": "bloom",
     "season": "Spring",
     "sun": "Part shade to full sun",
     "moisture": "Medium to moist",
@@ -3753,6 +4071,11 @@
     "type": "Small Native Tree",
     "category": "trees",
     "bloom": "Blooms April–May",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "bloomKind": "bloom",
     "season": "Spring",
     "sun": "Part shade to full sun",
     "moisture": "Medium, well-drained",
@@ -3822,6 +4145,11 @@
     "type": "Native Tree",
     "category": "trees",
     "bloom": "Blooms May–June",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "bloomKind": "bloom",
     "season": "Late Spring",
     "sun": "Full sun to part shade",
     "moisture": "Dry to moist",
@@ -3890,6 +4218,10 @@
     "type": "Large Native Tree",
     "category": "trees",
     "bloom": "Blooms April",
+    "bloomMonths": [
+      4
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Fall",
     "sun": "Full sun to full shade",
     "moisture": "Medium to moist",
@@ -3965,6 +4297,15 @@
     "type": "Non-Native Garden Perennial",
     "category": "wildflowers",
     "bloom": "Blooms late spring to fall",
+    "bloomMonths": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bloomKind": "bloom",
     "season": "Spring · Summer",
     "sun": "Full sun to part shade",
     "moisture": "Dry to medium",

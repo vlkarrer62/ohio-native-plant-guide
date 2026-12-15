@@ -82,6 +82,12 @@ def validate_plant_schema(plant: dict) -> tuple[list[str], list[str]]:
     warnings: list[str] = []
     slug = plant.get("slug", "(unknown)")
 
+    months = plant.get("bloomMonths")
+    if not isinstance(months, list) or not months or not all(isinstance(m, int) and 1 <= m <= 12 for m in months):
+        errors.append(f"{slug}: bloomMonths must be a non-empty list of month numbers 1-12 (drives the home page 'What's Blooming Now')")
+    if plant.get("bloomKind") not in ("bloom", "seed", "evergreen"):
+        errors.append(f"{slug}: bloomKind must be 'bloom', 'seed', or 'evergreen'")
+
     if plant.get("native") is False:
         # Non-native garden plants are allowed, but must say so in their type label.
         if not str(plant.get("type", "")).lower().startswith("non-native"):
