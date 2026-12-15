@@ -1332,5 +1332,61 @@
       "dry-prairie",
       "oak-savanna"
     ]
+  },
+  {
+    "commonName": "Northern Cardinal",
+    "scientificName": "Cardinalis cardinalis",
+    "slug": "northern-cardinal",
+    "type": "Seed-Eating Songbird",
+    "category": "birds",
+    "subcategory": "cardinals",
+    "wildlifeType": [
+      "Cardinal"
+    ],
+    "ecologicalRole": [
+      "Seed Eater",
+      "Fruit Eater",
+      "Insect Eater"
+    ],
+    "supportedBy": [
+      "Dense Shrubs",
+      "Native Seed Plants",
+      "Native Fruit",
+      "Fresh Water"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "size": "8½ to 9 in long",
+    "activeSeason": "Year-round; nests spring to late summer",
+    "shelter": "Dense shrubs, thickets, and tangled vines",
+    "range": "Statewide",
+    "description": "Ohio's state bird, a crested songbird that stays all year. The male is brilliant red, the female a warm tan with red touches, and both sing. It nests in dense shrubs and eats seeds, fruit, and insects.",
+    "url": "northern-cardinal.html",
+    "tagClass": "tag-bird",
+    "accentFrom": "#e6b3a8",
+    "accentTo": "#9c2f24",
+    "svgIcon": "cardinal",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 14 L21 18.5 L20 20 L12 16.4 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M5 11.5 C5 8.6 8 7.2 11 8 C14.4 8.9 16 12 14.6 15 C13.2 17.6 8.6 18 6.4 15.8 C5.4 14.8 5 13.2 5 11.5 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><circle cx=\"6.6\" cy=\"9.2\" r=\"2.4\" fill=\"currentColor\"/><path d=\"M4.4 9.4 L2.4 10.2 L4.6 11 Z\" fill=\"currentColor\"/><path d=\"M7.6 7.4 L8.4 3.2 L11.2 7.2 Z\" fill=\"currentColor\"/><path d=\"M9.4 14 C8.4 14 8 13 8.4 12.2\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-linecap=\"round\" fill=\"none\" opacity=\"0.5\"/><path d=\"M9.4 17.6 L9 20.6 M12 17.4 L12 20.6\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "elderberry",
+      "serviceberry",
+      "flowering-dogwood",
+      "purple-coneflower",
+      "blue-vervain",
+      "tuliptree"
+    ],
+    "relatedWildlifeSlugs": [
+      "american-goldfinch",
+      "eastern-bluebird"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-edge",
+      "woodland-understory",
+      "street-tree"
+    ]
   }
 ]
