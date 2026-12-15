@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Ohio Native Plant Guide — Full plant directory. Browse native plant profiles by common name, scientific name, bloom time, and ecological role." />
   <title>Plant Directory · Ohio Native Plant Guide</title>
+  <link rel="canonical" href="https://www.tended-wild.com/plants/" />
+  <meta property="og:site_name" content="Ohio Native Plant Guide" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Plant Directory · Ohio Native Plant Guide" />
+  <meta property="og:description" content="Ohio Native Plant Guide — Full plant directory. Browse native plant profiles by common name, scientific name, bloom time, and ecological role." />
+  <meta property="og:url" content="https://www.tended-wild.com/plants/" />
+  <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/base.css" />
@@ -51,7 +58,8 @@
       placeholder="Search by name, bloom time, sun, moisture, wildlife role..."
       autocomplete="off"
     />
-    <p id="searchCount" class="search-count"></p>
+    <p id="searchCount" class="search-count" aria-live="polite"></p>
+    <div id="facet-filters" class="facet-filters" aria-label="Filter plants" hidden></div>
   </div>
 </section>
 
@@ -522,6 +530,13 @@ card.dataset.search = [
   plant.season,
   plant.searchKeywords || ''
 ].join(' ');
+card.dataset.tags = JSON.stringify({
+  light:    plant.lightTags       || [],
+  moisture: plant.moistureTags    || [],
+  bloom:    plant.bloomSeasonTags || [],
+  wildlife: plant.wildlifeRole    || [],
+  garden:   plant.gardenRole      || []
+});
 
 card.setAttribute('aria-label',
   `${plant.commonName} — ${plant.scientificName} — View full profile`);
@@ -636,7 +651,81 @@ card.setAttribute('aria-label',
     // ─────────────────────────────────────────────
 // DIRECTORY SEARCH
 // ─────────────────────────────────────────────
-function initDirectorySearch(totalProfiles) {
+const FACET_GROUPS = [
+  { key: 'light',    field: 'lightTags',       label: 'Sun',
+    order: ['Full Sun', 'Part Sun', 'Shade'] },
+  { key: 'moisture', field: 'moistureTags',    label: 'Moisture',
+    order: ['Dry', 'Medium', 'Moist', 'Wet'] },
+  { key: 'bloom',    field: 'bloomSeasonTags', label: 'Blooms',
+    order: ['Spring', 'Summer', 'Late Summer', 'Fall', 'Winter'] },
+  { key: 'wildlife', field: 'wildlifeRole',    label: 'Wildlife value' },
+  { key: 'garden',   field: 'gardenRole',      label: 'Garden use' }
+];
+
+// Builds the chip groups from the data so the options never drift from plants.json.
+// Within a group chips are OR; across groups they are AND.
+function buildFacetFilters(plants, onChange) {
+  const root = document.getElementById('facet-filters');
+  const selected = {};
+  FACET_GROUPS.forEach(g => { selected[g.key] = new Set(); });
+  if (!root) return selected;
+
+  FACET_GROUPS.forEach(group => {
+    const counts = {};
+    plants.forEach(pl => (pl[group.field] || []).forEach(t => { counts[t] = (counts[t] || 0) + 1; }));
+    let tags = Object.keys(counts);
+    if (!tags.length) return;
+    tags.sort((a, b) => {
+      if (group.order) {
+        const ia = group.order.indexOf(a), ib = group.order.indexOf(b);
+        return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+      }
+      return counts[b] - counts[a] || a.localeCompare(b);
+    });
+
+    const fieldset = document.createElement('div');
+    fieldset.className = 'facet-group';
+    fieldset.setAttribute('role', 'group');
+    fieldset.setAttribute('aria-label', group.label);
+    const legend = document.createElement('span');
+    legend.className = 'facet-legend';
+    legend.textContent = group.label;
+    fieldset.appendChild(legend);
+
+    tags.forEach(tag => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'facet-chip';
+      btn.setAttribute('aria-pressed', 'false');
+      btn.textContent = `${tag} (${counts[tag]})`;
+      btn.addEventListener('click', () => {
+        const on = !selected[group.key].has(tag);
+        if (on) selected[group.key].add(tag); else selected[group.key].delete(tag);
+        btn.setAttribute('aria-pressed', String(on));
+        onChange();
+      });
+      fieldset.appendChild(btn);
+    });
+    root.appendChild(fieldset);
+  });
+
+  const clear = document.createElement('button');
+  clear.type = 'button';
+  clear.className = 'facet-clear';
+  clear.id = 'facet-clear';
+  clear.textContent = 'Clear filters';
+  clear.hidden = true;
+  clear.addEventListener('click', () => {
+    FACET_GROUPS.forEach(g => selected[g.key].clear());
+    root.querySelectorAll('.facet-chip').forEach(b => b.setAttribute('aria-pressed', 'false'));
+    onChange();
+  });
+  root.appendChild(clear);
+  root.hidden = false;
+  return selected;
+}
+
+function initDirectorySearch(totalProfiles, plants) {
   const input = document.getElementById('plantSearch');
   const searchCount = document.getElementById('searchCount');
   const plantCount = document.getElementById('plant-count');
@@ -645,6 +734,22 @@ function initDirectorySearch(totalProfiles) {
   const comingSoon = document.getElementById('coming-soon');
 
   if (!input) return;
+
+  let facets = {};
+
+  function facetMatch(card) {
+    let tags = {};
+    try { tags = JSON.parse(card.dataset.tags || '{}'); } catch (e) { /* no tags */ }
+    return FACET_GROUPS.every(g => {
+      const sel = facets[g.key];
+      if (!sel || !sel.size) return true;
+      return (tags[g.key] || []).some(t => sel.has(t));
+    });
+  }
+
+  function facetsActive() {
+    return FACET_GROUPS.some(g => facets[g.key] && facets[g.key].size);
+  }
 
   function normalize(text) {
     return String(text || '').toLowerCase().replace(/\s+/g, ' ').trim();
@@ -656,7 +761,7 @@ function initDirectorySearch(totalProfiles) {
 
     cards.forEach(card => {
       const searchableText = normalize(`${card.textContent} ${card.dataset.search || ''}`);
-      const match = !query || searchableText.includes(query);
+      const match = (!query || searchableText.includes(query)) && facetMatch(card);
 
       card.style.display = match ? '' : 'none';
       if (match) visibleCount++;
@@ -667,11 +772,15 @@ function initDirectorySearch(totalProfiles) {
       group.style.display = visibleCards.length ? '' : 'none';
     });
 
+    const filtering = Boolean(query) || facetsActive();
+    const clearBtn = document.getElementById('facet-clear');
+    if (clearBtn) clearBtn.hidden = !facetsActive();
+
     if (comingSoon) {
-      comingSoon.style.display = query ? 'none' : '';
+      comingSoon.style.display = filtering ? 'none' : '';
     }
 
-    if (!query) {
+    if (!filtering) {
       searchCount.textContent = '';
       plantCount.innerHTML = formatProfileCount(totalProfiles ?? cards.length);
     } else {
@@ -681,6 +790,7 @@ function initDirectorySearch(totalProfiles) {
   }
 
   input.addEventListener('input', updateSearch);
+  facets = buildFacetFilters(plants || [], updateSearch);
 }
 
     // ─────────────────────────────────────────────
@@ -739,7 +849,7 @@ function initDirectorySearch(totalProfiles) {
 
        // Wire up scroll animations and search
        attachRevealObserver();
-       initDirectorySearch(plants.length);
+       initDirectorySearch(plants.length, plants);
 
       } catch (err) {
         loadingEl && (loadingEl.style.display = 'none');
