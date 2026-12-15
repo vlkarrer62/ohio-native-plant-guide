@@ -89,6 +89,17 @@ def defs():
         s = 1 if i % 2 else -1
         pt += f'<ellipse cx="{n(s * 3.6)}" cy="{n(-3 - i * 5.2)}" rx="2.3" ry="4" transform="rotate({s * 38} {n(s * 3.6)} {n(-3 - i * 5.2)})"/>'
     d.append(f'<g id="pen"><path d="M0 0V-46" stroke="#5f8545" stroke-width="1" fill="none"/><g fill="#f4f0e6" stroke="#c0919c" stroke-width=".7">{pt}</g></g>')
+    # coreopsis / tickseed: golden daisy with notched petals, face-on
+    cp = ''.join(f'<ellipse cx="0" cy="-6.4" rx="3.1" ry="6.2" transform="rotate({k * 45})"/>' for k in range(8))
+    d.append(f'<g id="core"><g fill="#efca3c" stroke="#b8901c" stroke-width=".7">{cp}</g><circle r="3.2" fill="#8e4a1e"/><circle cx="-.8" cy="-.8" r="1.1" fill="#b9733a"/></g>')
+    # blazing star (liatris): tall spike of fluffy magenta-purple buttons
+    bz = '<path d="M0 0V-58" stroke="#6f8a4c" stroke-width="1.2" fill="none"/>'
+    for i in range(16):
+        y = -14 - i * 2.8
+        r = 2.4 if i < 12 else 1.8
+        bz += f'<circle cx="{n(-2.6 + (i % 2) * 5.2)}" cy="{n(y)}" r="{r}"/>'
+    bz += '<circle cx="0" cy="-60" r="1.6"/>'
+    d.append(f'<g id="blaz"><g fill="#a65fae" stroke="#7d3f86" stroke-width=".6">{bz}</g></g>')
     # butterfly wing (left side) + whole butterfly
     d.append('<g id="wingL"><path d="M0 0C-3-9-12-13-16-9-18-3-10 2 0 1Z" fill="currentColor" stroke="#2b2819" stroke-width=".9"/><path d="M0 1C-5 2-12 4-11 9-10 15-6 14-5 11L-3.5 18C-1.5 14 0 9 0 3Z" fill="currentColor" stroke="#2b2819" stroke-width=".9"/><path d="M-3 -1C-7-5-10-7-14-8M-3 3C-6 5-9 7-9 9" stroke="#2b2819" stroke-width="1.1" fill="none"/></g>')
     d.append('<g id="bfly"><g class="wl"><use href="#wingL"/></g><g class="wr"><use href="#wingL" transform="scale(-1 1)"/></g><ellipse cx="0" cy="3" rx="1.2" ry="6" fill="#2b2819"/><path d="M-.6 -3L-4-9M.6 -3L4-9" stroke="#2b2819" stroke-width=".7"/></g>')
@@ -126,6 +137,8 @@ SPECIES = {
     'spid':  ('spid', None, 1.0, 3, 'ls'),
     'colum': ('colum', None, 1.0, 2, 'lb'),
     'pen':   ('pen', None, 0.9, 2, 'ls'),
+    'core':  ('core', None, 1.0, 2, 'ls'),
+    'blaz':  ('blaz', None, 1.0, 3, 'ls'),
     'swg':   (None, None, 1.0, 1, 'ls'),
 }
 
@@ -188,7 +201,7 @@ def layer_plants(layer, count, mix, by_rng, h_rng, sc):
     for i, x in enumerate(xs):
         kind = kinds[i % len(kinds)]
         h = uni(*h_rng) * centre_dip(x)
-        if kind in ('cvr', 'swg'):
+        if kind in ('cvr', 'swg', 'blaz'):
             h *= 1.18
         out.append(plant(kind, x, uni(*by_rng), h, sc, layer))
     # draw shorter / lower first so taller overlap naturally
@@ -237,15 +250,15 @@ def build():
     # BACK: distant, hazy, lots of small plants
     back = [wash(120, 396, 446, .42)]
     back.append(blades(60, 440, (26, 58), '#9db37a', '.9', (4, 12)))
-    back += layer_plants(0, 54, {'cone': 3, 'berg': 3, 'alex': 4, 'whit': 3, 'pink': 3, 'verv': 3, 'gera': 2}, (418, 440), (56, 112), 0.55)
+    back += layer_plants(0, 54, {'cone': 3, 'berg': 3, 'alex': 3, 'whit': 3, 'pink': 3, 'verv': 3, 'gera': 2, 'core': 4, 'blaz': 3}, (418, 440), (56, 112), 0.55)
     back += [mound(x, uni(430, 448), uni(.55, .8), rng.choice((-1, 1))) for x in spread(22)]
     P.append(f'<g class="sway sway-back" color="#93ab6c" opacity=".78">{"".join(back)}</g>')
     P.append('<rect x="0" y="360" width="1440" height="140" fill="url(#mv)" opacity=".7"/>')
 
     # MID-BACK: taller accents
-    mb = layer_plants(1, 44, {'cvr': 5, 'alex': 8, 'pen': 6, 'colum': 6, 'verv': 6, 'swg': 6, 'spid': 4, 'cone': 3, 'berg': 3}, (440, 462), (104, 196), 0.78)
+    mb = layer_plants(1, 44, {'cvr': 5, 'alex': 8, 'pen': 6, 'colum': 6, 'verv': 6, 'swg': 6, 'spid': 4, 'cone': 3, 'berg': 3, 'core': 4, 'blaz': 5}, (440, 462), (104, 196), 0.78)
     # a few tall accents rising above the rest (kept off the centre, under the heading)
-    tall_kinds = ['cvr', 'swg', 'alex', 'verv', 'pen', 'cvr', 'swg', 'alex', 'colum', 'swg', 'verv', 'cvr', 'pen', 'alex', 'swg', 'cvr']
+    tall_kinds = ['cvr', 'blaz', 'alex', 'verv', 'blaz', 'cvr', 'swg', 'alex', 'blaz', 'swg', 'verv', 'cvr', 'blaz', 'alex', 'swg', 'blaz']
     tall_x = [x for x in spread(22) if abs(x - 720) > 300][:16]
     for i, x in enumerate(tall_x):
         mb.append(plant(tall_kinds[i % len(tall_kinds)], x, uni(446, 466), uni(205, 285), 0.9, 1))
@@ -254,7 +267,7 @@ def build():
     P.append('<rect x="0" y="380" width="1440" height="120" fill="url(#mv)" opacity=".45"/>')
 
     # MID: the flowering heart of the meadow
-    md = layer_plants(2, 40, {'cone': 9, 'berg': 6, 'bw': 4, 'milk': 3, 'gera': 5, 'spid': 4, 'verv': 3, 'alex': 3, 'pink': 3, 'colum': 3}, (462, 486), (96, 190), 1.0)
+    md = layer_plants(2, 40, {'cone': 9, 'berg': 6, 'bw': 4, 'milk': 3, 'gera': 5, 'spid': 4, 'verv': 3, 'alex': 2, 'pink': 3, 'colum': 3, 'core': 7, 'blaz': 4}, (462, 486), (96, 190), 1.0)
     md += [mound(x, uni(468, 490), uni(1.0, 1.35), rng.choice((-1, 1))) for x in spread(24)]
     P.append(f'<g class="sway sway-near" color="#66884a">{"".join(md)}</g>')
 
@@ -262,7 +275,7 @@ def build():
     fr = []
     edge_x = spread(7, 0, 360) + spread(7, 1080, 1440) + spread(4, 480, 960)
     rng.shuffle(edge_x)
-    kinds = ['cone', 'berg', 'gera', 'spid', 'colum', 'cone', 'bw', 'pink', 'whit', 'cone', 'berg', 'spid', 'gera', 'colum', 'cone', 'alex', 'verv', 'pink']
+    kinds = ['cone', 'core', 'gera', 'blaz', 'colum', 'cone', 'bw', 'core', 'whit', 'cone', 'berg', 'core', 'blaz', 'colum', 'cone', 'spid', 'core', 'pink']
     for i, x in enumerate(edge_x):
         fr.append(plant(kinds[i % len(kinds)], x, uni(494, 508), uni(92, 176) * (1.0 if abs(x - 720) > 340 else .72), 1.25, 3))
     fr += [mound(x, uni(496, 512), uni(1.35, 1.8), rng.choice((-1, 1))) for x in spread(16)]
