@@ -762,7 +762,8 @@
       "katydid",
       "cicada",
       "eastern-bluebird",
-      "white-tailed-deer"
+      "white-tailed-deer",
+      "blue-jay"
     ],
     "relatedPlantSlugs": [
       "bur-oak",
@@ -892,7 +893,8 @@
     "relatedWildlifeSlugs": [
       "katydid",
       "cicada",
-      "eastern-bluebird"
+      "eastern-bluebird",
+      "blue-jay"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -1986,7 +1988,8 @@
       "cedar-waxwing",
       "eastern-bluebird",
       "northern-cardinal",
-      "white-tailed-deer"
+      "white-tailed-deer",
+      "gray-catbird"
     ],
     "relatedPlantSlugs": [
       "witch-hazel",
@@ -2363,7 +2366,8 @@
     ],
     "relatedWildlifeSlugs": [
       "firefly",
-      "white-tailed-deer"
+      "white-tailed-deer",
+      "wood-thrush"
     ],
     "relatedPlantSlugs": [
       "pennsylvania-sedge",
@@ -2884,7 +2888,9 @@
       "katydid",
       "spicebush-swallowtail",
       "cedar-waxwing",
-      "white-tailed-deer"
+      "white-tailed-deer",
+      "wood-thrush",
+      "gray-catbird"
     ],
     "relatedPlantSlugs": [
       "witch-hazel",
@@ -3120,7 +3126,8 @@
       "hover-fly",
       "cedar-waxwing",
       "eastern-bluebird",
-      "northern-cardinal"
+      "northern-cardinal",
+      "gray-catbird"
     ],
     "relatedPlantSlugs": [
       "spicebush",
@@ -3520,7 +3527,8 @@
     "slug": "christmas-fern",
     "relatedWildlifeSlugs": [
       "firefly",
-      "white-tailed-deer"
+      "white-tailed-deer",
+      "wood-thrush"
     ],
     "relatedPlantSlugs": [
       "foamflower",
@@ -3598,7 +3606,9 @@
       "sweat-bee",
       "bumble-bee",
       "hover-fly",
-      "white-tailed-deer"
+      "white-tailed-deer",
+      "wood-thrush",
+      "gray-catbird"
     ],
     "relatedPlantSlugs": [
       "spicebush",
@@ -3842,7 +3852,9 @@
       "hover-fly",
       "katydid",
       "cedar-waxwing",
-      "eastern-bluebird"
+      "eastern-bluebird",
+      "wood-thrush",
+      "gray-catbird"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -3921,7 +3933,9 @@
       "eastern-tiger-swallowtail",
       "katydid",
       "cicada",
-      "cedar-waxwing"
+      "cedar-waxwing",
+      "gray-catbird",
+      "blue-jay"
     ],
     "relatedPlantSlugs": [
       "white-oak",
@@ -4076,7 +4090,8 @@
     "relatedWildlifeSlugs": [
       "hover-fly",
       "zebra-swallowtail",
-      "white-tailed-deer"
+      "white-tailed-deer",
+      "wood-thrush"
     ],
     "relatedPlantSlugs": [
       "tuliptree",
@@ -4158,7 +4173,10 @@
       "cedar-waxwing",
       "sweat-bee",
       "northern-cardinal",
-      "white-tailed-deer"
+      "white-tailed-deer",
+      "wood-thrush",
+      "gray-catbird",
+      "blue-jay"
     ],
     "relatedPlantSlugs": [
       "white-oak",
