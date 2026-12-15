@@ -137,7 +137,9 @@
        HERO
     ───────────────────────────────────────────── */
     .hero {
+      --meadow-h: clamp(230px, 34vh, 360px);
       min-height: 100vh;
+      min-height: 100svh;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -145,13 +147,14 @@
       text-align: center;
       position: relative;
       overflow: hidden;
-      padding: 8rem 2rem 360px;
+      padding: 6.5rem 2rem calc(var(--meadow-h) + 1.5rem);
     }
 
     .hero-bg {
       position: absolute;
       inset: 0;
       background:
+        radial-gradient(circle 320px at 76% 58%, rgba(244,214,130,0.34) 0%, rgba(244,214,130,0.10) 55%, transparent 100%),
         radial-gradient(ellipse 80% 60% at 50% 30%, rgba(100,140,60,0.15) 0%, transparent 65%),
         radial-gradient(ellipse 60% 40% at 70% 60%, rgba(180,140,30,0.10) 0%, transparent 60%),
         radial-gradient(ellipse 50% 50% at 20% 70%, rgba(60,90,40,0.10) 0%, transparent 60%),
@@ -163,7 +166,7 @@
       bottom: 0;
       left: 0;
       width: 100%;
-      height: 360px;
+      height: var(--meadow-h);
       pointer-events: none;
     }
 
@@ -329,37 +332,79 @@
 
     .cta-btn:hover .cta-arrow { transform: translateX(4px); }
 
+    /* Scroll cue: a small cream button so it reads against the grass */
     .hero-scroll {
       position: absolute;
-      bottom: 2.5rem;
-      left: 50%;
-      transform: translateX(-50%);
+      bottom: 1.1rem;
+      left: 0;
+      right: 0;
+      margin: 0 auto;
+      width: 40px;
+      height: 40px;
+      z-index: 3;
       display: flex;
-      flex-direction: column;
       align-items: center;
-      gap: 0.5rem;
+      justify-content: center;
+      border-radius: 50%;
+      background: rgba(244,241,235,0.88);
+      border: 1px solid rgba(138,106,24,0.45);
+      color: #7a5c10;
+      text-decoration: none;
       opacity: 0;
       animation: fadeUp 1s 1.2s ease forwards;
+      transition: background 0.2s ease, border-color 0.2s ease;
     }
 
-    .hero-scroll span {
-      font-family: 'DM Mono', monospace;
-      font-size: 0.55rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--text-faint);
+    .hero-scroll:hover,
+    .hero-scroll:focus-visible {
+      background: #f4f1eb;
+      border-color: #8a6a18;
     }
 
-    .scroll-line {
-      width: 1px;
-      height: 40px;
-      background: linear-gradient(to bottom, var(--text-faint), transparent);
-      animation: scrollPulse 2s ease infinite;
+    .hero-scroll svg { animation: scrollBob 2.2s ease-in-out infinite; }
+
+    @keyframes scrollBob {
+      0%, 100% { transform: translateY(-2px); }
+      50%      { transform: translateY(3px); }
     }
 
-    @keyframes scrollPulse {
-      0%, 100% { opacity: 0.4; transform: scaleY(1); }
-      50% { opacity: 0.8; transform: scaleY(1.1); }
+    /* Gentle wind: skew from the ground line so stems stay rooted */
+    .sway {
+      transform-box: view-box;
+      transform-origin: 50% 100%;
+      animation: sway 7s ease-in-out infinite;
+    }
+    .sway-mid   { animation-duration: 9s;  --sway: 0.7deg; }
+    .sway-fore  { animation-duration: 6s;  --sway: 2.4deg; animation-delay: -2s; }
+    .sway-front { animation-duration: 5s;  --sway: 3deg;   animation-delay: -1s; }
+
+    @keyframes sway {
+      0%, 100% { transform: skewX(calc(var(--sway, 1deg) * -1)); }
+      50%      { transform: skewX(var(--sway, 1deg)); }
+    }
+
+    /* Bee hovers at the bergamot */
+    .bee { animation: beeHover 6s ease-in-out infinite; }
+    .bee-wing { transform-box: fill-box; transform-origin: 50% 100%; animation: wingBuzz 0.16s linear infinite alternate; }
+    @keyframes beeHover {
+      0%, 100% { transform: translate(0, 0); }
+      25%      { transform: translate(7px, -6px); }
+      50%      { transform: translate(-3px, -9px); }
+      75%      { transform: translate(5px, -2px); }
+    }
+    @keyframes wingBuzz { from { transform: scaleY(1); } to { transform: scaleY(0.45); } }
+
+    /* Respect "reduce motion": show everything, move nothing */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .particles { display: none; }
+      .sway, .bee, .bee-wing, .hero-scroll svg { animation: none; }
+      .hero-eyebrow, .hero h1, .hero-subtitle, .hero-divider, .cta-btn, .hero-scroll {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+      .reveal { opacity: 1; transform: none; transition: none; }
     }
 
     /* ─────────────────────────────────────────────

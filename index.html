@@ -16,7 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/directory.css" />
-  <link rel="stylesheet" href="css/pages/index.css?v=bloom1" />
+  <link rel="stylesheet" href="css/pages/index.css?v=hero1" />
   <link rel="stylesheet" href="css/site-menu.css" />
 </head>
 <body>
@@ -143,6 +143,7 @@
         <path d="M1315 346 C1311 338 1308 340 1309 346"/><path d="M1315 346 C1319 338 1322 340 1321 346"/>
       </g>
 
+      <g class="sway sway-mid">
       <!-- ════ MIDGROUND: SWITCHGRASS clumps ════ -->
       <!-- Left clump — airy, 5 culm stems with seed panicles -->
       <g stroke="#5a7840" stroke-linecap="round">
@@ -461,12 +462,21 @@
       <line x1="1410" y1="460" x2="1410" y2="352" stroke="#4a6838" stroke-width="1.7" stroke-linecap="round"/>
       <ellipse cx="1410" cy="341" rx="6.5" ry="11.5" stroke="#7a8858" stroke-width="1.1" fill="rgba(160,170,110,0.13)"/>
 
+      <!-- Honey bee visiting the bergamot -->
+      <g class="bee">
+        <ellipse cx="488" cy="300" rx="4" ry="6" fill="#d9a82a" stroke="#3a3010" stroke-width="0.8" transform="rotate(70 488 300)"/>
+        <path d="M486 296 L486 304 M489.5 296.5 L489.5 303.5" stroke="#3a3010" stroke-width="1.1" transform="rotate(70 488 300)"/>
+        <ellipse cx="485" cy="294" rx="4" ry="2.2" fill="rgba(255,255,255,0.55)" stroke="#8a8a78" stroke-width="0.5" class="bee-wing"/>
+        <ellipse cx="490" cy="294" rx="4" ry="2.2" fill="rgba(255,255,255,0.55)" stroke="#8a8a78" stroke-width="0.5" class="bee-wing"/>
+      </g>
+      </g>
+
       <!-- ════ FOREGROUND GRASSES — densest layer, arching blades ════ -->
       <!-- Soft haze band at bottom -->
       <path d="M0 500 L0 412 C80 400 160 396 240 402 C320 408 400 398 480 403 C560 408 640 400 720 404 C800 408 880 398 960 402 C1040 406 1120 398 1200 402 C1280 406 1360 400 1440 406 L1440 500 Z" fill="rgba(155,172,108,0.25)"/>
 
       <!-- Dense foreground blade pairs, arching left and right -->
-      <g stroke="#3e5e28" stroke-linecap="round">
+      <g class="sway sway-fore" stroke="#3e5e28" stroke-linecap="round">
         <!-- far left -->
         <path d="M10 500 C8 476 2 454 -6 436" stroke-width="2.4" fill="none"/>
         <path d="M28 500 C28 474 34 450 44 432" stroke-width="2.2" fill="none"/>
@@ -516,7 +526,7 @@
       </g>
 
       <!-- Extra very-foreground blades — thicker, darker, just a few -->
-      <g stroke="#2e4820" stroke-linecap="round" opacity="0.85">
+      <g class="sway sway-front" stroke="#2e4820" stroke-linecap="round" opacity="0.85">
         <path d="M0 500 C-2 470 -6 445 -14 424" stroke-width="3.0" fill="none"/>
         <path d="M72 500 C72 468 78 440 88 420" stroke-width="2.8" fill="none"/>
         <path d="M196 500 C194 470 188 444 180 426" stroke-width="2.8" fill="none"/>
@@ -529,10 +539,11 @@
 
     </svg>
 
-    <div class="hero-scroll" aria-hidden="true">
-      <div class="scroll-line"></div>
-      <span>Scroll</span>
-    </div>
+    <a href="#mission" class="hero-scroll" aria-label="Scroll to the next section">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
   </section>
 
   <!-- MISSION -->
