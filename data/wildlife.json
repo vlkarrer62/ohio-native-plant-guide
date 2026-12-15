@@ -1213,7 +1213,8 @@
     ],
     "relatedWildlifeSlugs": [
       "monarch",
-      "bumble-bee"
+      "bumble-bee",
+      "downy-woodpecker"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -1327,7 +1328,8 @@
       "grasshopper",
       "katydid",
       "carolina-chickadee",
-      "tufted-titmouse"
+      "tufted-titmouse",
+      "downy-woodpecker"
     ],
     "relatedHabitatSlugs": [
       "sunny-meadow",
@@ -1667,7 +1669,8 @@
       "tufted-titmouse",
       "northern-cardinal",
       "eastern-bluebird",
-      "blue-jay"
+      "blue-jay",
+      "downy-woodpecker"
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
@@ -1728,13 +1731,72 @@
       "carolina-chickadee",
       "blue-jay",
       "northern-cardinal",
-      "eastern-bluebird"
+      "eastern-bluebird",
+      "downy-woodpecker"
     ],
     "relatedHabitatSlugs": [
       "woodland-edge",
       "woodland-understory",
       "oak-savanna",
       "street-tree"
+    ]
+  },
+  {
+    "commonName": "Downy Woodpecker",
+    "scientificName": "Dryobates pubescens",
+    "slug": "downy-woodpecker",
+    "type": "Cavity-Excavating Woodpecker",
+    "category": "birds",
+    "subcategory": "woodpeckers",
+    "wildlifeType": [
+      "Woodpecker"
+    ],
+    "ecologicalRole": [
+      "Insect Eater",
+      "Cavity Excavator",
+      "Fruit and Seed Eater"
+    ],
+    "supportedBy": [
+      "Dead Wood",
+      "Goldenrod Galls",
+      "Native Trees",
+      "Native Fruit"
+    ],
+    "seasonSeen": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "size": "5½ to 6½ in long",
+    "activeSeason": "Year-round; nests April to June",
+    "shelter": "Holes it digs in dead trees and limbs, usually 8 to 30 ft up",
+    "range": "Statewide",
+    "description": "The smallest woodpecker in North America, a black-and-white bird that taps dead limbs, opens goldenrod galls in winter, and digs the nest holes other small birds reuse.",
+    "url": "downy-woodpecker.html",
+    "tagClass": "tag-bird",
+    "accentFrom": "#b8bbc2",
+    "accentTo": "#2c2f36",
+    "svgIcon": "woodpecker",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12.5 13 L15 21.5 L13.4 22 L10.6 13.6 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M7 7 C7 4.8 9 3.8 10.8 4.6 C12.8 5.6 13.6 9 12.8 12 C12 14.8 9.4 16 8 14.2 C7 12.8 7 9.6 7 7 Z\" fill=\"currentColor\" fill-opacity=\"0.65\"/><circle cx=\"8.6\" cy=\"5.2\" r=\"2.4\" fill=\"currentColor\"/><path d=\"M6.4 5.4 L3.6 6.4 L6.6 7.2 Z\" fill=\"currentColor\"/><circle cx=\"10.2\" cy=\"4.2\" r=\"0.8\" fill=\"#fff\" opacity=\"0.85\"/><path d=\"M5 2.5 L5 22\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M7.2 10 L5.2 10.6 M7.4 12.4 L5.2 13\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+    "relatedPlantSlugs": [
+      "goldenrod",
+      "white-oak",
+      "flowering-dogwood",
+      "serviceberry",
+      "virginia-creeper"
+    ],
+    "relatedWildlifeSlugs": [
+      "carolina-chickadee",
+      "tufted-titmouse",
+      "eastern-bluebird",
+      "american-goldfinch"
+    ],
+    "relatedHabitatSlugs": [
+      "woodland-edge",
+      "woodland-understory",
+      "oak-savanna",
+      "sunny-meadow"
     ]
   }
 ]
