@@ -210,3 +210,11 @@ footer strong { color: var(--band-text); font-weight: 500; }
 .plate-wrap svg { width: 100%; height: auto; display: block; }
 
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ── FROM THE GARDEN ── */
+.garden-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-top: 1.2rem; }
+.garden-gallery--single { grid-template-columns: 1fr; max-width: 34rem; }
+.garden-gallery figure { margin: 0; background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+.garden-gallery img { width: 100%; height: auto; display: block; }
+.garden-gallery figcaption { font-family: 'DM Mono', monospace; font-size: 0.58rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint); padding: 0.6rem 0.8rem; line-height: 1.55; border-top: 1px solid var(--border); }
+@media (max-width: 520px) { .garden-gallery { grid-template-columns: 1fr; } }
